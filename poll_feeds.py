@@ -134,9 +134,7 @@ def main(days: int):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(
-        prog="PROG", formatter_class=argparse.MetavarTypeHelpFormatter
-    )
+    parser = argparse.ArgumentParser()
     parser.add_argument(
         "--days", default=7, type=int, help="Number of days window for feed entries"
     )

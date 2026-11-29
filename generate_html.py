@@ -33,7 +33,7 @@ def generate_html(file_path: Path, all: bool, blog_page: bool = False):
             html_url = URL_PREFIX + html_file_name
         md_file_updated = get_time_metadata(file_path)
 
-        if datetime.fromtimestamp(
+        if all is True or datetime.fromtimestamp(
             file_path.stat().st_mtime, tz=UTC
         ) > datetime.fromtimestamp(html_file_path.stat().st_mtime, tz=UTC):
             with open(file_path) as md_pagefile:
@@ -91,11 +91,7 @@ def main(all: bool):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(
-        prog="PROG", formatter_class=argparse.MetavarTypeHelpFormatter
-    )
-    parser.add_argument(
-        "--all", default=False, type=bool, help="Regenerate all HTML files"
-    )
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--all", help="Regenerate all HTML files", action="store_true")
     args = parser.parse_args()
     main(all=args.all)
