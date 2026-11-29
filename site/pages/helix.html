@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Helix</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <style>
+
+        </style>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+             <p>Updated: 2025-03-13 11:26:09</p>
+        </div>
+        <div id="content" role="main">
+            <h1 id="helix-ide">Helix IDE</h1>
+<div class="toc">
+<ul>
+<li><a href="#helix-ide">Helix IDE</a><ul>
+<li><a href="#configuration">Configuration</a><ul>
+<li><a href="#language-servers">Language servers</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+<ul>
+<li><a href="https://docs.helix-editor.com/keymap.html">Doc</a>,
+<a href="https://github.com/helix-editor/helix">repo</a>.</li>
+<li>Tutorial is available as <code>hx --tutor</code> or <code>:tutor</code>.</li>
+<li>Modes:<ul>
+<li><code>C-w</code> window (<code>C-w w</code> next window)</li>
+<li><code>]</code> right bracket goto next (<code>]d</code> diagnostic; <code>]f</code> function)</li>
+<li><code>g</code> goto (<code>gd</code> definition; <code>gs</code> first non-blank in line; <code>gn</code> next buffer)</li>
+<li><code>i</code> insert (<code>C-c</code> close popup; <code>C-k</code> delete to end of line)</li>
+<li><code>m</code> match (<code>mim</code> select inside matching pair; <code>mi"</code> select inside double quotes; <code>ms"</code> surround selection with double quotes); <code>maf</code> select function definition; <code>mat</code> select type (class) definition</li>
+<li><code>space</code><ul>
+<li><code>?</code> open searchable command palette (<code>%[col]</code> followed by string to restrict search to a column)</li>
+<li><code>k</code> documentation</li>
+<li><code>f</code> file picker (<code>C-n</code> next; <code>C-p</code> previous; <code>C-v</code> open vertical; <code>C-s</code> open horizontal)
+<code>'</code> Reopen previous picker</li>
+<li><code>/</code> Global multi-file search; <code>r</code> Global multi-file replace symbol (place cursor on symbol first)</li>
+</ul>
+</li>
+<li><code>v</code> visual select</li>
+<li><code>z</code> view (<code>zt</code> align to window top)</li>
+</ul>
+</li>
+<li>Normal mode:<ul>
+<li><code>[n]x</code> select lines; Undo by switching to visual select and moving</li>
+<li>Tree-sitter:
+<code>A-p</code> (previous), <code>A-o</code> (extend), <code>A-i</code> (reduce) and <code>A-n</code> (next) allow you to move the selection according to its location in the syntax tree</li>
+<li><code>A</code> insert at end of line; <code>I</code> insert at first non-whitespace in line</li>
+<li><code>A-;</code> Goto other end of selection</li>
+<li>Create cursor on next line: <code>C</code></li>
+<li>Make selection the search string: <code>*</code></li>
+<li>Collapse selection onto a single cursor <code>;</code></li>
+<li>Swap case: <code>~</code>; Lowercase: <code>`</code></li>
+<li><code>w</code> start of next word; <code>e</code> end of current word; <code>b</code> beginning of current word (<code>WEB</code> for WORD movement)</li>
+<li><code>f</code> find next occurance of character (<code>F</code> for previous); <code>t</code> and <code>T</code> are similar but does not include character</li>
+<li>Jumplist/history: <code>C-i</code> in/forwards; <code>C-o</code> out/backwards; <code>C-s</code> add</li>
+<li><code>C-c</code> toggle comment</li>
+<li><code>Q</code> toggle recording; <code>q</code> play recording</li>
+</ul>
+</li>
+<li>Commands:<ul>
+<li>Deduplicate: <code>%</code>; <code>:pipe sort</code>; <code>:pipe uniq</code> (wrap selected text: <code>:pipe fmt -w 80</code>)</li>
+<li>Make whitespace visible: <code>:set whitespace.render all</code></li>
+<li>Open an arbitrary file: <code>:o</code></li>
+<li>Replace all:<ol>
+<li><code>%</code> select all</li>
+<li><code>s</code> select matches, followed by old string/regex and <code>&lt;CR&gt;</code></li>
+<li><code>c</code> replace all with cursors, followed by new string</li>
+<li><code>&lt;ESC&gt;,</code> deactivate and deselect cursors</li>
+</ol>
+</li>
+<li><code>:insert-output</code> to run shell command and insert its output.</li>
+</ul>
+</li>
+</ul>
+<h2 id="configuration">Configuration</h2>
+<p>Uses <a href="https://github.com/ahernp/config/tree/master/files/helix">https://github.com/ahernp/config/tree/master/files/helix</a>.</p>
+<h3 id="language-servers">Language servers</h3>
+<p>Check: <code>hx --health [python|javascript|html|css]</code></p>
+<ul>
+<li>Python (<code>pylsp</code>): <code>pip install python-lsp-server</code></li>
+<li>Javascript: <code>sudo npm install -g typescript typescript-language-server</code></li>
+<li>CSS, HTML and JSON: <code>sudo npm i -g vscode-langservers-extracted</code></li>
+</ul>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>

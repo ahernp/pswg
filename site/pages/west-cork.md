@@ -1,0 +1,18 @@
+# West Cork
+
+[![Gougane Barra](/media/img/thumb/Gougane.jpg "Gougane Barra")](/media/img/Gougane.jpg)
+[![Big Stone at Cousane Gap](/media/img/thumb/BigStone.jpg "Big Stone at Cousane Gap")](/media/img/BigStone.jpg)
+[![View East over Castletownbere](/media/img/thumb/MtnCastletownbere.jpg "View East over Castletownbere")](/media/img/MtnCastletownbere.jpg)
+[![Sneem](/media/img/thumb/Sneem.jpg "Sneem")](/media/img/Sneem.jpg)
+[![Bere Peninsula](/media/img/thumb/MtnBeach.jpg "Bere Peninsula")](/media/img/MtnBeach.jpg)
+[![Cusane Valley](/media/img/thumb/CusaneValley.jpg "Cusane Valley")](/media/img/CusaneValley.jpg)
+[![Bantry Bay](/media/img/thumb/bbay.jpg "Bantry Bay")](/media/img/bbay.jpg)
+[![Sailboat in Bantry Bay](/media/img/thumb/sailboat.jpg "Sailboat in Bantry Bay")](/media/img/sailboat.jpg)
+[![Stables at Rooska](/media/img/thumb/Rooska1.jpg "Stables at Rooska")](/media/img/Rooska1.jpg)
+[![View looking up the ridge at Rooska](/media/img/thumb/RooskaSlope.jpg "View looking up the ridge at Rooska")](/media/img/RooskaSlope.jpg)
+[![View looking down from ridge at Rooska](/media/img/thumb/RooskaLowerField.jpg "View looking down from ridge at Rooska")](/media/img/RooskaLowerField.jpg)
+[![View looking west from high on the ridge at Rooska](/media/img/thumb/RooskaW.jpg "View looking west from high on the ridge at Rooska")](/media/img/RooskaW.jpg)
+[![View from Rooska looking North](/media/img/thumb/RooskaN.jpg "View from Rooska looking North")](/media/img/RooskaN.jpg)
+[![View from Rooska looking North East](/media/img/thumb/RooskaNE.jpg "View from Rooska looking North East")](/media/img/RooskaNE.jpg)
+[![Donkey Junior has arrived](/media/img/thumb/donkey_junior.jpg "Donkey Junior has arrived")](/media/img/donkey_junior.jpg)
+[![Donkey & Junior](/media/img/thumb/donkeys.jpg "Donkey & Junior")](/media/img/donkeys.jpg)

@@ -1,0 +1,136 @@
+import csv
+from datetime import datetime, timedelta
+from time import mktime
+
+import feedparser
+
+from common import markdown_to_html, template, ROOT_PATH
+
+FEEDREADER_PATH = ROOT_PATH / "feedreader"
+FEED_WINDOW_START = datetime.now() - timedelta(days=7)
+NOW = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+
+
+class FeedreaderEntry:
+    feed_title: str
+    published_datetime: datetime
+    published: str
+    link: str
+    summary: str
+
+    def __init__(
+        self,
+        feed_title: str,
+        published_datetime: datetime,
+        published: str,
+        link: str,
+        summary: str,
+    ):
+        self.feed_title = feed_title
+        self.published_datetime = published_datetime
+        self.published = published
+        self.link = link
+        self.summary = summary
+
+
+def poll_feed(xml_url: str):
+    feed_from_xml = feedparser.parse(xml_url)
+    feed_title = feed_from_xml.feed.title
+    entries = feed_from_xml.entries
+    feedreader_entries: [FeedreaderEntry] = []
+
+    for entry in entries:
+        published = entry.get("published")
+        published_parsed = entry.get("published_parsed")
+        if (
+            published_parsed is None
+            or datetime.fromtimestamp(mktime(published_parsed)) < FEED_WINDOW_START
+        ):
+            continue
+        link = entry.link if hasattr(entry, "link") else entry.links[0].href
+        summary = entry.summary
+
+        feedreader_entries.append(
+            FeedreaderEntry(
+                feed_title=feed_title,
+                published_datetime=datetime.fromtimestamp(mktime(published_parsed)),
+                published=published,
+                link=link,
+                summary=summary,
+            )
+        )
+
+    return feedreader_entries
+
+
+def write_entries(markdown: str):
+    md_file_name = "feedreader.md"
+    md_file_path = FEEDREADER_PATH / md_file_name
+    with open(md_file_path, "w") as outfile:
+        outfile.write(markdown)
+
+    html_file_name = "feedreader.html"
+    page_title = "Feedreader"
+    html_file_path = FEEDREADER_PATH / html_file_name
+    context = {
+        "page_title": page_title,
+        "page_content": markdown_to_html(markdown),
+        "page_updated": NOW,
+    }
+    html = template.format(**context)
+    with open(html_file_path, "w") as outfile:
+        outfile.write(html)
+
+
+def write_feeds(feeds: [dict]):
+    markdown = "# Feeds\n\n"
+    markdown += "Home | Group | Feed\n"
+    markdown += "---------|-------|--------\n"
+    for feed in feeds:
+        markdown += f"[{feed['Name']}]({feed['Home URL']}) | "
+        markdown += f"{feed['Type']} | "
+        markdown += f"[{feed['Feed URL']}]({feed['Feed URL']})\n"
+
+    md_file_path = FEEDREADER_PATH / "feeds.md"
+    with open(md_file_path, "w") as outfile:
+        outfile.write(markdown)
+
+    context = {
+        "page_title": "Feedreader feeds",
+        "page_content": markdown_to_html(markdown),
+        "page_updated": NOW,
+    }
+    html = template.format(**context)
+    html_file_path = FEEDREADER_PATH / "feeds.html"
+    with open(html_file_path, "w") as outfile:
+        outfile.write(html)
+
+
+def main():
+    with open(FEEDREADER_PATH / "feeds.csv", mode="r") as csv_file:
+        feeds_reader = csv.DictReader(csv_file, delimiter="|")
+        feeds = [row for row in feeds_reader]
+    markdown = "# Feedreader\n\n"
+    number_of_feeds = len(feeds)
+    feedreader_entries: [FeedreaderEntry] = []
+    for count, feed in enumerate(feeds, start=1):
+        feed_url = feed["Feed URL"]
+        print(f"Polling ({count}/{number_of_feeds}) {feed_url}")
+        feedreader_entries += poll_feed(feed_url)
+    feedreader_entries.sort(
+        key=lambda feedreader_entry: feedreader_entry.published_datetime, reverse=True
+    )
+    markdown += "\n\n---\n\n".join(
+        [
+            f"**{feedreader_entry.feed_title}** ({feedreader_entry.published})\n"
+            f"[{feedreader_entry.link}]({feedreader_entry.link})\n"
+            f"{feedreader_entry.summary}"
+            for feedreader_entry in feedreader_entries
+        ]
+    )
+    write_entries(markdown)
+    write_feeds(feeds)
+
+
+if __name__ == "__main__":
+    main()

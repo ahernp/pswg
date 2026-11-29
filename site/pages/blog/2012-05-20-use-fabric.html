@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Use fabric</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <style>
+
+        </style>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+             <p>Updated: 2026-11-28 13:57:30</p>
+        </div>
+        <div id="content" role="main">
+            <h1 id="use-of-fabric">Use of Fabric</h1>
+<p><em>Published 2012-05-20</em></p>
+<p>My thoughts on Fabric after a week of use.</p>
+<p><a href="http://fabfile.org">Fabric</a> is a <a href="http://python.org/">Python</a>
+library for running shell commands locally or remotely.</p>
+<p>Python programmers can use that language to write shell scripts.
+Thus utilizing the syntax of Python to control the flow of logic through the script
+while using the proven shell commands to manage the system.
+Fabric helps you do this with its built-in functions:</p>
+<ul>
+<li><code>local</code> Run a command on your local system.</li>
+<li><code>run</code> Run a command a remote system.</li>
+<li><code>lcd</code> Change the local working directory.</li>
+<li><code>cd</code> Change the remote working directory.</li>
+</ul>
+<p>To backup the latest version of a local file use:</p>
+<pre><code>local('cp -u ~/fabfile.py ~/backup')
+</code></pre>
+<p>(the <code>-u</code> update option tells the system to copy only if the source file is newer). </p>
+<p>To run a command in a specific directory on all the remote servers just say:</p>
+<pre><code>with cd(code_dir):
+    run("git pull")
+</code></pre>
+<h3 id="fab">fab</h3>
+<p>Fabric provides a command-line tool called <code>fab</code>. 
+When invoked, <code>fab</code> looks in the current directory and up through its 
+ancestors for a file called <code>fabfile.py</code>. This file should contain the 
+Fabric commands/tasks which you have written.</p>
+<p>The command <code>fab --list</code> will show all available tasks. </p>
+<p>The list of remote servers can be set (in <code>env.hosts</code>) and overridden 
+(e.g. <code>@hosts('localhost')</code>) in the fabfile.</p>
+<h3 id="writing-reusable-code">Writing Reusable Code</h3>
+<p>To reuse code in several projects, common structures and processes must be adopted. 
+In general, projects have the following lifecycle:</p>
+<ol>
+<li>Install the application code from its remote repository.</li>
+<li>Setup a local development environment.</li>
+<li>Deliver the changed application code to the remote repository.</li>
+<li>Deploy the changed application code to the live server(s).</li>
+</ol>
+<p>Each step then has a corresponding task in the project's fabfile: 
+<code>install</code>, <code>setup</code>, <code>deliver</code> and <code>deploy</code>.</p>
+<p>Much of the logic used to setup a development environment could be 
+reused when deploying onto remote servers. In order to do so, equivalent 
+local and remote functions need to be made available in the fabfile 
+with the same names. For instance:</p>
+<pre><code>def get_functions(remote):
+    """
+    Return functions which set the current working directory, 
+    execute commands and check for the existence of files
+    either remotely or locally.
+    """
+    if remote:
+        return (cd, run, exists) 
+    else:
+        return (lcd, local, lambda path: os.path.exists(path))
+</code></pre>
+<p>Common sections of code then begin with a call to get these functions depending 
+on whether local or remote processing is being done.</p>
+<p>The projects also need to use a common directory structure and all of the 
+processing logic needs to operate relative to the root (topmost) directory.</p>
+<p>With these prerequisites in place the following common logic can be used:</p>
+<pre><code>def create_directories(self, dirs, remote=False):
+    """Create any missing local directories."""
+    cwd, ex, exists = get_functions(remote)
+    root_path = self.live_root_path if remote else self.dev_root_path
+    print('# Creating any missing directories')
+    for directory in dirs:
+        path = os.path.join(root_path, directory)
+        if not exists(path):
+            print(yellow('# Creating directory %s' % (path)))
+            ex('mkdir %s' % (path))
+</code></pre>
+<h3 id="django-commands">Django Commands</h3>
+<p>By having a fabfile in the topmost directory of the project and 
+writing a task to run Django commands, you can then execute them from any 
+directory in the hierarchy. 
+Using the following task, the command <code>fab manage:test</code> 
+will run the Django test management command.</p>
+<pre><code>@task
+@hosts('localhost')
+def manage(*args):
+    """Locally execute Django command."""
+    with settings(warn_only=True):
+        with lcd(DJANGO_PROJECT_PATH):
+            local('python manage.py %s' % (' '.join(args)))
+</code></pre>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>

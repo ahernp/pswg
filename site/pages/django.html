@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Django</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <style>
+
+        </style>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+             <p>Updated: 2018-06-26 13:49:32</p>
+        </div>
+        <div id="content" role="main">
+            <h1 id="django">Django</h1>
+<div class="toc">
+<ul>
+<li><a href="#django">Django</a><ul>
+<li><a href="#gotchas">Gotchas</a></li>
+<li><a href="#admin">Admin</a><ul>
+<li><a href="#fomfield-for-foreignkey">Fomfield For ForeignKey</a></li>
+</ul>
+</li>
+<li><a href="#commands">Commands</a><ul>
+<li><a href="#reset-password-using-shell">Reset Password using shell</a></li>
+</ul>
+</li>
+<li><a href="#forms">Forms</a></li>
+<li><a href="#models">Models</a><ul>
+<li><a href="#meta">Meta</a></li>
+<li><a href="#natural-keys">Natural Keys</a></li>
+</ul>
+</li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#templates">Templates</a><ul>
+<li><a href="#iterate-through-field-choices">Iterate through field choices</a></li>
+</ul>
+</li>
+<li><a href="#views">Views</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<p>Django is a high-level Python web framework. It has very good documentation at 
+<a href="https://www.djangoproject.com/">www.djangoproject.com</a>.</p>
+<ul>
+<li><code>from django.conf import settings</code></li>
+<li>Check version of Django installation by <code>import django; django.VERSION</code>.</li>
+<li>Return data (not template) from view: <code>return HttpResponse(data)</code></li>
+<li>Show raw SQL of queryset: <code>print(qs.query)</code></li>
+<li>Run raw SQL: <code>from django.db import connection; cursor = connection.cursor(); cursor.execute(SQL)</code>.</li>
+<li><code>from django.contrib.auth.models import User as AuthUser</code></li>
+<li>To get a timezone-aware current time use: <code>from django.utils.timezone import now</code> Midnight is <code>now().replace(hour=0,minute=0,second=0,microsecond=0)</code>.</li>
+</ul>
+<h2 id="gotchas">Gotchas</h2>
+<ul>
+<li>Fixtures are only looked for in applications with <code>models.py</code> modules.</li>
+<li>HTML <code>400 Bad Request</code>: When <code>DEBUG</code> is false the <code>ALLOWED_HOSTS</code> check is made. Setting <code>DEBUG</code> to true causes error to disappear!</li>
+<li><code>ImproperlyConfigured: The included urlconf [project].urls doesn't have any patterns
+ in it</code>: Replace <code>reverse</code> with <code>reverse_lazy</code>. E.g. Class-based view <code>success_url</code> is being evaluated before the URL patterns have been loaded.</li>
+<li>Initially when a <code>ForeignKey</code> is instantiated with a string-based related field, <code>self.rel.to</code> is set to the string-based identifier. It is later converted into the class proper. This can cause an error <code>isinstance() arg 2 must be a class...</code>.<div>
+  Fix is to ensure that the Model Cache is fully loaded: <code>from django.db.models.loading import cache as model_cache</code> then <code>if not model_cache.loaded: model_cache._populate()</code></li>
+</ul>
+<h2 id="admin">Admin</h2>
+<ul>
+<li>Site-wide disable deletion on lists: <code>admin.site.disable_action('delete_selected')</code> 
+in <code>admin.py</code>.</li>
+<li>Specifying <code>blank=False</code> and a <code>default</code> value removes the empty choice from Admin interface. E.g. <code>holiday_calendar = models.ForeignKey(Calendar, blank=False, default='ENG')</code></li>
+<li>Change List<ul>
+<li>Filter using related data (works even for ManyToMany relationships): <code>list_filter = ['fieldname__relatedfieldname']</code></li>
+</ul>
+</li>
+<li>Field<ul>
+<li><code>date_hierarchy = '[date_field]'</code> Adds a date-based navigation interface for that field.</li>
+<li>Use <code>filter_horizontal = ('field_name',)</code> to get 2-pane many-to-many widget.</li>
+</ul>
+</li>
+<li>Inline Admin<ul>
+<li>Remove empty rows: By default Django displays three empty rows in each inline 
+list. To prevent this add <code>extra = 0</code> to the Inline admin declaration.</li>
+<li>Remove Delete option: <code>can_delete = False</code></li>
+<li>Remove Add button: <code>max_num = 0</code></li>
+</ul>
+</li>
+<li>Admin Template<ul>
+<li>Object can be accessed as <code>original</code>.</li>
+<li>Model as <code>opts</code>.</li>
+</ul>
+</li>
+</ul>
+<h3 id="fomfield-for-foreignkey">Fomfield For ForeignKey</h3>
+<p>The <code>formfield_for_foreignkey</code> method on a ModelAdmin allows you to override 
+the default formfield for a foreign key field. For example, to return a subset of 
+objects for this foreign key field based on the user:</p>
+<pre><code>class MyModelAdmin(admin.ModelAdmin):
+    def formfield_for_foreignkey(self, db_field, request, **kwargs):
+        if db_field.name == "car":
+            kwargs["queryset"] = Car.objects.filter(owner=request.user)
+        return super(MyModelAdmin, self).formfield_for_foreignkey(db_field, request, **kwargs)
+</code></pre>
+<h2 id="commands">Commands</h2>
+<ul>
+<li><code>python manage.py runserver</code> Run Django development server. On a remote server use <code>python manage.py runserver 0.0.0.0:9000</code>; Project can then be visited using port <code>9000</code> on the server's IP.</li>
+<li><code>python manage.py test [app][.TestCase[.test]]</code> Run unit tests.</li>
+<li><code>python manage.py shell</code> Start interactive Python shell with Django environment settings. Uses iPython if it is available.</li>
+<li><code>python manage.py dumpdata --indent 2 --format xml auth.user</code> Create fixture.</li>
+<li><code>python manage.py help</code> List all available manage commands.</li>
+<li><code>python manage.py startapp appname</code> Create a new application.</li>
+</ul>
+<h3 id="reset-password-using-shell">Reset Password using shell</h3>
+<ol>
+<li><code>python manage.py shell</code></li>
+<li><code>from django.contrib.auth.models import User</code></li>
+<li><code>u=User.objects.get(username__exact='[userid]')</code></li>
+<li><code>u.set_password('[new_password]');</code></li>
+<li><code>u.save()</code></li>
+</ol>
+<h2 id="forms">Forms</h2>
+<ul>
+<li>Bound Form: Initial data is ignored if a form is bound. (e.g. <code>form = SampleForm(request.POST))</code>. This means that it is impossible to update field contents in code. Django actually checks that the <code>form.data[fieldname]</code> is immutable.</li>
+<li>Pass error into validated form: <code>form._errors['fieldname'] = ErrorList([u'Error message'])</code></li>
+<li>Template<ul>
+<li>Display field contents in template (works for ChoiceFields): <code>{{ form.instance.fieldname }}</code></li>
+<li>Access field id: <code>{{ field.auto_id }}</code></li>
+</ul>
+</li>
+</ul>
+<h2 id="models">Models</h2>
+<ul>
+<li><code>get_or_create</code> looks for an existing entry where all the data matches. If one of these is a numeric then it must be rounded to match the database contents for this processing to work. Also timestamps of rows created in unit tests may differ by 1 second - can cause intermittent problems of attempting to create duplicates.</li>
+<li>Proxy Models must be defined with the same <code>app_label</code> as the base model. Otherwise no permissions are found and access to the proxy is denied.</li>
+<li>If a model has a ForeignKey, it will have access to a Manager that returns all instances of the keyed model. By default, this Manager is named <code>foo_set</code>, where <code>foo</code> is the source model name, lowercased. This Manager returns Querysets.<br>
+If <code>Client</code> model has a many-to-many relationship to <code>User</code> then the following will return all the clients related to a specific user: <code>request.user.client_set.all()</code></li>
+<li>You can reverse filter on ForeignKeys merely by referring to the other model by lowercase name. E.g. <code>Blog.objects.filter(entry__authors__name='Lennon')</code>.</li>
+</ul>
+<h3 id="meta">Meta</h3>
+<ul>
+<li>Ordering of objects in <code>models.py</code> will be used when listing objects on Admin pages. E.g. <code>ordering = ['something__name', 'something_else__name']</code></li>
+<li><code>verbose_name_plural</code></li>
+</ul>
+<h3 id="natural-keys">Natural Keys</h3>
+<p>A natural key is a tuple of values that can be used to uniquely identify an object instance without using the primary key value. They can be used to serialise data into fixtures to avoid the problem of needing foreign-keyed data to always have the same primary key.</p>
+<p>Add a <code>get_by_natural_key</code> function to the model's manager which gets and returns the unique row which matches its parameters. Add a <code>natural_key</code> function to the model to return the tuple of data which uniquely identifies a model instance.</p>
+<p>Serialise the data using <code>dumpdata</code> by adding a <code>--natural</code> parameter. <code>python manage.py dumpdata --natural --indent 4 cm &gt; [app]/fixtures/initial_data.json</code>.</p>
+<h2 id="settings">Settings</h2>
+<ul>
+<li><code>LOGIN_REDIRECT_URL</code> Default: <code>/accounts/profile/</code>. The URL where requests are redirected after login when the <code>contrib.auth.login</code> view gets no next parameter.</li>
+</ul>
+<h2 id="templates">Templates</h2>
+<ul>
+<li>Iterate through ManyToManyField contents with <code>.all</code>: <code>{% for keyword in item.keywords.all %}{{ keyword }} {% endfor %}</code></li>
+<li><code>TEMPLATE_STRING_IF_INVALID = 'Missing variable %s'</code> Display missing variables in templates.</li>
+<li>Tags</li>
+<li><code>{{ value|date:"[format]" }}</code> Format as date.</li>
+<li><code>{{ value|join:", " }}</code> Will output the items in list value separated by ", ".</li>
+<li><code>|safe</code>, <code>|escape</code> and <code>|escapejs</code> templatetags control how values are added to templates. <code>|escapejs</code> Escapes characters for use in Javascript strings.</li>
+<li>Don't put comma after last item: <code>{% if forloop.last %}{% else %},{% endif %}</code></li>
+<li>Return data (not template) from view: return HttpResponse(data)</li>
+<li><code>from django.utils.html import strip_tags</code> Remove html tags from text.</li>
+</ul>
+<h3 id="iterate-through-field-choices">Iterate through field choices</h3>
+<pre><code>{% for id, label in form.banana.field.choices %}
+    {{ id }}': '{{ label }}'{% if forloop.last %}{% else %},{% endif %}
+{% endfor %}
+</code></pre>
+<h2 id="views">Views</h2>
+<ul>
+<li>To return no data to a request use <code>return HttpResponse('')</code></li>
+<li>Return data (not template) from view: <code>return HttpResponse(data)</code></li>
+<li>User <code>getlist()</code> to retrieve list from <code>request.GET</code>. E.g. <code>search_engine_ids = request.GET.getlist('search_engines', [])</code></li>
+<li>Use <code>from django.conf import settings</code> to access settings. This contains the application settings at runtime.</li>
+<li>Show SQL which will be run by adding <code>query.__str__()</code> to queryset.</li>
+<li>Return data (not template) from view: <code>return HttpResponse(data)</code></li>
+<li>Redirects: <code>from django.http import HttpResponseRedirect</code> then <code>return HttpResponseRedirect('/path/')</code></li>
+<li>Add <code>help = __doc__</code> to commands to reuse the docstring.</li>
+<li><code>@staff_member_required</code>: Decorator to ensure user is logged in and has <code>is_staff</code> set before allowing them access to a view. Import: <code>from django.contrib.admin.views.decorators import staff_member_required</code></li>
+</ul>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>

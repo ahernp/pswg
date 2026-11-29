@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Git</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <style>
+
+        </style>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+             <p>Updated: 2018-06-29 13:38:10</p>
+        </div>
+        <div id="content" role="main">
+            <h1 id="git">git</h1>
+<p>Version control system.</p>
+<h2 id="tips">Tips</h2>
+<p>Use <code>fetch</code> and <code>merge</code> instead of <code>pull</code> (<a href="https://longair.net/blog/2009/04/16/git-fetch-and-merge/">see</a>).</p>
+<h2 id="commands">Commands</h2>
+<ul>
+<li><code>git commit --amend</code> edit message of most recent commit.</li>
+<li><code>git branch -m new-name</code>: Rename branch.</li>
+<li><code>git push origin :old-name new-name</code>: Delete the old-name remote branch and push the new-name local branch.</li>
+<li><code>git diff develop master -- . ':(exclude)**/*.test.js'</code>: Non-test changes between branches.</li>
+<li><code>git reset HEAD~1</code>: Undo most recent commit.</li>
+<li><code>git add -A</code>: Stage all files (same as <code>-u</code> but also adds untracked files).</li>
+<li><code>git add -u</code>: Stage all tracked files (does all <code>git add</code> and <code>git rm</code> commands).</li>
+<li><code>git diff branch_1..branch_2</code>: Compare branches.</li>
+<li><code>git blame [file]</code>: Show what revision and author last modified each line of a file.</li>
+<li><code>git checkout -</code>: Checkout previous branch.</li>
+<li><code>git checkout [commit-id] [filename]</code>: Restore specific file from specific commit.</li>
+<li><code>git clone</code>: Get a copy from the upstream branch to prime your local repository.</li>
+<li><code>git commit -m "message"</code> to advance the current branch.</li>
+<li><code>git diff [filename]</code>: To see exactly what was modified.</li>
+<li><code>git fetch</code>: Update local cache of remote branch.</li>
+<li><code>git log -- [filename]</code>: Show commit history of a file.</li>
+<li><code>git log -p [filename]</code>: Show change history of a file (i.e. code changes).</li>
+<li><code>git log</code>: Show a log of all commits starting from HEAD back to the initial commit.</li>
+<li><code>git mv [filename1] [filename2]</code>: Rename a file in the repository.</li>
+<li><code>git reflog show</code>: List all local commits.</li>
+<li><code>git reset --hard [commit]</code>: Roll branch back to previous commit permanently erasing all newer commits.</li>
+<li><code>git reset HEAD [file]</code>: Unstage a Staged file.</li>
+<li><code>git revert HEAD</code>: Remove the most recent commit.</li>
+<li><code>git rm -f [filename]</code>: Remove file from the repository.</li>
+<li><code>git stash drop</code>: Delete most recent stashed changes.</li>
+<li><code>git stash pop</code>: Apply stashed changes and remove them from stash.</li>
+<li><code>git stash</code>: Moves uncommitted changes to the stash.</li>
+<li><code>git status</code>: Show which files have changed between the current project state and HEAD.</li>
+<li><code>git mv [filename1] [filename2]</code>: Rename a file in the repository.</li>
+</ul>
+<h2 id="life-cycle-of-a-change">Life Cycle of a change</h2>
+<ol>
+<li>Run git status.<ul>
+<li>Possibly run git stash to hide uncommitted changes.</li>
+</ul>
+</li>
+<li>Create Branch: <code>git branch &lt;new_branch&gt; &lt;current_branch&gt;</code>.</li>
+<li>Switch to new branch: <code>git checkout &lt;new_branch&gt;</code>.</li>
+<li>Make changes...</li>
+<li>Run <code>git status</code>.</li>
+<li>Stage all changes to tracked files: <code>git add -u</code> (or <code>git add -A</code> to add new files also).</li>
+<li>Run <code>git status</code>.</li>
+<li>Commit changes: <code>git commit -m "[comment]"</code>.</li>
+<li>Ensure current branch is up to date: <code>git fetch</code>.</li>
+<li>Merge branches; At each stage resolve any conflicts:<ol>
+<li>Switch to the parent branch: <code>git checkout [parent_branch]</code>.</li>
+<li>Ensure branch is up to date: <code>git fetch</code> followed by <code>git merge origin</code>.</li>
+<li>Switch to the new branch: <code>git checkout [new_branch]</code>.</li>
+<li>Merge parent with new_branch: <code>git merge [parent_branch]</code>. 
+Best to try merging this way first.</li>
+<li>Switch to the parent branch: <code>git checkout [parent_branch]</code>.</li>
+<li>Merge new_branch with parent_branch: <code>git merge [new_branch]</code>.</li>
+<li>Publish your changes: <code>git push</code>.</li>
+</ol>
+</li>
+<li>Delete new branch: <code>git branch -d [new_branch]</code>.</li>
+</ol>
+<h2 id="setup">Setup</h2>
+<p>Use <code>git init</code>: to create a new repository.</p>
+<p>Add a <code>.gitignore</code> file to the repositories root directory to exclude files from Git
+(<a href="https://github.com/ahernp/angular-django/blob/master/.gitignore">example</a>).</p>
+<h3 id="configuration-file">Configuration file</h3>
+<p><code>~/.gitconfig</code>:</p>
+<pre><code>[user]                                                                          
+    name = Paul Ahern                                                           
+    email = ahernp@ahernp.com                                                   
+[merge]                                                                         
+    tool = vimdiff                                                              
+[core]                                                                          
+    editor = vi                                                                 
+[alias]                                                                         
+    co = checkout                                                               
+    ci = commit                                                                 
+    st = status                                                                 
+    br = branch                                                                 
+    hist = log --pretty=format:\&quot;%h %ad | %s%d [%an]\&quot; --graph --date=short     
+[color]                                                                         
+    ui = auto                                                                   
+[push]                                                                          
+    default = simple                                                            
+
+# Use ssh instead of https                                                      
+[url &quot;git@github.com:&quot;]                                                         
+    insteadOf = https://github.com/ 
+</code></pre>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>

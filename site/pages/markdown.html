@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Markdown</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <style>
+
+        </style>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+             <p>Updated: 2022-02-11 20:54:38</p>
+        </div>
+        <div id="content" role="main">
+            <h1 id="markdown">Markdown</h1>
+<p>Examples of Markdown and corresponding output used on this site.</p>
+<p>The full Markdown syntax specification is available at 
+<a href="http://daringfireball.net/projects/markdown/syntax">http://daringfireball.net/projects/markdown/syntax</a>.</p>
+<p>This site uses the
+<a href="https://python-markdown.github.io/">python-markdown</a> 
+implementation with the 
+<a href="https://python-markdown.github.io/extensions/tables/">tables</a>
+and <a href="https://python-markdown.github.io/extensions/toc/">table of contents</a> extras.</p>
+<h2 id="inline">Inline</h2>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Markdown</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Emphasis</td>
+<td><code>*Emphasis*</code></td>
+<td><em>Emphasis</em></td>
+</tr>
+<tr>
+<td>Strong</td>
+<td><code>**Strong**</code></td>
+<td><strong>Strong</strong></td>
+</tr>
+<tr>
+<td>Code</td>
+<td><code>`Code`</code></td>
+<td><code>Code</code></td>
+</tr>
+<tr>
+<td>Link</td>
+<td><code>[ahernp.com](http://ahernp.com "Ahern, Paul")</code></td>
+<td><a href="http://ahernp.com" title="Ahern, Paul">ahernp.com</a></td>
+</tr>
+<tr>
+<td>Image</td>
+<td><code>![Paul Ahern](/media/img/ahernp200x200.png "Paul Ahern at Gougane Barra")</code></td>
+<td><img alt="Paul Ahern" src="/media/img/ahernp200x200.png" title="Paul Ahern at Gougane Barra" /></td>
+</tr>
+<tr>
+<td>Thumbnail</td>
+<td><code>[![Gougane](/media/img/thumb/Gougane.jpg "Church at Gougane Barra")](/media/img/Gougane.jpg)</code></td>
+<td><a href="/media/img/Gougane.jpg"><img alt="Gougane" src="/media/img/thumb/Gougane.jpg" title="Church at Gougane Barra" /></a></td>
+</tr>
+<tr>
+<td>Title</td>
+<td><code># Title</code></td>
+<td><h1>Title</h1></td>
+</tr>
+<tr>
+<td>Heading</td>
+<td><code>## Heading</code></td>
+<td><h2>Heading</h2></td>
+</tr>
+</tbody>
+</table>
+<h2 id="lists">Lists</h2>
+<p><code>* Item</code></p>
+<ul>
+<li>Item</li>
+</ul>
+<pre><code>1. Item
+1. Item
+</code></pre>
+<ol>
+<li>Item</li>
+<li>Item</li>
+</ol>
+<h3 id="nested">Nested</h3>
+<p>Indent each level by an additional 4 spaces.</p>
+<pre><code>1.  Install package **numlockx**.
+1.  Setup Local LAMP server for development:
+    1. `sudo tasksel install lamp-server`
+    1. `sudo apt-get install phpmyadmin`
+</code></pre>
+<ol>
+<li>Install package <strong>numlockx</strong>.</li>
+<li>Setup Local LAMP server for development:<ol>
+<li><code>sudo tasksel install lamp-server</code></li>
+<li><code>sudo apt-get install phpmyadmin</code></li>
+</ol>
+</li>
+</ol>
+<h2 id="block">Block</h2>
+<h3 id="code">Code</h3>
+<pre><code>Indent by a tab or 4 spaces.
+</code></pre>
+<p>Or use fenced code blocks:</p>
+<pre><code>```.python
+if a &gt; b:
+    pass
+```
+</code></pre>
+<pre><code class="language-python">if a &gt; b:
+    pass
+</code></pre>
+<h3 id="block-quote">Block Quote</h3>
+<pre><code>&gt; In a hole in the ground there lived a hobbit. 
+&gt; Not a nasty damp smelly hole filled with the
+&gt; ends of worms and things. Nor a dry sandy hole 
+&gt; with nothing in it to sit down on or eat. 
+&gt; This was a hobbit-hole and that means comfort.
+</code></pre>
+<blockquote>
+<p>In a hole in the ground there lived a hobbit. Not a nasty damp smelly hole filled with the
+ends of worms and things. Nor a dry sandy hole with nothing in it to sit down on or eat. 
+This was a hobbit-hole and that means comfort.</p>
+</blockquote>
+<h3 id="tables">Tables</h3>
+<pre><code>Header 1 | Header 2
+---------|---------
+Cell 1,1 | Cell 1,2
+Cell 2,1 | Cell 2,2
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Header 1</th>
+<th>Header 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cell 1,1</td>
+<td>Cell 1,2</td>
+</tr>
+<tr>
+<td>Cell 2,1</td>
+<td>Cell 2,2</td>
+</tr>
+</tbody>
+</table>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>

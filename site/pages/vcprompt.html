@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Vcprompt</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <style>
+
+        </style>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+             <p>Updated: 2018-06-27 09:11:47</p>
+        </div>
+        <div id="content" role="main">
+            <h1 id="vcprompt">vcprompt</h1>
+<p><code>vcprompt</code> is a Python program that prints a short string, to be included in your prompt, with information about the current working directory for various version control systems. Includes Subversion, Git and Mercurial.
+Installation</p>
+<ol>
+<li><code>sudo su</code></li>
+<li><code>curl -sL https://github.com/djl/vcprompt/raw/master/bin/vcprompt &gt; /usr/local/bin/vcprompt</code></li>
+<li>Add prompt to <code>~/.zshrc</code>: <code>PROMPT='%{$fg_bold[green]%}%p%{$fg[cyan]%}%c %{$fg_bold[blue]%}$(vcprompt)%{ $reset_color%}$ '</code></li>
+</ol>
+<p>Zsh: <code>PROMPT='%{$fg_bold[green]%}%p%{$fg[cyan]%}%c %{$fg_bold[blue]%}$(vcprompt)%{$reset_color%}$ '</code></p>
+<h3 id="sample-output">Sample Output</h3>
+<pre><code>~ $ cd ~/code/trunk/coresys                                  ~ (ahernp@tirion)
+coresys svn:trunk$ cd ~/Downloads/DMCM    ~/code/trunk/coresys (ahernp@tirion)
+DMCM git:master$ cd ~/Downloads/vcprompt      ~/Downloads/DMCM (ahernp@tirion)
+vcprompt hg:default$ dj151                ~/Downloads/vcprompt (ahernp@tirion)
+(dj151)coresys svn:branches/dj151$        ~/code/dj151/coresys (ahernp@tirion)
+</code></pre>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Mysql</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <style>
+
+        </style>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+             <p>Updated: 2018-06-26 20:58:19</p>
+        </div>
+        <div id="content" role="main">
+            <h1 id="mysql">MySQL</h1>
+<h2 id="sql">SQL</h2>
+<ul>
+<li>Show all data in a table: <code>SELECT * FROM [table];</code></li>
+<li>Vertical format results: <code>SELECT * FROM [table]\G</code></li>
+<li><code>SELECT [col], count(*) FROM [table] GROUP BY 1 HAVING count(*) &gt; 1;</code></li>
+<li><code>UPDATE [table] SET [col] = 0 where [col] is null;</code></li>
+<li><code>INSERT INTO [table] ([column1], [column2]) VALUES ([literal|now()]);</code></li>
+<li><code>INSERT INTO [table1] ([col1], [col2]) SELECT a.[col1], a.[col2] FROM [table2] a;</code></li>
+<li>Redirect output to file: <code>TEE [file]</code>. Stop redirect <code>NOTEE</code></li>
+<li>Run SQL file: <code>SOURCE [file]</code></li>
+</ul>
+<h2 id="meta">Meta</h2>
+<ul>
+<li>Database sizes: <code>SELECT table_schema 'Data Base Name', SUM(data_length + index_length) / 1024 / 1024 'Data Base Size in MB' FROM information_schema.TABLES GROUP BY table_schema;</code></li>
+<li>Number of rows per table: <code>SELECT table_name, FORMAT(table_rows,0) FROM information_schema.TABLES WHERE table_schema = '[database_name]';</code></li>
+<li>Show structure of tables: <code>SELECT table_name, ordinal_position, column_name, data_type, character_maximum_length FROM columns where table_schema = '[database]' order by 1,2;</code></li>
+<li>Rename table: <code>ALTER TABLE [table] RENAME [new_table];</code></li>
+<li>Rename column: <code>ALTER TABLE [table] CHANGE COLUMN [col] [new_col] varchar(32);</code></li>
+<li>Make an existing column nullable: Columns are nullable by default so just modify the column, leaving the NOT NULL clause off. E.g. <code>ALTER TABLE [table] MODIFY [boolean_column] BOOL;</code></li>
+<li>Show user access: <code>SHOW GRANTS FOR '[user]'@'localhost';</code></li>
+<li><code>CREATE USER '[user]'@'localhost' IDENTIFIED BY '[password]';</code></li>
+<li><code>GRANT ALL ON [database].* to [user]@localhost;</code></li>
+<li>List all users: <code>SELECT * FROM mysql.user;</code></li>
+<li>Refresh cached permissions: <code>FLUSH PRIVILEGES;</code></li>
+<li>List all databases on the sql server: <code>SHOW DATABASES;</code></li>
+<li>Switch to a database: <code>USE [database];</code></li>
+<li>See all the tables in the database: <code>SHOW TABLES;</code></li>
+<li>See database's field formats: <code>DESCRIBE [table];</code></li>
+<li>Delete a database: <code>DROP DATABASE [database];</code></li>
+<li>Delete a table: <code>DROP TABLE [table];</code></li>
+</ul>
+<h2 id="command-line">Command Line</h2>
+<ul>
+<li>To start server: <code>sudo /etc/init.d/mysql start</code></li>
+<li>To stop server: <code>sudo /etc/init.d/mysql stop</code></li>
+<li>To restart server: <code>sudo /etc/init.d/mysql restart</code></li>
+<li>To check the status of server: <code>sudo /etc/init.d/mysql status</code></li>
+<li>Login: <code>mysql -uroot -proot</code></li>
+<li>Create database: <code>mysql --user=root --execute="CREATE DATABASE if not exists [database] character set utf8"</code></li>
+</ul>
+<h2 id="mysqldump">mysqldump</h2>
+<ul>
+<li>Dump single table: <code>mysqldump -u[user] -p[password] [database] [table] &gt; [file]</code></li>
+<li>Data only: <code>mysqldump --password=[password] --skip-triggers --compact --no-create-info [database] &gt; [file]</code></li>
+<li>When dumping a live database use the <code>--lock-tables=false</code> option.</li>
+</ul>
+<h2 id="mycnf">.my.cnf</h2>
+<p>Create a <code>.my.cnf</code> configuration file in your home directory. Containing:</p>
+<pre><code>[client]
+user = &lt;userid&gt;
+password = &lt;password&gt;
+database = &lt;db_name&gt;
+[mysql]
+# Do not apply updates or deletes which lack where clauses
+safe-updates
+# Include database name in prompt
+prompt=\d&gt;\_
+</code></pre>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>

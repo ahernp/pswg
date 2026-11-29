@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Python</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <style>
+
+        </style>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+             <p>Updated: 2021-04-04 07:52:45</p>
+        </div>
+        <div id="content" role="main">
+            <h1 id="python">Python</h1>
+<div class="toc">
+<ul>
+<li><a href="#python">Python</a><ul>
+<li><a href="#notes">Notes</a><ul>
+<li><a href="#python-debugger">Python Debugger</a></li>
+<li><a href="#dictionaries">Dictionaries</a></li>
+<li><a href="#exceptions">Exceptions</a></li>
+<li><a href="#operators">Operators</a></li>
+<li><a href="#interaction-with-operating-system">Interaction with Operating System</a></li>
+<li><a href="#slicing">Slicing</a></li>
+</ul>
+</li>
+<li><a href="#recipes">Recipes</a><ul>
+<li><a href="#write-file">Write File</a></li>
+<li><a href="#remove-substring">Remove Substring</a></li>
+<li><a href="#display-progress-percentage">Display Progress Percentage</a></li>
+<li><a href="#convert-to-html-entities">Convert to HTML Entities</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+<h2 id="notes">Notes</h2>
+<ul>
+<li>Sample Script: <a href="/media/download/sample.py">sample.py</a>.</li>
+<li>List attributes of an object: <code>dir(object)</code>. </li>
+<li>Reference object attributes and values via: <code>object.__dict__</code>.</li>
+<li>Check if string is numeric: <code>s.isdigit()</code></li>
+<li>String and Integer formatting: <code>'%s%07d' % ('RPT', 7)</code> gives <code>RPT0000007</code>.</li>
+<li>Identify subclasses: <code>issubclass(A,B)</code> returns <code>True</code> if A is a subclass of B. (e.g. <code>issubclass(self.model,Config)</code>)</li>
+<li>Check for attribute: <code>hasattr(object,string)</code> Returns <code>True</code> if the string matches an attribute name.</li>
+<li>Use tuple packing and unpacking for atomicity: <code>x, y = y, x+y</code>.</li>
+<li>Use generator expressions instead of list comprehensions: <code>sum(i**2 for i in range(10))</code>.</li>
+<li>Use decorators to factor-out administrative logic.</li>
+<li>Use <code>with</code> to factor out temporary contexts: <code>with open('data.txt') as f:</code></li>
+<li>To use UTF-8 characters in code the module must begin with: <code># coding=UTF-8</code></li>
+<li>Classes:<ul>
+<li>Define <code>__repr__</code> to return representation of instance.</li>
+</ul>
+</li>
+<li>Function calls: Use keyword arguments and return multiple values as namedtuples.</li>
+<li>Sets: <code>set_literal = {1,2,3}</code></li>
+<li>Strings: Concatenate with <code>join</code>.</li>
+<li>Loops: Use <code>range</code>, <code>reversed</code>, <code>enumerate</code> (not for indices), <code>izip</code> (to combine iterables), <code>sorted(iterable[, key=function])</code>, <code>for... else:</code> Else clause executed on completion of <code>for</code> (i.e. skipped on <code>break</code>).<ul>
+<li><code>break</code> ends the entire loop; <code>continue</code> ends the current iteration.</li>
+</ul>
+</li>
+<li>Operators: Increment <code>[var] += 1</code>; Modulo <code>%</code>. Ternary operator: <code>x if a &gt; b else y</code> Return <code>x</code> if <code>a &gt; b</code> otherwise return <code>y</code>.<ul>
+<li><code>map(function, iterable)</code>: Apply function to each item in iterable and return iterable of results.</li>
+<li><code>reduce(function, iterable)</code>: Function takes two arguments. Apply function to first two items and then to result and next item. Repeat over iterable. Returns single result.</li>
+</ul>
+</li>
+</ul>
+<h3 id="python-debugger">Python Debugger</h3>
+<p>Add the following line to start a debug session at that point in the code at runtime:</p>
+<pre><code>import pdb; pdb.set_trace() # Start debugging
+</code></pre>
+<p>Commands (hit enter to repeat previous command):</p>
+<ul>
+<li><code>n</code> Next</li>
+<li><code>p [name]</code> Print (<code>pp</code> Pretty Print)</li>
+<li><code>c</code> Continue</li>
+<li><code>r</code> Continue to next Return</li>
+<li><code>s</code> Step Into</li>
+<li><code>l</code> List</li>
+<li><code>b</code> Breakpoint</li>
+<li><code>q</code> Quit</li>
+</ul>
+<h3 id="dictionaries">Dictionaries</h3>
+<ul>
+<li>Loop through keys and values in a dictionary: <code>for key, value in lookup_address.items()</code>.</li>
+<li>Retrieve matching value or default: <code>var = dict.get(key, default_value)</code>. Ditto and remove matching entry: <code>var = dict.pop(key, default_value)</code>.</li>
+<li>Use: <code>del d[key]</code> to delete.</li>
+<li>Key filter: <code>d = {k : d[k] for k in d if not k.startswith('r')}</code>.</li>
+<li>Construct from iterables: <code>d = dict(izip(keys, values))</code>.</li>
+<li>Calculate counters by looping through: <code>d[key] = d.get(key, 0) + 1</code>.</li>
+<li>Combine dictionaries: <code>d = ChainMap(command_line_args, os.environ, defaults)</code>.</li>
+</ul>
+<h3 id="exceptions">Exceptions</h3>
+<p>Access ongoing Exception information: <code>sys.exc_info()</code>:</p>
+<ul>
+<li>
+<p>Capture last line of traceback and line describing problem to include in a message:</p>
+<pre><code>from traceback import format_exc
+. . .
+except Exception as e:
+    trace_info = format_exc(sys.exc_info()).split("\n")[-4:-2]
+</code></pre>
+</li>
+<li>
+<p>Print traceback: <code>print('traceback %s' % (traceback.extract_tb(sys.exc_info()[2])))</code>.</p>
+</li>
+</ul>
+<h3 id="operators">Operators</h3>
+<ul>
+<li>Increment <code>[var] += 1</code>; Modulo <code>%</code>.</li>
+<li>Ternary operator: <code>x if a &gt; b else y</code> Return <code>x</code> is <code>a &gt; b</code> otherwise return <code>y</code> (equivalent to <code>a &gt; b ? x : y;</code> in Java).</li>
+</ul>
+<h3 id="interaction-with-operating-system">Interaction with Operating System</h3>
+<ul>
+<li>Directory containing current module: <code>cwd = os.path.realpath(os.path.dirname(__file__))</code></li>
+<li>Relative Paths: <code>DATABASE_NAME = os.path.expanduser('~/django-reversion/default.sqlite')</code> or <code>DATABASE_NAME = os.path.join(os.path.dirname(__file__), 'default.sqlite')</code></li>
+<li>Build path: <code>PROJECT_PATH = os.path.join(os.path.expanduser('~/code'), 'dmcm/project')</code></li>
+<li>Run command: <code>p = Popen("grep -r --include='*.py' \"%s\" %s" % (string.strip(), PROJECT_PATH), shell=True, stdout=PIPE)</code></li>
+<li>Run a script from the Python shell: <code>execfile("/home/ahernp/test.py")</code></li>
+<li>To find where a module was imported from check its <code>.__file__</code> attribute.</li>
+</ul>
+<h3 id="slicing">Slicing</h3>
+<ul>
+<li><code>a[start:end]</code> Items start through end-1.</li>
+<li><code>a[start:]</code> Items start through the rest of the array.</li>
+<li><code>a[:end]</code> Items from the beginning through end-1.</li>
+<li><code>a[:]</code> A copy of the whole array.</li>
+<li><code>a[::-1]</code> Reverse the array.</li>
+</ul>
+<p>A step value can be used with any of the above: <code>a[start:end:step]</code>. </p>
+<p>The <code>:end</code> value represents the first value that is not in the selected slice. The difference between end and start is the number of elements selected (if step is 1, the default). </p>
+<p>Also start or end may be a negative number, which means it counts from the end of the array instead of the beginning.</p>
+<ul>
+<li><code>a[-1]</code> Last item in the array.</li>
+<li><code>a[-2:]</code> Last two items in the array.</li>
+<li><code>a[:-2]</code> Everything except the last two items.</li>
+</ul>
+<p>Python is forgiving if there are fewer items than you ask for. For example, if you ask for <code>a[:-2]</code> and a only contains one element, you get an empty list instead of an error.</p>
+<h2 id="recipes">Recipes</h2>
+<h3 id="write-file">Write File</h3>
+<pre><code>import codecs
+def write_file(filename, data):
+    output_filepath = os.path.join(settings.PROJECT_DIR, filename)
+    output_file = codecs.open(output_filepath, 'w', 'utf-8')
+    output_file.write(data)
+    output_file.close()
+    print('Data written to %s' % (output_filepath))
+</code></pre>
+<p>Add to existing file: <code>open(output_filepath, 'a', 'utf-8')</code></p>
+<h3 id="remove-substring">Remove Substring</h3>
+<ol>
+<li>Find start of substring: <code>start_pos = big_string.index('/home/')</code></li>
+<li>Find end of substring: <code>end_pos = big_string.index("'",start_pos)</code></li>
+<li>Remove substring: <code>big_string = big_string[:start_pos] + big_string[end_pos:]</code></li>
+</ol>
+<p>To check if substring is present use: <code>start_pos = big_string.find('/home/')</code></p>
+<h3 id="display-progress-percentage">Display Progress Percentage</h3>
+<p>Calculate and display percentage progress:</p>
+<pre><code>rows = source_class.objects.using('legacy').all()
+total = len(rows)
+. . .
+for i, row in enumerate(rows):
+   . . .
+   percent = float(i) / total * 100
+   sys.stdout.write("\r%2.3f%%" % percent)
+   sys.stdout.flush()
+</code></pre>
+<p>Example shows percentage to three decimal places, to show percentage as integer use <code>"\r%2d%%"</code>.</p>
+<h3 id="convert-to-html-entities">Convert to HTML Entities</h3>
+<p>From Unicode: <code>u'Østlandet'.encode('ascii', 'xmlcharrefreplace')</code> gives <code>'&amp;#216;stlandet'</code>.</p>
+<p>From String: <code>'Østlandet'.decode('utf-8').encode('ascii', 'xmlcharrefreplace')</code> also gives <code>'&amp;#216;stlandet'</code>.</p>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>

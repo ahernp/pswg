@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Deduplicate</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <script type="text/javascript">
+            let inputString;
+            let outputString;
+            let pos = 0;
+            function sortDedup() {
+                inputString = document.getElementById("input").value;
+                let inputLines = inputString.split("\n");
+                inputLines.sort();
+                outputString = ""; pos = 0;
+                let lengthLess1 = inputLines.length - 1;
+                while (pos < lengthLess1) {
+                    if (inputLines[pos] != inputLines[pos + 1])
+                        outputString = outputString + inputLines[pos] + "\n";
+                    pos = pos + 1;
+                }
+
+                if (inputLines.length == 0 || inputLines.length == 1)
+                    outputString = inputString;
+                else
+                    outputString = outputString + inputLines[lengthLess1] + "\n";
+
+                document.getElementById("outputdata").value = outputString;
+            }
+            function copyToClipboard(id) {
+                let copyText = document.getElementById(id);
+                copyText.select();
+                copyText.setSelectionRange(0, 99999);
+                document.execCommand("copy");
+            }
+        </script>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+            <p>Tools</p>
+            <p><a href="/tools/cardgen.html" title="Cardgen">Cardgen</a></p>
+            <p><a href="/tools/compare.html" title="Compare">Compare</a></p>
+            <p><a href="/tools/dedup.html" title="Deduplicate">Dedup</a></p>
+            <p><a href="/tools/match.html" title="Match">Match</a></p>
+            <p><a href="/tools/slugify.html" title="Slugify">Slugify</a></p>
+            <p>Updated: Sat 2026-11-28 15:58:10</p>
+        </div>
+        <div id="content" role="main">
+    <h1>Sort and deduplicate</h1>
+    <p>Sort and remove duplicates from a list:</p>
+    <p><label>Input:<br />
+            <textarea id="input" rows="4" cols="56">
+Record3
+Record4
+Record4
+Record1</textarea></label></p>
+    <button onclick="sortDedup()">Run</button>
+    <button onclick="copyToClipboard('outputdata')">Copy output</button>
+    <p><label>Output:<br />
+            <textarea id="outputdata" rows="4" cols="56" readonly>
+Record1
+Record3
+Record4</textarea></label></p>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>

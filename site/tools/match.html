@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Match</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <script type="text/javascript">
+            let input;
+            let keys;
+            let exclude = false;
+            let output;
+            let inputPos = 0;
+            let keyPos = 0;
+            function processInputs() {
+                input = document.getElementById("input").value;
+                keys = document.getElementById("keys").value;
+                exclude = document.getElementById("exclude").checked;
+                let inputRecords = input.split("\n");
+                let keyRecords = keys.split("\n");
+                inputRecords.sort();
+                keyRecords.sort();
+                output = "";
+                inputPos = 0; keyPos = 0;
+                for (inputPos = 0; inputPos < inputRecords.length; inputPos++) {
+                    let matchFound = false;
+                    for (keyPos = 0; keyPos < keyRecords.length; keyPos++) {
+                        if (inputRecords[inputPos].indexOf(keyRecords[keyPos]) > -1) {
+                            matchFound = true;
+                            break;
+                        }
+                    }
+                    if ((!matchFound && exclude) || (matchFound && !exclude))
+                        output = output + inputRecords[inputPos] + '\n';
+                }
+                document.getElementById("output").value = output;
+            }
+            function copyToClipboard(id) {
+                let copyText = document.getElementById(id);
+                copyText.select();
+                copyText.setSelectionRange(0, 99999);
+                document.execCommand("copy");
+            }
+        </script>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+            <p>Tools</p>
+            <p><a href="/tools/cardgen.html" title="Cardgen">Cardgen</a></p>
+            <p><a href="/tools/compare.html" title="Compare">Compare</a></p>
+            <p><a href="/tools/dedup.html" title="Deduplicate">Dedup</a></p>
+            <p><a href="/tools/match.html" title="Match">Match</a></p>
+            <p><a href="/tools/slugify.html" title="Slugify">Slugify</a></p>
+            <p>Updated: Sat 2026-11-28 15:58:10</p>
+        </div>
+        <div id="content" role="main">
+    <h1>Match records</h1>
+    <p>Keep or exclude matching records.</p>
+    <p><label>Input:<br />
+            <textarea id="input" rows="4" cols="56">
+Record3
+Record4
+Record4
+Record1</textarea></label></p>
+    <p><label>Keys:<br />
+            <textarea id="keys" rows="4" cols="56">
+Record1
+Record4</textarea></label></p>
+    <p><label>Exclude matches:
+            <input id="exclude" type="checkbox" name="exclude" value="checked" /></label></p>
+
+    <button onclick="processInputs()">Match</button>
+    <button onclick="copyToClipboard('output')">Copy output</button>
+    <p><label>Output:<br />
+            <textarea id="output" rows="4" cols="56" readonly>
+Record4
+Record4
+Record1</textarea></label></p>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>

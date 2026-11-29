@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Slugify</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <script type="text/javascript">
+            function slugify() {
+                let input = document.getElementById("input").value.trim();
+                let uppercase = input.toUpperCase();
+                let lowercase = input.toLowerCase();
+                let slug = lowercase.replace(/\n/g, ' ')
+                    .replace(/[^a-z0-9 -]/g, '')
+                    .replace(/\s+/g, '-')
+                    .replace(/-+/g, '-');
+
+                document.getElementById("uppercase").value = uppercase;
+                document.getElementById("lowercase").value = lowercase;
+                document.getElementById("slug").value = slug;
+            }
+            function copyToClipboard(id) {
+                let copyText = document.getElementById(id);
+                copyText.select();
+                copyText.setSelectionRange(0, 99999);
+                document.execCommand("copy");
+            };
+        </script>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+            <p>Tools</p>
+            <p><a href="/tools/cardgen.html" title="Cardgen">Cardgen</a></p>
+            <p><a href="/tools/compare.html" title="Compare">Compare</a></p>
+            <p><a href="/tools/dedup.html" title="Deduplicate">Dedup</a></p>
+            <p><a href="/tools/match.html" title="Match">Match</a></p>
+            <p><a href="/tools/slugify.html" title="Slugify">Slugify</a></p>
+            <p>Updated: Sat 2026-11-28 15:58:10</p>
+        </div>
+        <div id="content" role="main">
+    <h1>Slugify</h1>
+    <p>
+        <label>Input:<br>
+            <input type="text" id="input" name="input" value="Once upon a time.">
+        </label>
+    </p>
+    <button onclick="slugify()">Slugify</button>
+    <p>
+        <label>Uppercase:<br>
+            <input type="text" id="uppercase" name="uppercase" value="ONCE UPON A TIME." readonly>
+            <button onclick="copyToClipboard('uppercase')">Copy</button>
+        </label>
+    </p>
+    <p>
+        <label>Lowercase:<br>
+            <input type="text" id="lowercase" name="lowercase" value="once upon a time." readonly>
+            <button onclick="copyToClipboard('lowercase')">Copy</button>
+        </label>
+    </p>
+    <p>
+        <label>Slug:<br>
+            <input type="text" id="slug" name="slug" value="once-upon-a-time" readonly>
+            <button onclick="copyToClipboard('slug')">Copy</button>
+        </label>
+    </p>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>

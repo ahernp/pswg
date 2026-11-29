@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Cardgen</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <script type="text/javascript">
+            function generate_cards() {
+                let delimiter = document.getElementById("delim").value;
+                let data_records = document.getElementById("datarecs").value.split('\n');
+                let template = document.getElementById("template").value;
+                // First data record contains labels
+                let labels = data_records[0].split(delimiter);
+                let output_string = '';
+                for (let i = 1; i < data_records.length; i++) {
+                    let curr_card = template;
+                    let curr_data = data_records[i].split(delimiter);
+                    for (let j = 0; j < curr_data.length; j++) {
+                        let curr_label = new RegExp(labels[j], "g");
+                        // Replace all occurrances of label with the equivalent data
+                        curr_card = curr_card.replace(curr_label, curr_data[j]);
+                    }
+                    output_string = output_string + curr_card + "\n";
+                }
+                document.getElementById("generatedcards").value = output_string;
+            }
+            function copyToClipboard(id) {
+                let copyText = document.getElementById(id);
+                copyText.select();
+                copyText.setSelectionRange(0, 99999);
+                document.execCommand("copy");
+            }
+        </script>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+            <p>Tools</p>
+            <p><a href="/tools/cardgen.html" title="Cardgen">Cardgen</a></p>
+            <p><a href="/tools/compare.html" title="Compare">Compare</a></p>
+            <p><a href="/tools/dedup.html" title="Deduplicate">Dedup</a></p>
+            <p><a href="/tools/match.html" title="Match">Match</a></p>
+            <p><a href="/tools/slugify.html" title="Slugify">Slugify</a></p>
+            <p>Updated: Sat 2026-11-28 15:58:10</p>
+        </div>
+        <div id="content" role="main">
+            <h1>Generate card output</h1>
+            <p>
+                Generate multiple cards from a single template by replacing
+                label/references with equivalent data.
+            </p>
+            <p>
+                <label>Data:<br />
+                    <textarea id="datarecs" rows="4" cols="56">
+#Name,#URL,#Description
+Google,www.google.com,Search engine.
+Amazon,www.amazon.co.uk,Bookshop.</textarea>
+                </label>
+            </p>
+            <p>Delimiter used in data: <input id="delim" type="text" size="1" value="," /></p>
+            <p>
+                <label>Template:<br />
+                    <textarea id="template" rows="4" cols="56">
+<li>#Name <a href="http://#URL" title="#Description"> #URL</a> #Description</li></textarea>
+                </label>
+            </p>
+            <button onclick="generate_cards()">Generate cards</button>
+            <button onclick="copyToClipboard('generatedcards')">Copy output</button>
+            <p>
+                <label>Output:<br />
+            <textarea id="generatedcards" rows="4" cols="56" readonly>
+<li>Google <a href="http://www.google.com" title="Search engine."> www.google.com</a> Search engine.</li>
+<li>Amazon <a href="http://www.amazon.co.uk" title="Bookshop."> www.amazon.co.uk</a> Bookshop.</li></textarea>
+                </label>
+            </p>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>

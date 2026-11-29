@@ -1,0 +1,26 @@
+# Feeds
+
+Home | Group | Feed
+---------|-------|--------
+[A Collection of Unmitigated Pedantry](https://acoup.blog) | History | [https://acoup.blog/feed/](https://acoup.blog/feed/)
+[Ahoy](https://www.youtube.com/channel/UCE1jXbVAGJQEORz9nZqb5bQ) | Leisure | [https://www.youtube.com/feeds/videos.xml?channel_id=UCE1jXbVAGJQEORz9nZqb5bQ](https://www.youtube.com/feeds/videos.xml?channel_id=UCE1jXbVAGJQEORz9nZqb5bQ)
+[Ancient History 101](https://shows.acast.com/ancient-history-101) | History | [https://feeds.acast.com/public/shows/ancient-history-101](https://feeds.acast.com/public/shows/ancient-history-101)
+[Biz &amp; IT - Ars Technica](https://arstechnica.com) | Tech | [http://feeds.arstechnica.com/arstechnica/technology-lab?format=xml](http://feeds.arstechnica.com/arstechnica/technology-lab?format=xml)
+[CGP Grey](https://www.youtube.com/channel/UC2C_jShtL725hvbm1arSV9w) | Leisure | [https://www.youtube.com/feeds/videos.xml?channel_id=UC2C_jShtL725hvbm1arSV9w](https://www.youtube.com/feeds/videos.xml?channel_id=UC2C_jShtL725hvbm1arSV9w)
+[Dan Carlin&#x27;s Hardcore History](http://www.dancarlin.com) | History | [http://feeds.feedburner.com/dancarlin/history?format=xml](http://feeds.feedburner.com/dancarlin/history?format=xml)
+[Dan Carlin&#x27;s Hardcore History: Addendum](http://dchhaddendum.libsyn.com/website) | History | [http://dchhaddendum.libsyn.com/rss](http://dchhaddendum.libsyn.com/rss)
+[Emperors of Rome](http://www.mattsmithpodcast.com) | History | [https://www.latrobe.edu.au/marketing/assets/podcasts/rssfeeds/caesar.xml](https://www.latrobe.edu.au/marketing/assets/podcasts/rssfeeds/caesar.xml)
+[GoodFellows: Conversations on Economics, History &amp; Geopolitics](https://goodfellows.podbean.com) | News | [https://feed.podbean.com/goodfellows/feed.xml](https://feed.podbean.com/goodfellows/feed.xml)
+[More or Less](http://www.bbc.co.uk/programmes/b006qshd) | Podcasts | [http://downloads.bbc.co.uk/podcasts/radio4/moreorless/rss.xml](http://downloads.bbc.co.uk/podcasts/radio4/moreorless/rss.xml)
+[Natalie Haynes Stands Up for the Classics](http://www.bbc.co.uk/programmes/b077x8pc) | History | [https://podcasts.files.bbci.co.uk/b077x8pc.rss](https://podcasts.files.bbci.co.uk/b077x8pc.rss)
+[Net Assessment](https://www.stimson.org/project/net-assessment/) | Podcasts | [https://netassessment.libsyn.com/rss](https://netassessment.libsyn.com/rss)
+[Odd Lots](https://bloomberg.com/podcasts/odd_lots) | Podcasts | [https://omny.fm/shows/odd-lots/playlists/podcast.rss](https://omny.fm/shows/odd-lots/playlists/podcast.rss)
+[Release notes from govuk-frontend](https://github.com/alphagov/govuk-frontend/releases) | Tech | [https://github.com/alphagov/govuk-frontend/releases.atom](https://github.com/alphagov/govuk-frontend/releases.atom)
+[Schneier on Security](https://www.schneier.com/) | Tech | [http://www.schneier.com/blog/index.xml](http://www.schneier.com/blog/index.xml)
+[School of War](https://www.thefp.com/s/school-of-war) | Podcasts | [https://feeds.megaphone.fm/school-of-war](https://feeds.megaphone.fm/school-of-war)
+[The Ancients](https://www.ancientalexandra.co.uk/) | History | [https://access.acast.com/rss/f2925f7a-eb08-471a-9958-387cb5ee6353](https://access.acast.com/rss/f2925f7a-eb08-471a-9958-387cb5ee6353)
+[The Django weblog](https://www.djangoproject.com/weblog/) | Tech | [https://www.djangoproject.com/rss/weblog/](https://www.djangoproject.com/rss/weblog/)
+[The Incomparable Mothership](https://www.theincomparable.com/theincomparable/) | Leisure | [http://feeds.theincomparable.com/theincomparable](http://feeds.theincomparable.com/theincomparable)
+[The Rest Is History](http://therestishistory.com) | History | [https://feeds.acast.com/public/shows/031c2dcb-c66c-42b5-819e-2452031fe4f9](https://feeds.acast.com/public/shows/031c2dcb-c66c-42b5-819e-2452031fe4f9)
+[The Week in Westminster](http://www.bbc.co.uk/programmes/b006qjfq) | News | [http://downloads.bbc.co.uk/podcasts/radio4/wpr/rss.xml](http://downloads.bbc.co.uk/podcasts/radio4/wpr/rss.xml)
+[Uncommon Knowledge](https://uncommonknowledgehoover.podbean.com) | News | [https://feed.podbean.com/uncommonknowledgehoover/feed.xml](https://feed.podbean.com/uncommonknowledgehoover/feed.xml)

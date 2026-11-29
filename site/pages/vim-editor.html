@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Vim editor</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <style>
+
+        </style>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+             <p>Updated: 2018-07-21 07:21:45</p>
+        </div>
+        <div id="content" role="main">
+            <h1 id="vim">Vim</h1>
+<div class="toc">
+<ul>
+<li><a href="#vim">Vim</a><ul>
+<li><a href="#comands">Comands</a><ul>
+<li><a href="#completion">Completion</a></li>
+<li><a href="#buffers-and-windows">Buffers and Windows</a></li>
+<li><a href="#marks">Marks</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#vimdiff">vimdiff</a><ul>
+<li><a href="#commands">Commands</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<h2 id="comands">Comands</h2>
+<ul>
+<li>Replace tabs with spaces: <code>:retab</code></li>
+<li>Make and source session file to restore vim state.<ul>
+<li>Make (create): <code>:mks session.vim</code></li>
+<li>Source (restore): <code>vim -S session.vim</code> or <code>:source session.vim</code></li>
+</ul>
+</li>
+<li>Change case: <code>gU</code> (to uppercase) or <code>gu</code> (to lowercase) followed by a movement.</li>
+<li><code>:noh</code> clear highlighting.</li>
+<li><code>:g/^/m0</code> reverse all lines.</li>
+<li><code>/[^\x00-\x7F]</code> find non-ascii characters.</li>
+<li>Multiline editing: <code>C-v</code> Visual-block mode; Highlight area; <code>I</code> Multiline Insert. Can also highlight multiple lines and then user <code>:normal</code> command to apply normal commands to the selection.</li>
+<li><code>i</code> Switch to edit mode, insert before cursor (<code>a</code> Insert after cursor; <code>I</code> Start of line; <code>A</code> End of line; <code>o</code> Insert new line after; <code>O</code> Insert new line before).</li>
+<li><code>:sort</code> Sort all or Visual selection.</li>
+<li><code>:[r]s/foo/bar/[a]</code> Replace. (e.g. <code>:%s/foo/bar/g</code> replace all 'foo' with 'bar'); Add 0 prefix to all lines beginning 2-9: <code>:%s/^[2-9]/0&amp;/g</code>; Replace double-space with tab <code>:%s/  /\t/g</code>. Remove carriage returns (<code>^M</code>) <code>:%s/^M//g</code> (Use <code>C-Q</code> <code>C-M</code> to enter <code>^M</code>).<ul>
+<li><code>[r]</code> Range: <code>nothing</code> Current line; <code>number</code> Line to change; <code>%</code> Entire file.</li>
+<li><code>[a]</code> Arguments: <code>nothing</code> Replace first occurrence; <code>g</code> Replace all occurrences; <code>i</code> Ignore case; <code>I</code> Don't ignore case; <code>c</code> Confirm (<code>y</code>, <code>n</code> to skip this match, <code>a</code> All, <code>q</code> Quit substitution).</li>
+<li><code>s</code> uses <code>\r</code> to represent newline character. To put a new line before "rate": <code>:%s/"rate"/"tier_from": "0",\r            "rate"/g</code></li>
+</ul>
+</li>
+<li>Activate spell checker (en-uk by default): <code>:set spell</code>. Use <code>z+=</code> in command mode to get correction suggestions.</li>
+<li>Disable smart indentation: <code>:set paste</code>; Re-enable: <code>:set paste!</code>.</li>
+<li>Vim help: Follow link with <code>C-]</code>. Find links with <code>/](.\{-}](</code></li>
+<li>Multiple Files:<ul>
+<li>Open multiple files at once: <code>vi *.json</code></li>
+<li>Show current buffers: <code>:ls</code></li>
+<li>Add another file: <code>:arga</code> (or remove/delete one with <code>:argd</code>)</li>
+<li>Run command on all files: <code>:argdo [command]</code> (e.g. change cmd to command and save with <code>argdo %s/cmd/command/ge ]( w</code>)</li>
+<li>Tabs: <code>:tabe [filename]</code> New tabWith; <code>gt</code> Next tab; <code>gT</code> Previous tab.</li>
+<li>Split screen: <code>:sp [filename]</code> Open new split; <code>C-w</code> then <code>w</code> For next split; <code>W</code> for previous split.</li>
+</ul>
+</li>
+<li><code>.</code> Replay last command. For more than one command use macros.</li>
+<li>Recording Macros: <code>q</code> Start macro-recording. Next <code>0-9a-zA-Z</code> is macro/buffer name (<code>q1</code> records the macro to buffer "1"). <code>q</code> again ends the recording. Replay the macro at any time using <code>@1</code>.</li>
+<li>Convert a dos/windows file (with CRLF/x0d0a line endings) to unix (Check file format with <code>:set ff? ffs?</code>):<ol>
+<li><code>:e ++ff=dos</code> Edit as dos file (if not doing so already).</li>
+<li><code>:setlocal ff=unix</code></li>
+<li><code>:w</code></li>
+</ol>
+</li>
+<li>Delete all lines:<ul>
+<li>Which do not contain <code>{{</code>: <code>:v/{{/d</code>. Variant of <code>:[range]v[global]/{pattern}/[cmd]</code>.</li>
+<li>Matching pattern: <code>:g/[pattern]/d</code> (e.g. <code>:g/@login_required/d</code>).</li>
+<li>Which do not begin with <code>-</code>: <code>:g!/^[-]/d</code></li>
+</ul>
+</li>
+<li>Save readonly file as root: <code>:w !sudo tee %</code>.</li>
+<li>Command history: Enter <code>:</code> or <code>/</code> and use up and down arrows to navigate history. Command line window: Type <code>q:</code> for commands, or <code>q/</code> for searches; <code>C-c C-c</code> to exit. History is stored in <code>~/.viminfo</code>, if no history is found then check you have update access to that file as it may have been created by <code>root</code>.</li>
+<li><code>/</code> Search forwards; <code>?</code> Search backwards; <code>n</code> Next match; <code>N</code> Previous match. <code>:%s/[pattern]//gn</code> Count matches in file. <code>*</code> Search for word under cursor (<code>#</code> Reverse search). <code>:g/[pattern]/#</code> Find all occurrences.</li>
+<li><code>:browse old</code> List recently opened files.</li>
+<li><code>u</code> Undo the last action (<code>U</code> Undo all the latest changes that were made to the current line; <code>C-r</code> Redo).</li>
+<li><code>v</code> Select block by character (<code>V</code> By line; <code>C-v</code> Block visual mode).</li>
+<li>On selected text: <code>~</code> Changecase. (<code>&gt;</code> Shift right; <code>&lt;</code> Shift left; <code>c</code> Change the highlighted text; <code>cc</code> Change line; <code>y</code> Yank; <code>yy</code> Yank line; <code>d</code> Delete; <code>dd</code> Delete line; <code>p</code> Paste after; <code>P</code> Paste before; <code>"_d</code> Delete and place in black-hole <code>_</code> register to reserve what had been yanked before).</li>
+<li>In Edit mode: <code>C-t</code> Increase indent; <code>C-d</code> Decrease indent.</li>
+<li><code>0</code> Start of line; <code>^</code> First non-blank character of the line; <code>w</code> Next word; <code>W</code> Next word, ignore punctuation; <code>e</code> Word-end; <code>E</code> Word-end, ignore punctuation; <code>b</code> Word-beginning; <code>B</code> Word-beginning, ignore punctuation; <code>ge</code> Previous word-ending; <code>gE</code> Previous word-ending, ignore punctuation; <code>g_</code> Last non-blank character of the line; <code>$</code> Last character of the line.</li>
+<li><code>G</code> Go to end of file; <code>:1</code> Start of file; <code>:[n]</code> Line number; <code>H</code> First line of the screen; <code>M</code> Middle line of the screen; <code>L</code> Last line of the screen.</li>
+<li><code>:![command]</code> Run external command:<ul>
+<li><code>:![command] %</code> Filter file through external command.</li>
+<li><code>:r![command]</code> Insert command output.</li>
+<li><code>:%!xxd</code> Run file through hexdump filter (<code>:%!xxd -r</code> Convert dump from hex back to binary).</li>
+</ul>
+</li>
+<li><code>:e .</code> File explorer (<code>:Sex</code> Open explorer in new window)</li>
+<li><code>:set nu</code> Show line numbers; <code>:set nu!</code> Hide line numbers.</li>
+</ul>
+<h3 id="completion">Completion</h3>
+<p>While you are typing, it's pretty common to use the same word over and over again. Using <code>C-p</code> Vim searches the currently typed text backwards for a word starting with the same characters as already typed. <code>C-x C-l</code> completes the whole line.</p>
+<p>If you're not sure how to type some word and you've enabled spell-checking (<code>:set spell</code>), you can type <code>C-x C-k</code> to do a dictionary lookup for the already typed characters.</p>
+<p>Use <code>^n</code> and <code>^p</code> to go back and forth in the suggestion list:</p>
+<ul>
+<li><code>^x^n</code> for JUST this file</li>
+<li><code>^x^f</code> for filenames</li>
+<li><code>^x^]</code> for tags only</li>
+<li><code>^x^l</code> whole line</li>
+<li><code>^n</code> for anything specified by the <code>complete</code> option</li>
+</ul>
+<h3 id="buffers-and-windows">Buffers and Windows</h3>
+<ul>
+<li><code>:b [N]</code> Switch to buffer <code>[N]</code>.</li>
+<li><code>:ls</code> or <code>:buffers</code> Show buffer list. Explanation:<ul>
+<li><code>%</code> Current window.</li>
+<li><code>#</code> Alternate buffer (switch using <code>:e#</code> or <code>:b#</code>).</li>
+<li><code>a</code> Active (loaded and visible).</li>
+<li><code>h</code> Hidden (loaded but not visible).</li>
+<li><code>+</code> Modified.</li>
+</ul>
+</li>
+<li><code>:bd</code> Unload the buffer and remove it from bufferlist (don't close Vim, even on the last buffer).</li>
+<li><code>:bun</code> unload the buffer but stay in bufferlist.</li>
+<li><code>:sp [N]</code> split current window and edit buffer <code>[N]</code>.</li>
+<li><code>:w</code> Write the current buffer to disk.</li>
+<li><code>:e file</code> Load a file from disk.</li>
+<li><code>:q</code> Closes current window (and Vim if it's the last one).</li>
+<li><code>:new</code> New empty window.</li>
+<li><code>:on</code> close all windows but the active one (<code>C-w o</code>).</li>
+<li><code>C-w</code> and <code>h j k l</code> Move between windows.</li>
+<li><code>C-w =</code> equalise window sizes.</li>
+</ul>
+<h3 id="marks">Marks</h3>
+<p>Vim automatically sets various marks like</p>
+<ul>
+<li><code>0-9</code> Last 10 positions of closed files (<code>0</code> the last, <code>1</code> the last but one).</li>
+<li><code>&lt;</code> and <code>&gt;</code> Left and right position of marked texts.</li>
+<li><code>(</code> and <code>)</code> Start or end of the current sentence.</li>
+<li><code>{</code> and <code>}</code> Start or end of the current paragraph.</li>
+<li><code>[</code> and <code>]</code> First or last character of the last yanked or changed text.</li>
+<li><code>.</code> Last change.</li>
+<li><code>'</code> or <code>`</code> Position before the last jump.</li>
+<li><code>"</code> Position before the last exit of the file (local to a file).</li>
+<li><code>^</code> position of the last insert-stop.</li>
+</ul>
+<p>To set a manual mark, use <code>m[a-zA-Z]</code>. To jump to one of the marks (manual or automatic) you can choose between <code>'</code> and <code>`</code>:</p>
+<ul>
+<li><code>'</code> Sets the cursor to the first non-blank character in the marked line.</li>
+<li><code>`</code> Sets the cursor to the exact position where the mark was set.</li>
+</ul>
+<p>There is a little difference between lower-case and upper-case characters:</p>
+<ul>
+<li><code>a-z</code> Are local to a file.</li>
+<li><code>A-Z</code> Are stored and available over sessions (associated with a file).</li>
+</ul>
+<p>You can use <code>L</code> for your work-log and <code>T</code> for your time-table for example, and quickly update the information there.</p>
+<p>For example you can jump to the last known position of a file before it was closed by typing <code>`"</code> (it's easy to configure Vim to do it automatically at start).</p>
+<p>To get a list of all marks Vim knows about type <code>:marks</code>. To delete marks use <code>:delmarks</code> (<code>:delmarks a b c</code> removes marks <code>a</code> and <code>b</code> and <code>c</code>, to delete all marks use <code>:delmarks!</code>).</p>
+<h1 id="vimdiff">vimdiff</h1>
+<p><code>vimdiff file1 file2</code> highlights differences between files.</p>
+<h2 id="commands">Commands</h2>
+<ul>
+<li><code>]c</code> jump to next change (<code>[c</code> previous change).</li>
+<li><code>:diffget [buffer_id]</code> replace current change with equivalent in other buffer.</li>
+<li><code>C-W C-W</code> switch to the other buffer.</li>
+<li><code>:diffupdate</code> refresh display.</li>
+<li><code>:colorscheme evening</code> change colours.</li>
+<li><code>:ls</code> list buffers.</li>
+<li><code>zo</code> open folded text.</li>
+<li><code>zc</code> close folded text .</li>
+<li><code>:syntax off</code></li>
+<li>If using only two buffers:<ul>
+<li><code>do</code> get change from other buffer.</li>
+<li><code>dp</code> put the changes from current buffer into the other.</li>
+</ul>
+</li>
+</ul>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>

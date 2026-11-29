@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Linux</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <style>
+
+        </style>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+             <p>Updated: 2018-06-26 20:57:57</p>
+        </div>
+        <div id="content" role="main">
+            <h1 id="linux">Linux</h1>
+<h2 id="general-tips">General tips</h2>
+<ul>
+<li>When you get a "file system is read only" error on a USB drive (mounted at sdb1) try unmounting and remounting as read/write with the following command: <code>sudo mount -o remount,rw /dev/sdb1</code>.</li>
+<li>Linux interprets <strong>#!</strong> (called a shebang), when they are the first two characters in a text file, as indicating that the file is a script and the rest of the line gives the absolute path of the interpreter. E.g. Bash <code>#!/bin/sh</code>; Python 3.1 <code>#!/usr/bin/python3.1</code>.</li>
+</ul>
+<h2 id="bashzsh-command-line">Bash/zsh Command Line</h2>
+<ul>
+<li>Make the command-line prompt reflect Version Control using <a href="/vcprompt/">vcprompt</a>.</li>
+<li>Terminal Multiplexer Byobu
+(<a href="http://manpages.ubuntu.com/manpages/natty/en/man1/byobu.1.html">Man Page</a>;
+Add new terminal: <code>F2</code>; Scroll through terminals: <code>F3</code> and <code>F4</code>).</li>
+<li>Change your password: <code>passwd</code></li>
+<li>Repeatedly run command: <code>watch -d -n 0.5 [command]</code></li>
+<li>Count number of files in current directory: <code>ls -l | wc -l</code></li>
+<li>Search for string in files (include sub-directories): <code>grep -rl "string" *</code>.</li>
+<li>Delete all empty <code>.xml</code> files: <code>find . -name "*.xml" -size 0 -exec rm {} \;</code>.</li>
+<li>Recursively remove folders and their contents: <code>rm -rf</code>.</li>
+<li>List files with <strong>/</strong> added to directory names and <strong>*</strong> to executables: <code>ls -F</code>.</li>
+<li>Mass rename: <code>zmv -n (*).txt $1.tmp</code> (<code>-n</code> option shows result but does not make the change)</li>
+<li>Checksum: <code>md5sum ubuntu-10.04-desktop-i386.iso</code>.</li>
+<li>Find which executable will be used: <code>which python</code>.</li>
+<li>Change to the previous working directory: <code>cd -</code>.</li>
+<li>Substitution: <code>!$</code> Repeats last argument of previous command; <code>!!</code> Repeat previous line command; <code>^foo^bar^</code> Repeat the previous shell command but replace string "foo" with "bar".</li>
+<li><code>echo $?</code>: Display exit code.</li>
+<li><code>su userid</code>: Switch User.</li>
+<li>traceroute and ping combined: <code>mtr google.com</code>.</li>
+<li>Run graphical application as root: <code>gksudo nautilus</code>.</li>
+<li>Create link: <code>ln [-s] file [link]</code>.</li>
+<li>Reconnect to network connection by restarting network manager service: <code>sudo service network-manager restart</code>.</li>
+<li>Monitor several logs: <code>tail -f [logfile1] [logfile2]...</code>.</li>
+<li><code>df</code>: Show disk usage.</li>
+<li>Job Control: <code>jobs</code> List background jobs; <code>bg [jobspec]</code> Run job in background; <code>fg [jobspec]</code> Bring specific or most recent job to foreground; <code>kill %1</code> Kill first listed job.</li>
+</ul>
+<h2 id="ultimate-linux-shutdown-process">Ultimate Linux Shutdown Process</h2>
+<p>If all is stuck, and even Ctrl+Alt+backspace does not work, remember this mnemonic: <strong>R</strong>aising <strong>S</strong>kinny <strong>E</strong>lephants <strong>I</strong>s <strong>U</strong>tterly <strong>B</strong>oring:</p>
+<ul>
+<li>ALT+SysRq+<strong>r</strong> (put keyboard in raw mode)</li>
+<li>ALT+SysRq+<strong>s</strong> (sync the disk)</li>
+<li>ALT+SysRq+<strong>e</strong> (terminate all processes)</li>
+<li>ALT+SysRq+<strong>i</strong> (kill all processes)</li>
+<li>ALT+SysRq+<strong>u</strong> (remount all file systems read only)</li>
+<li>ALT+SysRq+<strong>b</strong> (reboot the system)</li>
+</ul>
+<p>(SysRq is the same button as print screen on most keyboards)</p>
+<p>Less drastically, you can use ALT+SysRq+<strong>k</strong> to kill all processes on the current virtual console (has the effect of restarting the X server).</p>
+<p>SysRq is disabled by default so you will have to edit <code>/etc/sysctl.conf</code> and change the <code>kernel.sysrq</code> value to <code>1</code> (and then reboot) to enable these shortcut keys.</p>
+<h2 id="ubuntu">Ubuntu</h2>
+<h3 id="settings">Settings</h3>
+<ul>
+<li>Bulk change file associations: <code>sudo vi /usr/share/applications/defaults.list</code><ul>
+<li><code>:%s/gedit/geany/g</code> Change default text editor from gedit to geany.</li>
+</ul>
+</li>
+<li>Prevent keyobard resetting to US layout after reboot:<ol>
+<li>In <code>dconf-editor</code>, navigate to <code>desktop &gt; ibus &gt; general</code>.</li>
+<li>Enable <code>use-system-keyboard-layout</code>.</li>
+</ol>
+</li>
+<li>Disable auto-open of Nautilus on drive mount: <code>gsettings set org.gnome.desktop.media-handling automount-open false</code></li>
+<li>Stop Wifi being activated after boot (<a href="http://www.hecticgeek.com/2012/10/ubuntu-automatically-turns-on-bluetooth-fix/">from</a>):<ol>
+<li><code>sudo vi /etc/rc.local</code></li>
+<li>Add line: <code>rfkill block wifi</code></li>
+<li>Also, to keep Bluetooth deactivated): <code>rfkill block bluetooth</code></li>
+</ol>
+</li>
+<li>Enable <code>Ctrl+Alt+Backspace</code> to restart the X server, to recover after the Desktop Environment freezes:<ol>
+<li><code>sudo dpkg-reconfigure keyboard-configuration</code></li>
+<li>Accept first 5 keyboard options.</li>
+<li>Choose <code>Yes</code> to use <code>Control+Alt+Backspace</code> to terminate the X server.</li>
+</ol>
+</li>
+</ul>
+<h3 id="opendns">OpenDNS</h3>
+<p>Add OpenDNS servers by editing <code>/etc/dhcp3/dhclient.conf</code> and appending the following line to the document:</p>
+<pre><code>prepend domain-name-servers 208.67.222.222,208.67.220.220;
+</code></pre>
+<h3 id="logout-keyboard-shortcut">Logout Keyboard Shortcut</h3>
+<p>To re-enable Control+Alt+Backspace shortcut to kill the X server:</p>
+<ol>
+<li>Open Keyboard preferences.</li>
+<li>Choose Layouts Tab.</li>
+<li>Press Options Button.</li>
+<li>Find "Key sequence to kill the x server' option on list.</li>
+<li>Tick to enable.</li>
+</ol>
+<h3 id="monitor-network-usage">Monitor Network Usage</h3>
+<ol>
+<li>Install vnstat: <code>sudo apt-get install vnstat</code>.</li>
+<li>Create database: <code>sudo vnstat -u -i eth0</code>.</li>
+<li>Show monthly usage: <code>vnstat -m</code>.</li>
+</ol>
+<h2 id="lost-password">Lost Password</h2>
+<p>Steps to recover lost password in Ubuntu:</p>
+<ol>
+<li>Choose your Recovery Mode from Grub menu.</li>
+<li>On the Recovery Menu choose "Drop to root shell prompt".</li>
+<li>At the command prompt enter <code>ls /home</code> to list Userids. (optional)</li>
+<li>Enter <code>passwd &lt;userid&gt;</code> to change the password of that Userid.</li>
+<li>Enter <code>exit</code>.</li>
+<li>On the Recovery Menu choose "Resume Normal Boot".</li>
+</ol>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>

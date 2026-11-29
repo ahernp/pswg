@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Mojibake</title>
+        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />
+        <link href="/static/css/pure-min.css" rel="stylesheet" />
+        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />
+        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">
+        <link href="/static/css/styles.css" rel="stylesheet">
+        <style>
+
+        </style>
+    </head>
+    <body>
+        <div id="navigator" role="navigation" class="noprint">
+            <a id="logo" href="/pages/ahernp-com.html">
+                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
+            </a>
+             <p>Updated: 2023-11-20 10:19:25</p>
+        </div>
+        <div id="content" role="main">
+            <h1 id="mojibake">Mojibake</h1>
+<p>Problems with encoding are called mojibake (文字化け): "unintelligible sequence of characters".</p>
+<table class="non-datatable">
+<thead>
+<tr>
+<th>Type</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NOT mojibake</td>
+<td>Minä tykkään Unicodesta!</td>
+</tr>
+<tr>
+<td>UTF-8 shown as ISO-8859-1</td>
+<td>MinÃ¤ tykkÃ¤Ã¤n Unicodesta!</td>
+</tr>
+<tr>
+<td>ISO-8859-1 shown as UTF-8</td>
+<td>Min� tykk��n Unicodesta!</td>
+</tr>
+</tbody>
+</table>
+
+<ul>
+<li>8-bit encoding can encode/decode everything</li>
+<li>UTF-8 uses '�' in case of errors</li>
+<li>Can be caused by <a href="https://cmosshoptalk.com/2019/03/19/smart-apostrophes-cmos-6-117/">smart apostrophes</a> from unsupported fonts: Right or close quotation mark used as apostrophe.</li>
+<li>ISO-8859-1 was the default character in HTML 4.01. The first part of ISO-8859-1 (entity numbers from 0-127) is the original ASCII character-set. It contains numbers, upper and lowercase English letters, and some special characters.</li>
+</ul>
+        </div>
+        <script src="/static/js/jquery-3.3.1.min.js"></script>
+        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
+        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>
+        <script src="/static/js/index.js"></script>
+    </body>
+</html>
