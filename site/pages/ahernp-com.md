@@ -67,7 +67,7 @@ Social:
 
 This site:
 [Django](https://www.djangoproject.com/ "Web development framework")
-[GitHub](https://github.com/ahernp/ahernp.com)
+[GitHub](https://github.com/ahernp/pswg)
 [Svelte](https://svelte.dev/ "Javascript frontend framework")
 
 Web:

@@ -1,3 +1,4 @@
+import argparse
 from datetime import datetime, UTC
 
 from pathlib import Path
@@ -17,7 +18,7 @@ def get_time_metadata(file_path: Path):
     )
 
 
-def generate_html(file_path: Path, blog_page: bool = False):
+def generate_html(file_path: Path, all: bool, blog_page: bool = False):
     if file_path.suffix == ".md":
         md_file_name = file_path.name
         page_name = md_file_name[:-3]
@@ -68,11 +69,14 @@ def write_map(title: str, page_name: str, markdown: str):
         outfile.write(html)
 
 
-def main():
-    sitemap_rows = [generate_html(file_path) for file_path in PAGES_PATH.iterdir()]
+def main(all: bool):
+    sitemap_rows = [
+        generate_html(file_path, all=all) for file_path in PAGES_PATH.iterdir()
+    ]
     sitemap_rows = [row for row in sitemap_rows if row is not None]
     blog_archive_rows = [
-        generate_html(file_path, blog_page=True) for file_path in BLOG_PATH.iterdir()
+        generate_html(file_path, all=all, blog_page=True)
+        for file_path in BLOG_PATH.iterdir()
     ]
     blog_archive_rows = [row for row in blog_archive_rows if row is not None]
 
@@ -87,4 +91,11 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(
+        prog="PROG", formatter_class=argparse.MetavarTypeHelpFormatter
+    )
+    parser.add_argument(
+        "--all", default=False, type=bool, help="Regenerate all HTML files"
+    )
+    args = parser.parse_args()
+    main(all=args.all)

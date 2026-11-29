@@ -1,3 +1,4 @@
+import argparse
 import csv
 from datetime import datetime, timedelta
 from time import mktime
@@ -7,7 +8,6 @@ import feedparser
 from common import markdown_to_html, template, ROOT_PATH
 
 FEEDREADER_PATH = ROOT_PATH / "feedreader"
-FEED_WINDOW_START = datetime.now() - timedelta(days=7)
 NOW = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
 
@@ -33,18 +33,19 @@ class FeedreaderEntry:
         self.summary = summary
 
 
-def poll_feed(xml_url: str):
+def poll_feed(xml_url: str, days=int):
     feed_from_xml = feedparser.parse(xml_url)
     feed_title = feed_from_xml.feed.title
     entries = feed_from_xml.entries
     feedreader_entries: [FeedreaderEntry] = []
+    feed_window_start = datetime.now() - timedelta(days=days)
 
     for entry in entries:
         published = entry.get("published")
         published_parsed = entry.get("published_parsed")
         if (
             published_parsed is None
-            or datetime.fromtimestamp(mktime(published_parsed)) < FEED_WINDOW_START
+            or datetime.fromtimestamp(mktime(published_parsed)) < feed_window_start
         ):
             continue
         link = entry.link if hasattr(entry, "link") else entry.links[0].href
@@ -106,7 +107,7 @@ def write_feeds(feeds: [dict]):
         outfile.write(html)
 
 
-def main():
+def main(days: int):
     with open(FEEDREADER_PATH / "feeds.csv", mode="r") as csv_file:
         feeds_reader = csv.DictReader(csv_file, delimiter="|")
         feeds = [row for row in feeds_reader]
@@ -116,7 +117,7 @@ def main():
     for count, feed in enumerate(feeds, start=1):
         feed_url = feed["Feed URL"]
         print(f"Polling ({count}/{number_of_feeds}) {feed_url}")
-        feedreader_entries += poll_feed(feed_url)
+        feedreader_entries += poll_feed(feed_url, days=days)
     feedreader_entries.sort(
         key=lambda feedreader_entry: feedreader_entry.published_datetime, reverse=True
     )
@@ -133,4 +134,11 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(
+        prog="PROG", formatter_class=argparse.MetavarTypeHelpFormatter
+    )
+    parser.add_argument(
+        "--days", default=7, type=int, help="Number of days window for feed entries"
+    )
+    args = parser.parse_args()
+    main(days=args.days)
