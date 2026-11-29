@@ -5,7 +5,7 @@ from time import mktime
 
 import feedparser
 
-from common import markdown_to_html, template, ROOT_PATH
+from common import ROOT_PATH, markdown_to_html, template
 
 FEEDREADER_PATH = ROOT_PATH / "feedreader"
 NOW = datetime.now().strftime("%Y-%m-%d %H:%M:%S")

@@ -1,10 +1,8 @@
 import argparse
-from datetime import datetime, UTC
-
+from datetime import UTC, datetime
 from pathlib import Path
 
-from common import markdown_to_html, template, ROOT_PATH
-
+from common import ROOT_PATH, markdown_to_html, template
 
 PAGES_PATH = ROOT_PATH / "pages"
 BLOG_PATH = PAGES_PATH / "blog"
