@@ -2,7 +2,7 @@
 
 Personal Website of Paul Ahern.
 
-Static website with some Javascript widgets. Visit [here](http://ahernp.com/pages/ahernp-com/).
+Static website with some Javascript widgets. Visit [here](http://ahernp.com).
 
 *Maximum functionality for minimum developer effort.*
 

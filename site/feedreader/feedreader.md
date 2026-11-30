@@ -1,5 +1,64 @@
 # Feedreader
 
+**The Rest Is History** (Mon, 30 Nov 2026 00:05:00 -0000)
+[https://pdst.fm/e/traffic.megaphone.fm/GLT1518892138.mp3](https://pdst.fm/e/traffic.megaphone.fm/GLT1518892138.mp3)
+Did humans drive mammoths and other Ice Age giants to extinction? What did medieval people think they were? And, who was Eugene Pfizenmayer, the man determined to find them?&nbsp;&nbsp;
+
+
+
+Join Tom and Dominic as they travel all the way back to the Ice Age to explore the history of mammoths, the hazardous mission to discover them, the origins of humans, and the Great Dying perpetrated by the most invasive species on earth.&nbsp;
+
+
+
+⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.
+
+
+
+To read our new newsletter, sign up at:&nbsp;⁠⁠therestishistory.com/newsletters⁠⁠_______
+
+
+
+Advertise with us:&nbsp;⁠Partnerships@goalhanger.com⁠
+
+_______
+
+
+
+Sign up to Revolut at revolut.com/trih and get £20 when you spend. 18+, end date 30/06/2027 and promotion T&amp;C's apply. Revpoints T&amp;C's apply.
+
+_______
+
+
+
+Check out Ask the Archives at ask-the-archives.com and get started with Claude at Claude.ai/restishistory
+
+
+
+_______
+
+Twitter:
+
+@TheRestHistory
+
+@holland_tom
+
+@dcsandbrook
+
+
+
+Video Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;
+
+Social Producer: Harry Balden
+
+Producers: Tabby Syrett & Aaliyah Akude&nbsp;
+
+Senior Producer: Callum Hill&nbsp;&nbsp;
+
+Executive Producer: Dom Johnson
+Learn more about your ad choices. Visit podcastchoices.com/adchoices
+
+---
+
 **The Ancients** (Sun, 29 Nov 2026 03:00:00 GMT)
 [https://shows.acast.com/the-ancients/episodes/battle-of-plataea-spartas-finest-hour](https://shows.acast.com/the-ancients/episodes/battle-of-plataea-spartas-finest-hour)
 <p>In 479 BC, with Athens sacked for a second time, the fate of Greece hung in the balance. Facing Mardonius’ massive Persian force, a Spartan-led coalition marched north for a final, decisive stand. </p><br /><p>Tristan Hughes and Roel Konijnendijk relive the brutal clash, botched retreats, and desperate heroism, including a survivor of Thermopylae fighting to reclaim his honour, that finally shattered the Persian invasion.</p><br /><p><strong>MORE</strong></p><p><strong>Herodotus: The Father of History</strong></p><p><a href="https://podcasts.apple.com/gb/podcast/herodotus-the-father-of-history/id1520403988?i=1000755128972" rel="noopener noreferrer" target="_blank">Listen on Apple</a></p><p><a href="https://open.spotify.com/episode/1u1NNUgTG3jSc02P57IR7u" rel="noopener noreferrer" target="_blank">Listen on Spotify</a></p><br /><p><strong>Xerxes the Great</strong></p><p><a href="https://podcasts.apple.com/us/podcast/xerxes-the-great/id1520403988?i=1000744989036" rel="noopener noreferrer" target="_blank">Listen on Apple</a></p><p><a href="https://open.spotify.com/episode/34TuppA48iL0ZnzJCUVmF6" rel="noopener noreferrer" target="_blank">Listen on Spotify</a></p><br /><p><strong>The Ancients is now on YouTube! Watch here: <a href="https://www.youtube.com/@TheAncientsPodcast" rel="noopener noreferrer" target="_blank">@TheAncientsPodcast</a></strong></p><br /><p>Presented by Tristan Hughes. Editor is Aidan Lonergan. Produced by Joseph Knight and Georgie Turner. Studio manager is Hanif Hussain, production manager is Beth Donaldson, channel manager is Tilda Furubrink. The senior producer is Anne-Marie Luff.</p><p>All music courtesy of Epidemic Sounds</p><p><em>The Ancients is a History Hit podcast.</em></p><p>History Hit is part of Little Dot Studios, a Certified B Corp™</p><br /><p><strong>Sign up to History Hit for hundreds of hours of original documentaries, with a new release every week, PLUS early ad-free podcasts and exclusive subscriber-only episodes every fortnight. Sign up at <a href="https://www.historyhit.com/subscribe" rel="noopener noreferrer" target="_blank">https://www.historyhit.com/subscribe</a>.</strong></p>
@@ -283,60 +342,3 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices
 **Odd Lots** (Mon, 23 Nov 2026 09:00:00 +0000)
 [https://omny.fm/shows/odd-lots/what-a-town-full-of-vibecoders-says-about-the-chinese-economy](https://omny.fm/shows/odd-lots/what-a-town-full-of-vibecoders-says-about-the-chinese-economy)
 <p>According to Stanford's AI Index, 84% of people surveyed in China say they are optimistic about AI. In the US, by contrast, 38% of those surveyed say they are optimistic. That's a big gulf in enthusiasm, and you can see it borne out in the stories you read. While in the US we hear about AI doomsday scenarios, in China, you'll hear about grandmas who are obsessed with using OpenClaw. Journalist Afra Wang has spent a lot of time in mainland China reporting from the country's AI hotbed &mdash; in a vibecoding-obsessed town outside of Hangzhou; at the for-profit schools where influencers are teaching everyday people how to use the technology; and the content studios that are pumping out AI microdramas. She understands, better than most, how AI is reshaping everyday life in China, and for today's episode, we talk to her about her reporting on AI in China and how the technology is actually diffusing into Chinese society.</p> <p>Only Bloomberg.com subscribers can get the <em>Odd Lots</em> newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p> <p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the <em>Odd Lots</em> Newsletter</a><br />Join the conversation: <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p><p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>
-
----
-
-**The Rest Is History** (Mon, 23 Nov 2026 00:05:00 -0000)
-[https://pdst.fm/e/traffic.megaphone.fm/GLT6692579488.mp3](https://pdst.fm/e/traffic.megaphone.fm/GLT6692579488.mp3)
-Why is Captain Cook’s reputation so contentious today? What happened during his second voyage, when attempting to discover the mythical southern continent, Terra Australis? And, would his final voyage drive him mad?
-
-
-
-Join Dominic and Tom as they discuss Captain Cook’s final adventures, his totemic discoveries along the way, and his descent into insanity before the end…
-
-
-
-Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more.
-
-
-
-To read our new newsletter, sign up at:&nbsp;⁠⁠therestishistory.com/newsletters⁠⁠_______
-
-
-
-Advertise with us:&nbsp;⁠Partnerships@goalhanger.com⁠
-
-_______
-
-
-
-Sign up to Revolut at revolut.com/trih and get £20 when you spend. 18+, end date 30/06/2027 and promotion T&amp;C's apply. Revpoints T&amp;C's apply.
-
-_______
-
-This episode is sponsored by Anthropic, the team behind Claude. Try Claude for free today at http://Claude.ai/restishistory.
-
-
-
-_______
-
-Twitter:
-
-@TheRestHistory
-
-@holland_tom
-
-@dcsandbrook
-
-
-
-Video Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;
-
-Social Producer: Harry Balden
-
-Producers: Tabby Syrett & Aaliyah Akude&nbsp;
-
-Senior Producer: Callum Hill&nbsp;&nbsp;
-
-Executive Producer: Dom Johnson
-Learn more about your ad choices. Visit podcastchoices.com/adchoices
