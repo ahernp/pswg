@@ -1,5 +1,20 @@
 # Feedreader
 
+**Schneier on Security** (2026-11-30T12:03:29Z)
+[https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html](https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html)
+<p><em>This essay originally appeared as part of a round table discussion in <a href="https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/">The MIT Press</a>.</em></p>
+<p><strong>How do we ensure AI strengthens human agency and democracy rather than undermining them?</strong></p>
+<p>In 1985, historian Melvin Kranzberg famously wrote that "Technology is neither good nor bad; nor is it neutral." This is certainly true of AI. It can support human agency. It can also diminish human agency. How much of each comes to pass depends on the affordances of the technology, but mostly on the economic system in which it is embedded.</p>
+<p>In my book "<a href="https://mitpress.mit.edu/9780262049948/rewiring-democracy/">Rewiring Democracy...</a></p>
+
+---
+
+**Odd Lots** (Mon, 30 Nov 2026 09:00:00 +0000)
+[https://omny.fm/shows/odd-lots/louis-vincent-gave-on-the-new-state-of-us-china-relations](https://omny.fm/shows/odd-lots/louis-vincent-gave-on-the-new-state-of-us-china-relations)
+<p>Before Jensen Huang's reinstatement as CEO of Nvidia, the China hawks in DC were ascendant. But that no longer seems to be the case &mdash; US government officials reportedly told Nvidia's board that his &ldquo;reinstatement poses no national security risk&rdquo; and President Trump has repeatedly downplayed Huang's affair with an alleged Chinese intelligence asset. So where do things stand now? Will Nvidia have to change how it operates its business in Asia? Is Jensen too big to fail? And did the President's wading into the Nvidia saga fundamentally change the government's relationship with corporate America? Louis-Vincent Gave, co-founder and CEO of Gavekal, knows the dynamics of the US-China rivalry better than just about anyone. Today, we speak to him about why, after the Jensen saga, the US and China have started to resemble each other. We also talk about China's own K-shaped economy, the implications of Trump bailing out the stock market, and the growing divide on China that is emerging within the US government.</p> <p>Read more:<br /><a href="https://www.bloomberg.com/news/articles/2026-11-25/us-targets-china-eu-with-new-tariffs-after-overcapacity-probe?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">US Targets China, EU With New Tariffs Citing Overcapacity</a><br /><a href="https://www.bloomberg.com/news/articles/2026-11-25/asia-data-centers-sound-out-us-clients-to-replace-china-demand?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Asia Data Centers Sound Out US Clients to Replace China Demand</a></p> <p>Only <a href="http://Bloomberg.com">http://Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p> <p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p><p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>
+
+---
+
 **The Rest Is History** (Mon, 30 Nov 2026 00:05:00 -0000)
 [https://pdst.fm/e/traffic.megaphone.fm/GLT1518892138.mp3](https://pdst.fm/e/traffic.megaphone.fm/GLT1518892138.mp3)
 Did humans drive mammoths and other Ice Age giants to extinction? What did medieval people think they were? And, who was Eugene Pfizenmayer, the man determined to find them?&nbsp;&nbsp;
@@ -329,16 +344,3 @@ President Trump has stepped in to bring Jensen Huang back as Nvidia’s CEO. Is 
 
 
 Learn more about your ad choices. Visit megaphone.fm/adchoices
-
----
-
-**Schneier on Security** (2026-11-23T12:00:54Z)
-[https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html](https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html)
-<p><em>This essay originally appeared in <a href="https://www.techpolicy.press/humans-have-rights-machines-do-not/">Tech Policy Press</a>.</em></p>
-<p>Last year, Character.AI <a href="https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.59.0.pdf">asked</a> a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot&#8217;s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product&#8212;so product-liability law could not touch it. In May 2025, Judge Anne Conway <a href="https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.59.0.pdf">accepted</a> neither...</p>
-
----
-
-**Odd Lots** (Mon, 23 Nov 2026 09:00:00 +0000)
-[https://omny.fm/shows/odd-lots/what-a-town-full-of-vibecoders-says-about-the-chinese-economy](https://omny.fm/shows/odd-lots/what-a-town-full-of-vibecoders-says-about-the-chinese-economy)
-<p>According to Stanford's AI Index, 84% of people surveyed in China say they are optimistic about AI. In the US, by contrast, 38% of those surveyed say they are optimistic. That's a big gulf in enthusiasm, and you can see it borne out in the stories you read. While in the US we hear about AI doomsday scenarios, in China, you'll hear about grandmas who are obsessed with using OpenClaw. Journalist Afra Wang has spent a lot of time in mainland China reporting from the country's AI hotbed &mdash; in a vibecoding-obsessed town outside of Hangzhou; at the for-profit schools where influencers are teaching everyday people how to use the technology; and the content studios that are pumping out AI microdramas. She understands, better than most, how AI is reshaping everyday life in China, and for today's episode, we talk to her about her reporting on AI in China and how the technology is actually diffusing into Chinese society.</p> <p>Only Bloomberg.com subscribers can get the <em>Odd Lots</em> newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p> <p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the <em>Odd Lots</em> Newsletter</a><br />Join the conversation: <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p><p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>

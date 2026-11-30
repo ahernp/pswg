@@ -31,9 +31,7 @@ def generate_html(file_path: Path, all: bool, blog_page: bool = False):
             html_url = URL_PREFIX + html_file_name
         md_file_updated = get_time_metadata(file_path)
 
-        if all is True or datetime.fromtimestamp(
-            file_path.stat().st_mtime, tz=UTC
-        ) > datetime.fromtimestamp(html_file_path.stat().st_mtime, tz=UTC):
+        if all is True or file_path.stat().st_mtime > html_file_path.stat().st_mtime:
             with open(file_path) as md_pagefile:
                 page_content = md_pagefile.read()
 
@@ -72,18 +70,18 @@ def main(all: bool):
         generate_html(file_path, all=all) for file_path in PAGES_PATH.iterdir()
     ]
     sitemap_rows = [row for row in sitemap_rows if row is not None]
+    sitemap_rows.sort()
     blog_archive_rows = [
         generate_html(file_path, all=all, blog_page=True)
         for file_path in BLOG_PATH.iterdir()
     ]
     blog_archive_rows = [row for row in blog_archive_rows if row is not None]
-
     blog_archive_rows.sort()
+
     markdown = "# Blog\n\nTitle | Published\n----|-----\n" + "\n".join(
         blog_archive_rows
     )
-    write_map(title="Blog_archive", page_name="blog_archive", markdown=markdown)
-    sitemap_rows.sort()
+    write_map(title="Blog archive", page_name="blog_archive", markdown=markdown)
     markdown = "# Sitemap\n\nTitle | Updated\n----|-----\n" + "\n".join(sitemap_rows)
     write_map(title="Sitemap", page_name="sitemap", markdown=markdown)
 

@@ -1,6 +1,6 @@
 # Personal website of Paul Ahern
 
-Here you will find a [Blog](/blog), some [Application Guides](/pages/applications.html), a catalog for my [Library](/pages/library.html) and a [Gallery](/pages/gallery.html) of photographs.
+Here you will find a [Blog](/pages/blog.html), some [Application Guides](/pages/applications.html), a catalog for my [Library](/pages/library.html) and a [Gallery](/pages/gallery.html) of photographs.
 
 See [Rooska](/pages/rooska.html) for maps and photographs of my mountain.
 
