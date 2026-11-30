@@ -33,7 +33,7 @@ class FeedreaderEntry:
         self.summary = summary
 
 
-def poll_feed(xml_url: str, days=int):
+def poll_feed(xml_url: str, days=int) -> [FeedreaderEntry]:
     feed_from_xml = feedparser.parse(xml_url)
     feed_title = feed_from_xml.feed.title
     entries = feed_from_xml.entries
@@ -64,7 +64,7 @@ def poll_feed(xml_url: str, days=int):
     return feedreader_entries
 
 
-def write_entries(markdown: str):
+def write_entries(markdown: str) -> None:
     md_file_name = "feedreader.md"
     md_file_path = FEEDREADER_PATH / md_file_name
     with open(md_file_path, "w") as outfile:
@@ -83,7 +83,7 @@ def write_entries(markdown: str):
         outfile.write(html)
 
 
-def write_feeds(feeds: [dict]):
+def write_feeds(feeds: [dict]) -> None:
     markdown = "# Feeds\n\n"
     markdown += "Home | Group | Feed\n"
     markdown += "---------|-------|--------\n"
@@ -107,7 +107,7 @@ def write_feeds(feeds: [dict]):
         outfile.write(html)
 
 
-def main(days: int):
+def main(days: int) -> None:
     with open(FEEDREADER_PATH / "feeds.csv", mode="r") as csv_file:
         feeds_reader = csv.DictReader(csv_file, delimiter="|")
         feeds = [row for row in feeds_reader]

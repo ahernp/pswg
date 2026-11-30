@@ -1,5 +1,20 @@
 # Feedreader
 
+**Biz & IT - Ars Technica** (Mon, 30 Nov 2026 20:13:36 +0000)
+[https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/](https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/)
+AI agents can make edits, leave comments on documents, spreadsheets, presentations.
+
+---
+
+**Schneier on Security** (2026-11-30T17:45:16Z)
+[https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html](https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html)
+<p><a href="https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos">Rumors</a> <a href="https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/">are</a> <a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/">swirling</a> <a href="https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings">about</a> some cryptanalytic breakthrough from one of the AI frontier models.</p>
+<p>Meanwhile, the newly formed <a href="https://cirg.org/">Cryptography Incident Review Group</a> (CIRG) will <a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/">review</a> any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography. I a</p>
+<p>I have no inside knowledge&#8212;annoyingly!&#8212;but here are my thoughts:</p>
+<p>One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational traffic. Cryptographers are very conservative algorithm designers. We assume cryptanalytic breakthroughs when we design algorithms...</p>
+
+---
+
 **Schneier on Security** (2026-11-30T12:03:29Z)
 [https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html](https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html)
 <p><em>This essay originally appeared as part of a round table discussion in <a href="https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/">The MIT Press</a>.</em></p>

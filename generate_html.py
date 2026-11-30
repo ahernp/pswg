@@ -10,13 +10,13 @@ URL_PREFIX = "/pages/"
 BLOG_URL_PREFIX = URL_PREFIX + "blog/"
 
 
-def get_time_metadata(file_path: Path):
+def get_time_metadata(file_path: Path) -> str:
     return datetime.fromtimestamp(file_path.stat().st_mtime, tz=UTC).strftime(
         "%Y-%m-%d %H:%M:%S"
     )
 
 
-def generate_html(file_path: Path, all: bool, blog_page: bool = False):
+def generate_html(file_path: Path, all: bool, blog_page: bool = False) -> str:
     if file_path.suffix == ".md":
         md_file_name = file_path.name
         page_name = md_file_name[:-3]
@@ -50,7 +50,7 @@ def generate_html(file_path: Path, all: bool, blog_page: bool = False):
             return f"[{page_title}]({html_url}) | {md_file_updated}"
 
 
-def write_map(title: str, page_name: str, markdown: str):
+def write_map(title: str, page_name: str, markdown: str) -> None:
     md_file_path = PAGES_PATH / f"{page_name}.md"
     with open(md_file_path, "w") as outfile:
         outfile.write(markdown)
@@ -65,7 +65,7 @@ def write_map(title: str, page_name: str, markdown: str):
         outfile.write(html)
 
 
-def main(all: bool):
+def main(all: bool) -> None:
     sitemap_rows = [
         generate_html(file_path, all=all) for file_path in PAGES_PATH.iterdir()
     ]
