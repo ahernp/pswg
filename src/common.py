@@ -4,7 +4,7 @@ import markdown
 
 BASE_TEMPLATE = "template.html"
 MARKDOWN_EXTENSIONS = ["extra", "tables", "toc"]
-ROOT_PATH = pathlib.Path("site")
+ROOT_PATH = pathlib.Path("..") / "site"
 
 
 def get_template() -> str:

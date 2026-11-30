@@ -1,0 +1,20 @@
+[project]
+name = "pswg"
+version = "0.1.0"
+description = "Python Static Website Generator for ahernp.com"
+readme = "README.md"
+authors = [
+    { name = "Paul Ahern", email = "ahernp@ahernp.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "feedparser>=6.0.14",
+    "markdown>=3.11.4",
+]
+
+[project.scripts]
+pswg = "pswg:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

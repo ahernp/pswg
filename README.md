@@ -11,13 +11,11 @@ Tested on Debian 13.
 ## Setup
 
 1. `git clone https://github.com/ahernp/pswg.git`
-1. `python3 -m venv venv`
-1. `source venv/bin/activate`
+1. `uv sync`
 1. `pip install Markdown==3.6 feedparser==6.0.14`
-1. `cd site;python -m http.server 8011`
+1. `cd site;uv run -m http.server 8011`
 
 ## Usage
 
-1. Update Feedreader feeds with `python poll_feeds.py`
-1. Edit markdown files then
-1. Update HTML with `python generate_html.py`
+1. Update Feedreader feeds with `uv run poll_feeds.py`
+1. Edit markdown files then update HTML with `uv run generate_html.py`
