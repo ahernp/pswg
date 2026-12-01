@@ -1,5 +1,67 @@
 # Feedreader
 
+**Biz & IT - Ars Technica** (Mon, 30 Nov 2026 23:29:26 +0000)
+[https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/](https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/)
+"We made our accounting folks extremely ecstatic."
+
+---
+
+**CGP Grey** (2026-11-30T23:15:07+00:00)
+[https://www.youtube.com/watch?v=m4O0Z6B08Ow](https://www.youtube.com/watch?v=m4O0Z6B08Ow)
+- Bonus video on Project Iceworm, for members: https://www.youtube.com/watch?v=qL4jizkCiDs
+- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
+
+## Related Videos:
+
+How Many Continents are there?: https://www.youtube.com/watch?v=3uBcq1x7P34
+Holland vs the Netherlands: https://www.youtube.com/watch?v=eE_IUPInEuc
+The Difference between the United Kingdom, Great Britain and England Explained: https://www.youtube.com/watch?v=rNu8XDBSn10
+How Many Countries Are There?: https://www.youtube.com/watch?v=4AivEQmfPpk
+
+## Bonnie Bees:
+
+💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
+
+🎩🐤🎩 And the 100 Top Chickens:
+
+- Rebecca Wortham
+- Bob Kunz
+- Chris
+- Donal Botkin
+- Andrea Di Biagio
+- Tim Stumbaugh
+- Xueqi
+- Brian Tillman
+- Nicolas Dedual
+- Silvainius
+- Skorgu
+- Nicholas Welna
+- Meekay
+- Richard Jenkins
+- Martin
+- سليمان العقل
+- Jason Lewandowski
+- rictic
+- Gnare
+- Eliri SDH
+- Peter-Claire Lomax
+- Maxime Zielony
+- John Rogers
+
+https://www.patreon.com/cgpgrey
+
+## Music
+
+David Rees: http://www.davidreesmusic.com
+
+---
+
+**Uncommon Knowledge** (Mon, 30 Nov 2026 14:15:28 -0800)
+[https://uncommonknowledgehoover.podbean.com/e/genius-glory-and-betrayal-andrew-roberts-on-napoleon-and-his-marshals/](https://uncommonknowledgehoover.podbean.com/e/genius-glory-and-betrayal-andrew-roberts-on-napoleon-and-his-marshals/)
+How did Napoleon inspire extraordinary loyalty—and why did so many of his commanders turn against him? Historian and Distinguished Visiting Fellow at the Hoover Institution Andrew Roberts joins Peter Robinson to discuss his book Napoleon and His Marshals: Victory, Rivalry, Betrayal and the 26 men who helped build and ultimately lost the French Empire. From Austerlitz to the disastrous invasion of Russia and the final defeat at Waterloo, they examine military genius, personal rivalries, battlefield courage, and the limits of ambition. Roberts and Robinson also debate Napoleon’s legacy: Can his enduring reforms justify the immense human cost of his wars?
+
+---
+
 **Biz & IT - Ars Technica** (Mon, 30 Nov 2026 20:13:36 +0000)
 [https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/](https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/)
 AI agents can make edits, leave comments on documents, spreadsheets, presentations.
@@ -9,7 +71,7 @@ AI agents can make edits, leave comments on documents, spreadsheets, presentatio
 **Schneier on Security** (2026-11-30T17:45:16Z)
 [https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html](https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html)
 <p><a href="https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos">Rumors</a> <a href="https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/">are</a> <a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/">swirling</a> <a href="https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings">about</a> some cryptanalytic breakthrough from one of the AI frontier models.</p>
-<p>Meanwhile, the newly formed <a href="https://cirg.org/">Cryptography Incident Review Group</a> (CIRG) will <a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/">review</a> any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography. I a</p>
+<p>Meanwhile, the newly formed <a href="https://cirg.org/">Cryptography Incident Review Group</a> (CIRG) will <a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/">review</a> any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography.</p>
 <p>I have no inside knowledge&#8212;annoyingly!&#8212;but here are my thoughts:</p>
 <p>One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational traffic. Cryptographers are very conservative algorithm designers. We assume cryptanalytic breakthroughs when we design algorithms...</p>
 
@@ -297,65 +359,3 @@ The Cairn AI framework is proving to be a boon for defenders and attackers.
 **Odd Lots** (Tue, 24 Nov 2026 09:00:00 +0000)
 [https://omny.fm/shows/odd-lots/what-jensen-huangs-stunning-return-means-for-the-ai-trade](https://omny.fm/shows/odd-lots/what-jensen-huangs-stunning-return-means-for-the-ai-trade)
 <p>On Monday morning, Nvidia's board stunned the world and announced that it was reinstating Jensen Huang as CEO. Reportedly, President Trump pressed the board to bring back Huang, and his return kicked off a historic rally for the chip maker. (Nasdaq 100 futures went up so fast yesterday, they briefly halted trading.) All of this follows a weekend full of doom and gloom; the S&amp;P 500 was entering correction territory last Friday, just days after Anthropic's blockbuster IPO. When we spoke with Alexander 'Alty' Altmann, global head of equities tactical strategies at Barclays, at the end of October, the AI trade was wobbling. Now, a month later, the AI trade seems, at least for now, ascendant, riding an epic rally that few saw coming. Today, we speak with Altmann about how Wall Street is making sense of Jensen's return, why structural issues around AI revenue and financing won't be fixed anytime soon, and if AI is really too big to fail.</p> <p>Read more:<br /><a href="https://www.bloomberg.com/news/articles/2026-11-22/asia-braces-for-more-volatility-after-us-selloff-markets-wrap?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Stocks Jump Most Since April 2025 as Huang Is Back: Markets Wrap</a> <br /><a href="https://www.bloomberg.com/news/articles/2026-11-23/us-to-blacklist-megaspeed-the-firm-at-center-of-nvidia-scandal?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">US Blacklists Megaspeed, Targeting a Key Player in Nvidia Crisis</a></p> <p>Only <a href="http://Bloomberg.com">Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p> <p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p><p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>
-
----
-
-**GoodFellows: Conversations on Economics, History & Geopolitics** (Mon, 23 Nov 2026 16:48:43 -1200)
-[https://goodfellows.podbean.com/e/welcome-back-mr-chips-jensen-huang-s-return-the-goodfellows-answer-viewer-mail/](https://goodfellows.podbean.com/e/welcome-back-mr-chips-jensen-huang-s-return-the-goodfellows-answer-viewer-mail/)
-In a special "mailbag" episode, Hoover's resident "men of letters"—aka our three GoodFellows —answer viewers' letters (well, emails, actually, from around the globe) addressing a variety of topics, including America's ability to "tough out" wartime adversity, effective leaders they've known, government censorship in democracies, corruption in Washington, books they're reading or recommending, suggestions on how to properly embrace fatherhood, and whether more optimistic days are around the corner in the form of a "great reawakening"—not to mention H.R.'s BBQ tips, John's savings advice, and Sir Niall's take on jolly old King Aethelstan. Preceding that, the fellows weigh in on the surprise reinstatement of Jensen Huang as Nvidia's CEO, just 11 days after he resigned in disgrace, and its connection to the murky worlds of Chinese espionage, the Trump Administration's ties to the chip industry, and the management of tech companies dominated by outsized CEOs.
-Subscribe to GoodFellows for clarity on today’s biggest social, economic, and geostrategic shifts — only on GoodFellows.
-
----
-
-**School of War** (Mon, 23 Nov 2026 22:28:00 -0000)
-[https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS6131859261.mp3](https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS6131859261.mp3)
-President Trump has stepped in to bring Jensen Huang back as Nvidia’s CEO. Is this the “Art of the Deal” in action, or a costly national security blunder? Matt Pottinger, who served as Trump’s deputy national security adviser, joins Aaron MacLean to discuss what Huang’s deal with Trump could mean for America’s edge over China—and why Beijing wants Nvidia’s most advanced chips. “This might be the most important national security question that we face right now,” Pottinger says. In this timely conversation, Pottinger explains why he’s still suspicious of Huang’s loyalties, and why he thinks “Congress should not just roll over” when it comes time to question the CEO of the AI giant.&nbsp;
-
-02:07 Why Nvidia chips matter
-
-
-
-04:44 The chip investigation
-
-
-
-07:09 Can China catch up?
-
-
-
-09:46 China’s AI strategy
-
-
-
-11:33 AI on the battlefield
-
-
-
-14:43 Was Huang a target?
-
-
-
-16:18 How China gets chips
-
-
-
-19:22 Sell chips to China?
-
-
-
-21:52 Why Trump intervened
-
-
-
-23:16 What did Trump get?
-
-
-
-25:24 Nvidia’s stock slide
-
-
-
-26:49 Questions for Nvidia
-
-
-Learn more about your ad choices. Visit megaphone.fm/adchoices
