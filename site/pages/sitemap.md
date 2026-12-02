@@ -20,12 +20,12 @@ Title | Updated
 [2017 spring](/pages/2017-spring.html) | 2018-06-26 20:56:36
 [2018 spring](/pages/2018-spring.html) | 2018-06-26 20:56:47
 [2019 spring](/pages/2019-spring.html) | 2019-04-12 09:56:14
-[Ahernp com](/pages/ahernp-com.html) | 2026-11-30 14:15:28
+[Ahernp com](/pages/ahernp-com.html) | 2026-12-02 19:19:51
 [Android](/pages/android.html) | 2018-06-26 13:30:56
 [Applications](/pages/applications.html) | 2026-11-28 12:49:13
 [Blog](/pages/blog.html) | 2026-11-28 13:59:03
-[Blog_archive](/pages/blog_archive.html) | 2026-11-30 21:54:41
-[Books](/pages/books.html) | 2026-11-25 16:39:09
+[Blog_archive](/pages/blog_archive.html) | 2026-12-02 19:19:57
+[Books](/pages/books.html) | 2026-12-02 13:51:28
 [Cds](/pages/cds.html) | 2026-11-28 12:52:06
 [Clonakilty](/pages/clonakilty.html) | 2018-06-26 13:12:12
 [Cv](/pages/cv.html) | 2026-11-28 13:11:59
@@ -59,7 +59,7 @@ Title | Updated
 [Regex](/pages/regex.html) | 2018-06-27 09:09:42
 [Rooska](/pages/rooska.html) | 2026-11-28 13:16:59
 [Silmarillion](/pages/silmarillion.html) | 2018-11-14 17:06:11
-[Sitemap](/pages/sitemap.html) | 2026-11-30 21:54:41
+[Sitemap](/pages/sitemap.html) | 2026-12-02 19:19:57
 [Software](/pages/software.html) | 2022-12-18 09:45:31
 [Twinings tea](/pages/twinings-tea.html) | 2018-06-26 13:15:31
 [Uk postcodes](/pages/uk-postcodes.html) | 2020-11-26 18:00:23

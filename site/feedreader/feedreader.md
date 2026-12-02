@@ -545,9 +545,3 @@ Senior Producer: Callum Hill&nbsp;&nbsp;
 
 Executive Producer: Dom Johnson
 Learn more about your ad choices. Visit podcastchoices.com/adchoices
-
----
-
-**Biz & IT - Ars Technica** (Wed, 25 Nov 2026 18:38:29 +0000)
-[https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/](https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/)
-Backblaze tells Ars it won't share users' backup, storage files with advertisers.

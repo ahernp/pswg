@@ -67,8 +67,8 @@ Social:
 
 This site:
 [Django](https://www.djangoproject.com/ "Web development framework")
-[GitHub](https://github.com/ahernp/pswg)
-[Svelte](https://svelte.dev/ "Javascript frontend framework")
+[GitHub](https://github.com/ahernp/pswg "Python Static Website Generator")
+[uv](https://docs.astral.sh/uv "Python package and project manager")
 
 Web:
 [Gibson](https://grc.com/default.htm "PC security checks")
