@@ -148,6 +148,8 @@ Historical | Hassel, Sven | Rooska | Legion of the Damned
 Historical | Heller, Joesph | Rooska | Catch-22 
 Historical | Higgins, Jack | ebook | The Eagle has Landed 
 Historical | Le Carre, John | Rooska | The Spy who came in from the Cold 
+Historical | Le Carre, John | London | Tinker Taylor Soldier Spy
+Historical | Le Carre, John | London | Smiley's People
 Historical | Mantel, Hilary | London | A Place of Greater Safety
 Historical | Mantel, Hilary | Ebook | Wolf Hall
 Historical | Mantel, Hilary | Rooska | Wolf Hall 

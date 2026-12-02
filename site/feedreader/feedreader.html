@@ -16,10 +16,219 @@
             <a id="logo" href="/pages/ahernp-com.html">
                 <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />
             </a>
-             <p>Updated: 2026-12-01 04:56:25</p>
+             <p>Updated: 2026-12-02 13:52:20</p>
         </div>
         <div id="content" role="main">
             <h1 id="feedreader">Feedreader</h1>
+<p><strong>The Django weblog</strong> (Wed, 02 Dec 2026 07:00:00 -0600)
+<a href="https://www.djangoproject.com/weblog/2026/dec/02/security-releases/">https://www.djangoproject.com/weblog/2026/dec/02/security-releases/</a></p>
+<p>In accordance with <a href="https://docs.djangoproject.com/en/dev/internals/security/">our security release policy</a>,
+the Django team is issuing releases for
+<a href="https://docs.djangoproject.com/en/dev/releases/6.1.4/">Django 6.1.4</a>, <a href="https://docs.djangoproject.com/en/dev/releases/6.0.11/">Django
+6.0.11</a>, and <a href="https://docs.djangoproject.com/en/dev/releases/5.2.20/">Django
+5.2.20</a>.
+These releases address the security issues detailed below. We encourage all
+users of Django to upgrade as soon as possible.</p>
+<h2 id="s-cve-2026-124827-server-side-file-write-via-rasterfield-assignment">CVE-2026-124827: Server-side file-write via <code>RasterField</code> assignment</h2>
+<p>Assigning a raster <a href="https://docs.djangoproject.com/en/stable/ref/contrib/gis/gdal/#creating-rasters-from-data">data definition</a> to
+<code>django.contrib.gis.db.models.RasterField</code> with a user-controlled <code>name</code> parameter and a non-default <code>driver</code> could cause GDAL to write a file to an attacker-controlled location. Depending on the raster driver, this could enable remote code execution. Because <code>RasterField</code> falls back to the
+<code>CharField</code> form field, the flaw was reachable by default on models with <code>RasterField</code> registered in the admin or using <code>ModelForm</code>s or writable model serializers.</p>
+<p><code>RasterField</code> now defaults <code>editable</code> to <code>False</code>, excluding it from a <code>ModelForm</code> unless explicitly included. <code>RasterField</code> also now raises <code>GDALException</code> when assigning a <code>dict</code> or JSON string specifying a non-default driver. To use other drivers, wrap the definition in <code>GDALRaster</code> to signify the value is trusted. This exception only limits server-side file writes. Server-side request forgery is still possible if untrusted input is assigned to <code>RasterField</code>. See <a href="https://docs.djangoproject.com/en/stable/ref/contrib/gis/gdal/#security-considerations">raster security considerations</a> and implement validation before accepting untrusted input.</p>
+<p>Geometry fields were not affected. <code>RasterField</code> is only implemented on PostGIS.</p>
+<p>This issue has severity "high" according to the <a href="https://docs.djangoproject.com/en/stable/internals/security/#security-issue-severity-levels">Django security policy</a>.</p>
+<p>Thanks to Mohammed Fathy for the report.</p>
+<h2 id="s-cve-2026-115868-potential-cross-site-scripting-vulnerability-in-truncatechars_html">CVE-2026-115868: Potential cross-site scripting vulnerability in <code>truncatechars_html</code></h2>
+<p>The <code>truncatechars_html</code> template filter and the <code>django.utils.text.Truncator.chars()</code>
+method (with <code>html=True</code>) were subject to a potential cross-site scripting (XSS) attack
+when certain inputs whose text length matched the truncation length were processed
+and rendered in an HTML attribute.</p>
+<p>This issue has severity "moderate" according to the <a href="https://docs.djangoproject.com/en/dev/internals/security/#security-issue-severity-levels">Django security policy</a>.</p>
+<p>Thanks to JoeCyberTech for the report.</p>
+<h2 id="s-cve-2026-125673-potential-cache-poisoning-via-dot-segments-in-request-paths">CVE-2026-125673: Potential cache poisoning via dot segments in request paths</h2>
+<p><code>django.middleware.cache.UpdateCacheMiddleware</code> and
+<code>django.views.decorators.cache.cache_page()</code> were affected by a bug in
+<code>django.http.HttpRequest.build_absolute_uri()</code>, which incorrectly
+normalized request paths containing <code>.</code> or <code>..</code> segments. Under certain
+deployment and URL configurations, this could allow an unauthenticated attacker
+to cause cached responses to be served for unintended URLs.</p>
+<p><code>django.http.HttpRequest.build_absolute_uri()</code> now preserves dot segments
+in the request path when called without a location. Existing cached responses
+are not invalidated, so users should clear any potentially affected caches
+after upgrading.</p>
+<p>This issue has severity "low" according to the <a href="https://docs.djangoproject.com/en/dev/internals/security/#security-issue-severity-levels">Django security policy</a>.</p>
+<p>Thanks to 4drez for the report.</p>
+<h2 id="s-cve-2026-119642-information-leakage-in-admin-changelist-via-pk-alias-for-onetoonefield">CVE-2026-119642: Information leakage in admin changelist via "pk" alias for <code>OneToOneField</code></h2>
+<p>The admin changelist allowed staff users with view permissions on a registered
+model with a custom <code>django.db.models.OneToOneField</code> primary key to
+enumerate data from those models by including the <code>pk</code> alias in the
+querystring and performing repeated lookup searches. This requires sufficient
+knowledge of the fields on the related model. It is a special case of
+CVE-2010-4534.</p>
+<p>Models using multi-table inheritance were affected by default, as the implicit
+primary key field created by Django is a <code>OneToOneField</code>.</p>
+<p>This issue has severity "low" according to the <a href="https://docs.djangoproject.com/en/stable/internals/security/#security-issue-severity-levels">Django security policy</a>.</p>
+<p>Thanks to JoeCyberTech for the report.</p>
+<h2 id="s-cve-2026-127929-information-leakage-in-admin-changelist-via-reverse-relations">CVE-2026-127929: Information leakage in admin changelist via reverse relations</h2>
+<p>The admin changelist allowed staff users with view permissions on a registered
+model to enumerate values on those models via manipulating the querystring to
+perform repeated lookup searches. This requires knowledge of the related model
+names or <code>django.db.models.ForeignKey.related_query_name</code> overrides. It
+is a special case of CVE-2010-4534 that regressed in Django 5.0.3.</p>
+<p>This issue has severity "low" according to the <a href="https://docs.djangoproject.com/en/dev/internals/security/#security-issue-severity-levels">Django security policy</a>.</p>
+<p>Thanks to OpenAI for the report.</p>
+<h2 id="s-cve-2026-132809-heap-buffer-overflow-in-ogrgeometrywkb">CVE-2026-132809: Heap buffer overflow in <code>OGRGeometry.wkb</code></h2>
+<p>The <code>django.contrib.gis.gdal.OGRGeometry.wkb</code> property allocated an undersized buffer for geometries larger than 4GB on 64-bit platforms. This could result in segmentation faults or undefined behavior. The <code>hex</code> and <code>geos</code> properties of <code>OGRGeometry</code> and its pickling were also affected.</p>
+<p>This issue has severity "low" according to the <a href="https://docs.djangoproject.com/en/stable/internals/security/#security-issue-severity-levels">Django security policy</a>.</p>
+<p>Thanks to Zhixi "Jace" Sun for the report.</p>
+<h2 id="s-cve-2026-132092-potential-sql-injection-in-range-and-in-lookups">CVE-2026-132092: Potential SQL injection in <code>range</code> and <code>in</code> lookups</h2>
+<p>The <code>range</code> and <code>in</code> lookups were subject to SQL injection in
+queries involving aliases or key transforms containing percent signs. The
+<code>__range</code> flaw required incorrectly using more than two right-hand side
+values. The <code>__in</code> flaw required a bilateral transform.</p>
+<p>The <code>range</code> lookup now requires exactly two right-hand side values.</p>
+<p>Note that using percent signs in column aliases and key transforms was
+deprecated in Django 6.0 and is scheduled for removal in Django 2028.</p>
+<p>This issue has severity "high" according to the <a href="https://docs.djangoproject.com/en/stable/internals/security/#security-issue-severity-levels">Django security policy</a>.</p>
+<p>Thanks to Cristian Panaro for the report.</p>
+<h2 id="s-affected-supported-versions">Affected supported versions</h2>
+<ul>
+<li>Django main</li>
+<li>Django 6.1</li>
+<li>Django 6.0</li>
+<li>Django 5.2</li>
+</ul>
+<h2 id="s-resolution">Resolution</h2>
+<p>Patches to resolve the issue have been applied to Django's
+main, 6.1, 6.0, and 5.2 branches.
+The patches may be obtained from the following changesets.</p>
+<h3 id="s-cve-2026-124827-server-side-file-write-via-rasterfield-assignment_1">CVE-2026-124827: Server-side file-write via <code>RasterField</code> assignment</h3>
+<ul>
+<li>On the <a href="https://github.com/django/django/commit/a3934abd4c0d43430efec34d6ae933794df2c2f5">main branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/b70d098878ae1a65fa2377be776610500ff44336">6.1 branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/6b5d29eae050ac7cf72cc5a407d2094ad8e83789">6.0 branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/02d09443c441ffc8064206dc4a8bdc6496fa49b0">5.2 branch</a></li>
+</ul>
+<h3 id="s-cve-2026-115868-potential-cross-site-scripting-vulnerability-in-truncatechars_html_1">CVE-2026-115868: Potential cross-site scripting vulnerability in <code>truncatechars_html</code></h3>
+<ul>
+<li>On the <a href="https://github.com/django/django/commit/454f44fc8f52d0b925a7661b9809061f257eeac9">main branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/7cf220a2486a7c5944893818bad9a6bbaebc48df">6.1 branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/aaf82df0c772d98a71b740a331fccc0accb818a3">6.0 branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/781dd5f5d53b6848dce649582d30bef4f0f94f67">5.2 branch</a></li>
+</ul>
+<h3 id="s-cve-2026-125673-potential-cache-poisoning-via-dot-segments-in-request-paths_1">CVE-2026-125673: Potential cache poisoning via dot segments in request paths</h3>
+<ul>
+<li>On the <a href="https://github.com/django/django/commit/bc2ceaddafbedbb047c860805e63d855dc855051">main branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/2fa6e4160c69bd71d14a1dc31a706f2c918be7fa">6.1 branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/9ad3bcba17cec28c021dd589368bed48a1263df6">6.0 branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/7e797bf00d147b152859be0ca778e984728ab3b8">5.2 branch</a></li>
+</ul>
+<h3 id="s-cve-2026-119642-information-leakage-in-admin-changelist-via-pk-alias-for-onetoonefield_1">CVE-2026-119642: Information leakage in admin changelist via "pk" alias for <code>OneToOneField</code></h3>
+<ul>
+<li>On the <a href="https://github.com/django/django/commit/3a88a554a0f45792e91e9338bbd01346af654b57">main branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/2690ef254abf5120f84d7c99c998f7344455eac2">6.1 branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/99d9c8da0f4d2ff6e9ff0ecc9dd388f1089b1663">6.0 branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/8171bbca0a7a22ead364c3f8b97b94fc06a62a1d">5.2 branch</a></li>
+</ul>
+<h3 id="s-cve-2026-127929-information-leakage-in-admin-changelist-via-reverse-relations_1">CVE-2026-127929: Information leakage in admin changelist via reverse relations</h3>
+<ul>
+<li>On the <a href="https://github.com/django/django/commit/83f15ad66da658d121f4d3beefc5f30ffdfd328a">main branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/8b6069a51832e96100d8ee8045babf436b956468">6.1 branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/8cff913e8205dc012eff87052a6fa42ab947ff9b">6.0 branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/b171e45ad9e3a16cf359aca128ca8a0c78eee2b5">5.2 branch</a></li>
+</ul>
+<h3 id="s-cve-2026-132809-heap-buffer-overflow-in-ogrgeometrywkb_1">CVE-2026-132809: Heap buffer overflow in <code>OGRGeometry.wkb</code></h3>
+<ul>
+<li>On the <a href="https://github.com/django/django/commit/c2ccd78ec0a9fe6fe897815db941e09a845a6e91">main branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/7f7d6ca6999de67321f5c0a7d8aaf56e192426ef">6.1 branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/06768e69078df785496f2987effd3e902c07f53d">6.0 branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/51dcaaf51d1ccb9db8e5755b641d6dd34facb7f7">5.2 branch</a></li>
+</ul>
+<h3 id="s-cve-2026-132092-potential-sql-injection-in-range-and-in-lookups_1">CVE-2026-132092: Potential SQL injection in <code>range</code> and <code>in</code> lookups</h3>
+<ul>
+<li>On the <a href="https://github.com/django/django/commit/1eb6104c5805d55fca4cd6cf9c715521934d45fc">main branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/e0e7876984f1b0b63700e2743d6f2a3edf01e0c6">6.1 branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/da230e17c9d77a2801419b911772aefe2cbed4b3">6.0 branch</a></li>
+<li>On the <a href="https://github.com/django/django/commit/5a8963c9fcb45dba9825e19c19c4190ca4772768">5.2 branch</a></li>
+</ul>
+<h2 id="s-the-following-releases-have-been-issued">The following releases have been issued</h2>
+<ul>
+<li>Django 6.1.4 (<a href="https://www.djangoproject.com/download/6.1.4/tarball/">tarball</a> | <a href="https://www.djangoproject.com/download/6.1.4/checksum/">checksums</a>)</li>
+<li>Django 6.0.11 (<a href="https://www.djangoproject.com/download/6.0.11/tarball/">tarball</a> | <a href="https://www.djangoproject.com/download/6.0.11/checksum/">checksums</a>)</li>
+<li>Django 5.2.20 (<a href="https://www.djangoproject.com/download/5.2.20/tarball/">tarball</a> | <a href="https://www.djangoproject.com/download/5.2.20/checksum/">checksums</a>)</li>
+</ul>
+<p>The PGP key ID used for this release is Jacob Walls: <a href="https://github.com/jacobtylerwalls.gpg">131403F4D16D8DC7</a></p>
+<h2 id="s-general-notes-regarding-security-reporting">General notes regarding security reporting</h2>
+<p>As always, we ask that potential security issues be reported via private email
+to <code>security@djangoproject.com</code>, and not via Django's Trac instance, nor via
+the Django Forum. Please see
+<a href="https://www.djangoproject.com/security/">our security policies</a> for further
+information.</p>
+
+<hr />
+<p><strong>Schneier on Security</strong> (2026-12-02T12:04:37Z)
+<a href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html">https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html</a></p>
+<p>Totally impractical, but <a href="https://gizmodo.com/physicists-found-a-quantum-trick-to-catch-people-faking-their-location-2000842436">interesting</a>:</p>
+<blockquote><p>Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted second party are the &#8220;verifiers,&#8221; whereas whoever made the call is the &#8220;prover.&#8221; Each verifier sends random bits to the location the prover claims they&#8217;re at, along with a photon carrying that non-duplicable quantum information. The two verifier-photons become entangled, with correlations that can &#8220;only be fully recovered when measuring both particles,&#8221; Shalm explained...</p></blockquote>
+
+<hr />
+<p><strong>Ancient History 101</strong> (Wed, 02 Dec 2026 05:00:00 GMT)
+<a href="https://shows.acast.com/ancient-history-101/episodes/demosthenes">https://shows.acast.com/ancient-history-101/episodes/demosthenes</a></p>
+<p>Today we're chatting with Christine Plastow, who is going to guide us through the life and times of Demosthenes, the most passionate advocate Athens could ask for.</p>
+<p>For book recommendations, images, and links to free translations of Demosthenes' speecehes, check out the <a href="https://www.ancienthistory101.org/p/demosthenes" rel="noopener noreferrer" target="_blank">episode webpage</a></p>
+<p>Make sure to click ‘subscribe’ so that you never miss an episode; we have a new topic every Wednesday!</p>
+<p>Find Ancient History 101 on<a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank">social media</a></u> and our <u><a href="http://www.ancienthistory101.org" rel="noopener noreferrer" target="_blank">website</a></u>, where you can learn more about our expert guests.</p>
+<p>We have merch available at our <u><a href="https://www.redbubble.com/people/AncHist101/shop?asc=u" rel="noopener noreferrer" target="_blank">RedBubble shop</a></u>, or you can help support the podcast by buying history books and translations we’ve hand-chosen for you at our online bookshop in the <u><a href="https://bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">USA</a></u> or <u><a href="https://uk.bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">UK.</a></u></p>
+<p>Or you can <u><a href="https://ko-fi.com/ancienthistory101" rel="noopener noreferrer" target="_blank">buy us a ko-fi!</a></u> However you choose to support the show, we appreciate it!</p>
+<p>Sick of being interrupted by adverts? We have an ad-free subscription <u><a href="https://buymeacoffee.com/ancienthistory101/membership" rel="noopener noreferrer" target="_blank">here</a></u>.</p>
+<p>Ancient History 101 is a proud member of the<a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank">Mnemosyne Memory Collective</a> </u></p>
+<hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
+
+<hr />
+<p><strong>Biz &amp; IT - Ars Technica</strong> (Tue, 01 Dec 2026 19:17:08 +0000)
+<a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/">https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/</a>
+New algorithm is wildly impractical. Here's why it matters anyway.</p>
+<hr />
+<p><strong>The Django weblog</strong> (Tue, 01 Dec 2026 08:00:00 -0600)
+<a href="https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/">https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/</a></p>
+<p>We are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director.</p>
+<p>Paola brings more than 19 years of experience in nonprofit fundraising, international economic development, and partnerships. At the DSF, she will focus on growing the resources that keep Django sustainable and on supporting the Fellows, volunteers, and contributors who make the project what it is.</p>
+<p>Most recently, Paola was Director of Development at Floating Museum, a Chicago arts nonprofit, where she led foundation, government, corporate, and individual giving. Earlier in her career, she founded Paraguay's first AgTech accelerator with Global Entrepreneurship Network Paraguay, worked at the U.S. Embassy in Asunción, and received NADO's Aliceann Wohlbruck Impact Award for her economic development work. She holds an MBA from Universidad Europea de Madrid and a BA in Communications from Universidad Nacional de Asunción.</p>
+<p>Paola speaks six languages: English, Spanish, Portuguese, Italian, German, and Guaraní. She has worked as an interpreter for organizations including the United Nations and the European Union, and she sees working across languages and cultures as a real asset for a community as global as Django's.</p>
+<p>She lives in Chicago, where she volunteers with No Salt Sailing, a nonprofit offering therapeutic sailing for military veterans, and leads the local LPGA Amateurs chapter.</p>
+<h2 id="s-say-hello">Say hello</h2>
+<p>Paola would love to hear from you. If you work at a company that depends on Django, run a Django event or community group, or have ideas about how the DSF can better support the project, please reach out to her at <a href="mailto:paola@djangoproject.com">paola@djangoproject.com</a>.</p>
+<p>Please join us in welcoming Paola to the Django community!</p>
+<h2 id="s-thank-you">Thank you</h2>
+<p>Hiring an Executive Director has been one of the board's biggest goals for the past two years, and we <a href="https://www.djangoproject.com/weblog/2026/jun/17/announcing-the-search-for-a-dsf-executive-director/">announced the search</a> back in June. Thank you to everyone who applied or shared the posting.</p>
+<p>Thank you to the six Django agencies that jointly pledged funding toward the Executive Director's first year: <a href="https://www.caktusgroup.com/">Caktus Group</a>, <a href="https://lincolnloop.com/">Lincoln Loop</a>, <a href="https://www.sixfeetup.com/">Six Feet Up</a>, <a href="https://cuttlesoft.com/">Cuttlesoft</a>, <a href="https://www.oddbird.net/">OddBird</a>, and <a href="https://tworock.io/">Two Rock Software</a>. <a href="https://about.readthedocs.com">Read the Docs</a> also chipped in after we announced the search. Thank you as well to all of our donors who chipped in to help us fundraise.</p>
+<p>Thank you to the Board of Directors, who were all involved from start to finish through several rounds and dozens of interviews, and to our Board Assistant and our Fellows, who helped throughout the last three months. Together, the group put hundreds of hours into this search.</p>
+
+<hr />
+<p><strong>Schneier on Security</strong> (2026-12-01T12:02:04Z)
+<a href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html">https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html</a></p>
+<p><em>This essay was written with Nathan E. Sanders, and originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan">The Guardian</a>.</em></p>
+<p>This month&#8217;s elections demonstrated the American public&#8217;s urgent demand for change. But they also revealed a glaring problem for the Democrats&#8217; policy agenda: they haven&#8217;t presented a compelling plan around AI.</p>
+<p>This is important, because AI isn&#8217;t just a political issue in itself: it&#8217;s also a primary force behind both the <a href="https://www.theguardian.com/technology/2026/nov/06/ai-disruption-job-quitting">economic disruption</a> and <a href="https://futurism.com/future-society/ai-billionaires-elections-backfiring">political corruption</a> that drove so many voters to the polls.</p>
+<p>As AI companies and their boosters tossed around <a href="https://www.theguardian.com/us-news/ng-interactive/2026/oct/31/elon-musk-midterms-spending-visualized">hundreds...</a></p>
+
+<hr />
+<p><strong>School of War</strong> (Tue, 01 Dec 2026 10:00:00 -0000)
+<a href="https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS2121938766.mp3">https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS2121938766.mp3</a>
+Few aircraft in the history of American military aviation have been as ambitious in their design as the B-2. Conceived during the Cold War, the stealth bomber has proven remarkably well-suited to the demands of contemporary warfare. Jerry McBrearty, vice president and B-2 program manager at Northrop Grumman, joins Aaron MacLean to discuss what makes the aircraft so extraordinary and what goes into keeping it relevant nearly four decades after its first flight. “Stealth is the price of entry today,” McBrearty says. With the B-21 Raider on the horizon, the two consider some fundamental questions about the future of American airpower: Is the United States investing in enough bombers, and what is the case for having human beings in the cockpit at all?</p>
+<p>01:49 The origins of the B-2</p>
+<p>04:32 How does stealth work?</p>
+<p>07:29 The flying-wing design</p>
+<p>08:30 The F-117 versus the B-2</p>
+<p>10:25 Engineering the B-2</p>
+<p>14:52 Why only 19 B-2s?</p>
+<p>19:13 Flying the B-2</p>
+<p>22:25 Modernizing the B-2</p>
+<p>24:53 The next-generation B-21</p>
+<p>33:53 Why keep the B-2?</p>
+<p>37:27 How many bombers does America need?</p>
+<p>42:17 Why manned bombers still matter</p>
+<p>Learn more about your ad choices. Visit megaphone.fm/adchoices</p>
+<hr />
 <p><strong>Biz &amp; IT - Ars Technica</strong> (Mon, 30 Nov 2026 23:29:26 +0000)
 <a href="https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/">https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/</a>
 "We made our accounting folks extremely ecstatic."</p>
@@ -283,43 +492,6 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</p>
 <p><strong>Biz &amp; IT - Ars Technica</strong> (Wed, 25 Nov 2026 18:38:29 +0000)
 <a href="https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/">https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/</a>
 Backblaze tells Ars it won't share users' backup, storage files with advertisers.</p>
-<hr />
-<p><strong>Schneier on Security</strong> (2026-11-25T12:07:21Z)
-<a href="https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html">https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html</a></p>
-<p>Daniel Meissler is <a href="https://newsletter.danielmiessler.com/p/whos-hacking-with-ai">tracking</a> incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.</p>
-
-<hr />
-<p><strong>Ancient History 101</strong> (Wed, 25 Nov 2026 05:00:00 GMT)
-<a href="https://shows.acast.com/ancient-history-101/episodes/the-battle-of-carrhae">https://shows.acast.com/ancient-history-101/episodes/the-battle-of-carrhae</a></p>
-<p>Josh Cannon joins 101 this week to talk some military history, specifially the Battle of Carrhae!</p>
-<p>To find out more about Josh's book Fatal Second Helen - A Modern Veteran's Iliad <a href="https://www.ancienthistory101.org/p/the-battle-of-carrhae" rel="noopener noreferrer" target="_blank">here</a></p>
-<p><br /><p>Make sure to click ‘subscribe’ so that you never miss an episode; we have a new topic every Wednesday!</p></p>
-<p>Find Ancient History 101 on<a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank">social media</a></u> and our <u><a href="http://www.ancienthistory101.org" rel="noopener noreferrer" target="_blank">website</a></u>, where you can learn more about our expert guests.</p>
-<p>We have merch available at our <u><a href="https://www.redbubble.com/people/AncHist101/shop?asc=u" rel="noopener noreferrer" target="_blank">RedBubble shop</a></u>, or you can help support the podcast by buying history books and translations we’ve hand-chosen for you at our online bookshop in the <u><a href="https://bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">USA</a></u> or <u><a href="https://uk.bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">UK.</a></u></p>
-<p>Or you can <u><a href="https://ko-fi.com/ancienthistory101" rel="noopener noreferrer" target="_blank">buy us a ko-fi!</a></u> However you choose to support the show, we appreciate it!</p>
-<p>Sick of being interrupted by adverts? We have an ad-free subscription <u><a href="https://buymeacoffee.com/ancienthistory101/membership" rel="noopener noreferrer" target="_blank">here</a></u>.</p>
-<p>Ancient History 101 is a proud member of the<a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank">Mnemosyne Memory Collective</a> </u></p>
-<hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
-
-<hr />
-<p><strong>Biz &amp; IT - Ars Technica</strong> (Tue, 24 Nov 2026 12:30:05 +0000)
-<a href="https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/">https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/</a>
-The Cairn AI framework is proving to be a boon for defenders and attackers.</p>
-<hr />
-<p><strong>Schneier on Security</strong> (2026-11-24T12:06:50Z)
-<a href="https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html">https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html</a></p>
-<p><em>This essay originally appeared as part of a <a href="https://www.thefp.com/p/cybersecurity-terrorism-iran-china-russia-apocalypse">round table</a> in <cite>The Free Press</cite> entitled &#8220;Is America’s Infrastructure Under Attack?&#8221;</em></p>
-<p>Microsoft, the FAA, banks, United Airlines, the NSA&#8212;it&#8217;s been a really bad week in cyberspace. But, amazing as it might seem, these are not related. As far as we know, they&#8217;re not the result of cyberattacks. They&#8217;re not even related to AI. (Well, that&#8217;s mostly true. The NSA will probably never tell us what went wrong.) It&#8217;s really just a series of unfortunate coincidences.</p>
-<p>Our computerized infrastructure is vulnerable and fragile. Much of it is old, and has been incrementally patched and upgraded. A surprising amount of it is maintained by hobbyists, without any recompense. And more and more of it is centralized: the same systems affecting many different aspects of our lives and society. In many cases, it just barely works. And when it fails, it tends to fail badly...</p>
-
-<hr />
-<p><strong>Odd Lots</strong> (Tue, 24 Nov 2026 09:00:00 +0000)
-<a href="https://omny.fm/shows/odd-lots/what-jensen-huangs-stunning-return-means-for-the-ai-trade">https://omny.fm/shows/odd-lots/what-jensen-huangs-stunning-return-means-for-the-ai-trade</a></p>
-<p>On Monday morning, Nvidia's board stunned the world and announced that it was reinstating Jensen Huang as CEO. Reportedly, President Trump pressed the board to bring back Huang, and his return kicked off a historic rally for the chip maker. (Nasdaq 100 futures went up so fast yesterday, they briefly halted trading.) All of this follows a weekend full of doom and gloom; the S&amp;P 500 was entering correction territory last Friday, just days after Anthropic's blockbuster IPO. When we spoke with Alexander 'Alty' Altmann, global head of equities tactical strategies at Barclays, at the end of October, the AI trade was wobbling. Now, a month later, the AI trade seems, at least for now, ascendant, riding an epic rally that few saw coming. Today, we speak with Altmann about how Wall Street is making sense of Jensen's return, why structural issues around AI revenue and financing won't be fixed anytime soon, and if AI is really too big to fail.</p>
-<p>Read more:<br /><a href="https://www.bloomberg.com/news/articles/2026-11-22/asia-braces-for-more-volatility-after-us-selloff-markets-wrap?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Stocks Jump Most Since April 2025 as Huang Is Back: Markets Wrap</a> <br /><a href="https://www.bloomberg.com/news/articles/2026-11-23/us-to-blacklist-megaspeed-the-firm-at-center-of-nvidia-scandal?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">US Blacklists Megaspeed, Targeting a Key Player in Nvidia Crisis</a></p>
-<p>Only <a href="http://Bloomberg.com">Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p>
-<p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p>
-<p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>
         </div>
         <script src="/static/js/jquery-3.3.1.min.js"></script>
         <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>
