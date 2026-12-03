@@ -262,6 +262,7 @@ History | Sumption, Jonathan | London | Hundred Years War Vol 1: Trial By Battle
 History | Sumption, Jonathan | London | Hundred Years War Vol 2: Trial By Fire
 History | Sumption, Jonathan | London | Hundred Years War Vol 3: Divided Houses 
 History | Sumption, Jonathan | London | Hundred Years War Vol 4: Cursed Kings 
+History | Sumption, Jonathan | London | Hundred Years War Vol 5: Triumph and Illusion
 History | Thucydides | Rooska | The Landmark Thucydides 
 History | Tuchman, Barbara | London | The Guns of August
 History | Various | Rooska | The Constitution of the United States 
@@ -301,14 +302,13 @@ Literature | Kipling, Rudyard | Rooska | The Complete Verse
 Literature | Melville, Herman | London | Moby Dick 
 Literature | Melville, Herman | Rooska | Moby Dick 
 Literature | O'Brien, Flann | London | The Complete Novels 
-Literature | Orwell, George | London | 1984
 Literature | Orwell, George | Rooska | Novels
 Literature | Proust, Marcel | London | The Way by Swann's 
 Literature | Quiller-Couch, Sir Arthur | London | The Oxford Book of English Verse 
 Literature | Ricks, Christopher | Rooska | The Oxford Book of English Verse
 Literature | Royal, Brandon | Rooska | The Little Red Writing Book 
 Literature | Saki | Rooska | The Best of Saki 
-Literature | Salinger, J.D. | London | the Catcher in the Rye
+Literature | Salinger, J.D. | London | The Catcher in the Rye
 Literature | Shakespear, William | London | The Oxford Shakespear - Complete Works 
 Literature | Shakespear, William | Rooska | The Complete Works of William Shakespear 
 Literature | Shakespear, William | Ebook | William Shakespeare Complete Works
@@ -341,7 +341,6 @@ Reference | Pournelle, Jerry | Ebook | A Step Farther Out
 Reference | Priestner, Andy | London | The Complete Secret Army
 Reference | Pritchard, David Brine | Ebook | The Right Way to Play Chess
 Reference | Silman, Jeremy | London | How to Reassess Your Chess
-Reference | Simon, David & Burns, Edward | London | The Corner
 Reference | Various | London | AA the Highway Code
 Reference | Various | London | Cambridge Latin Course, Book 1: Level 1 
 Reference | Various | London | Collins Latin Dictionary and Grammar 

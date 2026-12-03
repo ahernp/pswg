@@ -1,5 +1,79 @@
 # Feedreader
 
+**The Ancients** (Thu, 03 Dec 2026 03:00:00 GMT)
+[https://shows.acast.com/the-ancients/episodes/the-three-kingdoms-of-korea](https://shows.acast.com/the-ancients/episodes/the-three-kingdoms-of-korea)
+<p>Three kingdoms. One peninsula. And centuries of fierce rivalry. Across ancient Korea, rival rulers fought for supremacy, forging powerful states that would shape the future of East Asia. From the mountainous northern stronghold of Goguryeo to the kingdoms of Baekje and Silla in the south, this was a period of warfare, shifting alliances and extraordinary cultural transformation.</p><br /><p>Today, Tristan Hughes is joined by Dr Remco Breuker to dive into the Three Kingdoms of Korea. How did these rival states emerge? What drove their struggles for power? And how did their competition ultimately reshape the Korean Peninsula?</p><br /><p>Ancient China: The Warring States:</p><p><a href="https://podcasts.apple.com/gb/podcast/the-ancients/id1520403988?i=1000766257373" rel="noopener noreferrer" target="_blank">Listen on Apple</a></p><p><a href="https://open.spotify.com/episode/6vFRMF5J4ALF3JmZu8lNgJ?si=vzAhpAntQbmRNoCRjWYdJw" rel="noopener noreferrer" target="_blank">Listen on Spotify</a></p><br /><p>The Origins of Buddhism:</p><p><a href="https://podcasts.apple.com/gb/podcast/the-ancients/id1520403988?i=1000601202356" rel="noopener noreferrer" target="_blank">Listen on Apple</a></p><p><a href="https://open.spotify.com/episode/52mGOQenJdnN8NvYDDYsti?si=2a44096812724a09" rel="noopener noreferrer" target="_blank">Listen on Spotify </a></p><br /><p>Presented by Tristan Hughes. Edited by Aliza Dams. Producer is Joseph Knight. The senior producer is Anne-Marie Luff.</p><p>All music courtesy of Epidemic Sounds</p><p><em>The Ancients is a History Hit podcast.</em></p><p>History Hit is part of Little Dot Studios, a Certified B Corp™</p><br /><p><strong>Sign up to History Hit for hundreds of hours of original documentaries, with a new release every week and ad-free podcasts. Sign up at <u><a href="https://www.historyhit.com/subscribe" rel="noopener noreferrer" target="_blank">https://www.historyhit.com/subscribe</a></u>.</strong> </p>
+
+<hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
+
+---
+
+**The Rest Is History** (Thu, 03 Dec 2026 00:05:00 -0000)
+[https://pdst.fm/e/traffic.megaphone.fm/GLT3945549370.mp3](https://pdst.fm/e/traffic.megaphone.fm/GLT3945549370.mp3)
+Where did dodos originate and live? How did they thrive for so long before being tragically wiped out? And, what did the decline of the dodo teach the Victorians about the reality of extinctions, evolution, and the survival of humanity…?
+
+
+
+Join Tom and Dominic as they dig up one of the strangest creatures to have ever walked the earth: the dodo; exploring its most famous myths, discussing its discovery, and revealing what the extinction of the dodo can teach us about the disappearance of all animals in the future.&nbsp;
+
+
+
+⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.
+
+
+
+To read our new newsletter, sign up at: ⁠⁠therestishistory.com/newsletters⁠⁠
+
+
+
+_______
+
+Advertise with us: ⁠Partnerships@goalhanger.com⁠
+
+
+
+_______
+
+
+
+Sign up to Revolut at revolut.com/trih and get £20 when you spend. 18+, end date 30/06/2027 and promotion T&amp;C's apply. Revpoints T&amp;C's apply._______
+
+This episode is sponsored by Anthropic, the team behind Claude. Try Claude for free today at http://Claude.ai/restishistory.
+
+
+
+_______
+
+Twitter:
+
+@TheRestHistory
+
+@holland_tom
+
+@dcsandbrook
+
+
+
+Video Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;
+
+Social Producer: Harry Balden
+
+Producers: Tabby Syrett & Aaliyah Akude&nbsp;
+
+Senior Producer: Callum Hill&nbsp;&nbsp;
+
+Executive Producer: Dom Johnson
+Learn more about your ad choices. Visit podcastchoices.com/adchoices
+
+---
+
+**GoodFellows: Conversations on Economics, History & Geopolitics** (Wed, 02 Dec 2026 08:41:58 -1200)
+[https://goodfellows.podbean.com/e/watching-the-world-burn-anne-neuberger-on-it-security-europe-swings-right-so-long-michael-caine/](https://goodfellows.podbean.com/e/watching-the-world-burn-anne-neuberger-on-it-security-europe-swings-right-so-long-michael-caine/)
+Add to your daily holiday stress: the threat of cyberattacks disrupting commerce, travel and breaching personal data – not to mention compromising national security and economic competitiveness in the form of the AI race. Anne Neuberger, a Hoover Institution distinguished visiting fellow and cyber security thought leader, explains whether such attacks are the “new normal” and offers suggestions for how to safeguard one’s own data – and, as Nvidia CEO Jensen Huang appears before Congress, she wants to know how advanced chips fell into the hands of the Chinese government. After that: H.R., John and Sir Niall debate whether Congress will cut off funding for the Iran War effort, where things stand in Ukraine as a once-predicted “10-day war” enters its fifth winter, plus in the aftermath of Spain’s election and an upcoming vote in France, whether a “vibe shift” in the form of right-wing government takeovers will take place in Europe in 2027. Finally, a two-part “lightning round”: a reported coalition government in Israel possibly signaling the end of Benjamin Netanyahu’s rule; and a tribute to the late film legend Sir Michael Caine. 
+Subscribe to GoodFellows for clarity on today’s biggest social, economic, and geostrategic shifts — only on GoodFellows.
+
+---
+
 **The Django weblog** (Wed, 02 Dec 2026 07:00:00 -0600)
 [https://www.djangoproject.com/weblog/2026/dec/02/security-releases/](https://www.djangoproject.com/weblog/2026/dec/02/security-releases/)
 <p>In accordance with <a href="https://docs.djangoproject.com/en/dev/internals/security/">our security release policy</a>,
@@ -486,62 +560,3 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices
 **Odd Lots** (Thu, 26 Nov 2026 09:00:00 +0000)
 [https://omny.fm/shows/odd-lots/marc-levinson-on-how-ups-created-modern-logistics](https://omny.fm/shows/odd-lots/marc-levinson-on-how-ups-created-modern-logistics)
 <p>UPS was founded nearly a century ago in the basement of a Seattle saloon by James E. Casey and his business partner Claude Ryan. They initially called the company American Messenger Company, and the first iteration of the firm that became UPS was a bike courier service. It is now hard to imagine modern, globalized life, and the logistics required to prop it up, without the innovations Casey and his partners at UPS cooked up during the company's early decades. Marc Levinson has just written a biography of Casey and the company he founded &mdash; UPS Man: James E. Casey and the Creation of Modern Logistics &mdash; which was a lot harder to do than you might imagine, because Casey shunned the spotlight and his contributions were virtually unknown outside of UPS. In today's episode, Levinson tells us why UPS is so secretive about its history, how Casey and his partners helped figure out the last mile problem and popularized parcel delivery, and how scientific management theories influenced everything the company did, from the way they planned delivery routes to the way their trucks and uniforms looked.</p> <p>Read more:<br /><a href="https://www.bloomberg.com/news/articles/2026-11-19/amazon-ups-pressure-on-nyc-delivery-bill-with-threat-to-move-out?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Amazon Threatens to Pull NYC Operations Over Delivery Bill</a><br /><a href="https://www.bloomberg.com/news/articles/2026-11-25/prosus-profit-misses-estimates-as-food-delivery-investment-grows?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Prosus Weighs Hived-Off Delivery Hero Markets After Uber Deal</a></p> <p>Only <a href="http://Bloomberg.com">http://Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p> <p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p><p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>
-
----
-
-**The Ancients** (Thu, 26 Nov 2026 03:00:00 GMT)
-[https://shows.acast.com/the-ancients/episodes/augustus](https://shows.acast.com/the-ancients/episodes/augustus)
-<p>How did a 19-year-old youth outmanoeuvre seasoned politicians and military commanders to become the fearsome first emperor of Rome?</p><br /><p>Bursting onto the scene by avenging the senatorial assassination of his adoptive father Julius Caesar, fresh-faced Octavian ruthlessly dismantled the Roman Republic all while convincing the world he was restoring it, becoming Augustus, Rome's inaugural imperial ruler and perhaps even its greatest. Tristan Hughes and Dr Emma Southon reveal the chilling brilliance, bloody civil wars and masterful propaganda that allowed a single teenaged protege to transform a crumbling republic into a formidable autocracy.</p><br /><p><strong>MORE</strong></p><p><strong>The Fall of Mark Antony: From Caesar to Cleopatra</strong></p><p><a href="https://podcasts.apple.com/us/podcast/the-fall-of-mark-antony-from-caesar-to-cleopatra/id1520403988?i=1000657293389" rel="noopener noreferrer" target="_blank">Listen on Apple</a></p><p><a href="https://open.spotify.com/episode/0NcN03JTMVIByDjYbVaEzP" rel="noopener noreferrer" target="_blank">Listen on Spotify</a></p><br /><p><strong>Roman Emperor Augustus and His Trusted General</strong></p><p><a href="https://podcasts.apple.com/us/podcast/roman-emperor-augustus-and-his-trusted-general/id1520403988?i=1000786273501" rel="noopener noreferrer" target="_blank">Listen on Apple</a></p><p><a href="https://open.spotify.com/episode/5CqMrCCaPhRTIGqukdfLny" rel="noopener noreferrer" target="_blank">Listen on Spotify</a></p><br /><p>Presented by Tristan Hughes. Edited by Aidan Lonergan. The producer is Joseph Knight. The senior producer is Anne-Marie Luff.</p><p>All music courtesy of Epidemic Sounds</p><p><em>The Ancients is a History Hit podcast.</em></p><p><strong>History Hit is part of Little Dot Studios, a Certified B Corp™</strong></p><br /><p><strong>Want even MORE Ancients? Sign up to History Hit for hundreds of hours of original documentaries, with a new release every week, PLUS ad-free, early access podcasts AND exclusive subscriber-only Ancients episodes. Sign up at <a href="https://www.historyhit.com/subscribe" rel="noopener noreferrer" target="_blank">https://www.historyhit.com/subscribe</a>.</strong></p>
-
-<hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
-
----
-
-**The Rest Is History** (Thu, 26 Nov 2026 00:05:00 -0000)
-[https://pdst.fm/e/traffic.megaphone.fm/GLT2770007115.mp3](https://pdst.fm/e/traffic.megaphone.fm/GLT2770007115.mp3)
-What happened when Captain Cook landed on Hawaii? Did he and his men violently attack the indigenous Polynesian people? Was Cook considered a god? And, how was he gruesomely killed…?&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
-
-
-Join Dominic and Tom as they reach the bloody conclusion of Captain Cook’s remarkable life.&nbsp;&nbsp;
-
-
-
-⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.
-
-To read our new newsletter, sign up at:&nbsp;⁠⁠therestishistory.com/newsletters⁠⁠
-
-_______
-
-
-
-Sign up to Revolut at revolut.com/trih and get £20 when you spend. 18+, end date 30/06/2027 and promotion T&amp;C's apply. Revpoints T&amp;C's apply.
-
-_______
-
-
-
-Advertise with us:&nbsp;⁠Partnerships@goalhanger.com⁠
-
-_______
-
-Twitter:
-
-@TheRestHistory
-
-@holland_tom
-
-@dcsandbrook
-
-
-
-Video Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;
-
-Social Producer: Harry Balden
-
-Producers: Tabby Syrett & Aaliyah Akude&nbsp;
-
-Senior Producer: Callum Hill&nbsp;&nbsp;
-
-Executive Producer: Dom Johnson
-Learn more about your ad choices. Visit podcastchoices.com/adchoices
