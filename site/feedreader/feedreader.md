@@ -1,5 +1,76 @@
 # Feedreader
 
+**Schneier on Security** (2026-12-04T12:02:30Z)
+[https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html](https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html)
+<p>SØPHIA is an Android app that <a href="https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth">detects</a> undercover police cars by their electromagnetic broadcasting:</p>
+<blockquote><p>More details from the dev:</p>
+<p>&#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.&#8221;</p>
+<p>&#8220;A signal or manufacturer match is context, not proof of who owns a device or what it’s being used for. SØPHIA does not read private messages or pinpoint a transmitter’s location.?</p>
+<p>For spotting police cars, this could be a great companion to a radar detector. A modern police car is loaded with electronics: body cams, dash cams, in-car routers, laptops, fleet telematics, and all the docks and gateways that tie it together. Plenty of that gear is constantly announcing itself over Bluetooth and Wi-Fi so it can pair with everything else. An unmarked Charger can look like any other Charger, but it can’t easily hide that it’s broadcasting like a rolling IT closet...</p></blockquote>
+
+---
+
+**School of War** (Fri, 04 Dec 2026 10:00:00 -0000)
+[https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS4799176255.mp3](https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS4799176255.mp3)
+Would you trust AI to advise the commander in chief of the military on battlefield strategy? It’s an open question in the halls of power right now, and military strategist Eliot Cohen says he’s not just concerned; he’s “terrified.” Today, Cohen joins School of War to discuss the scourge of AI-written memos plaguing the Department of Defense, his book The Strategist: How to Think About War and Politics, and the intellectual habits that distinguish great wartime leaders.
+
+03:33 Is strategy a myth?
+
+09:15 The problem with grand strategy
+
+14:55 Churchill as a strategist
+
+19:43 The art of strategy
+
+22:09 Churchill’s strategic blind spot
+
+25:05 Why war aims change
+
+29:54 When tactics meet politics
+
+31:48 The intellectual demands of strategy
+
+39:14 The theory of victory
+
+44:37 AI and the complexity of modern war
+
+49:12 Educating future strategists
+
+53:31 The greatness of Churchill
+
+
+
+The Free Press earns a commission from any purchases made through all book links in this article.
+
+
+Learn more about your ad choices. Visit megaphone.fm/adchoices
+
+---
+
+**Odd Lots** (Fri, 04 Dec 2026 09:00:00 +0000)
+[https://omny.fm/shows/odd-lots/bing-gordon-on-the-gamification-of-everything](https://omny.fm/shows/odd-lots/bing-gordon-on-the-gamification-of-everything)
+<p>The games Electronic Arts released during Bing Gordon's tenure as chief creative officer are pretty legendary &mdash; The Sims and Madden to name just two. Gordon believes video games have a lot to teach us about life and business, and today he talks to us about his long career in video game development and how it influenced his later career as a venture capitalist (at Kleiner Perkins) and even helped him come up with what is likely his most famous idea &mdash; Amazon Prime. We also talk about how AI will reshape the gaming industry and his new book Everybody Wins: What Games Teach Us About Making Products People Love.</p> <p>Read more:<br /><a href="https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad Timing</a><br /><a href="https://www.bloomberg.com/news/newsletters/2026-12-03/amazon-google-play-the-long-game-to-rival-nvidia-on-ai-chips?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Amazon, Google Play the Long Game in Vying for Nvidia&rsquo;s AI Chip Business</a></p> <p>Only <a href="http://Bloomberg.com">http://Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p> <p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p><p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>
+
+---
+
+**Ancient History 101** (Fri, 04 Dec 2026 05:05:00 GMT)
+[https://shows.acast.com/ancient-history-101/episodes/hannibal-barca-and-the-second-punic-war2](https://shows.acast.com/ancient-history-101/episodes/hannibal-barca-and-the-second-punic-war2)
+<p>Make sure to click ‘subscribe’ so that you never miss an episode; we have a new topic every Wednesday!</p><p>Find Ancient History 101 on<a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank">social media</a></u> and our <u><a href="http://www.ancienthistory101.org" rel="noopener noreferrer" target="_blank">website</a></u>, where you can learn more about our expert guests.</p><p>We have merch available at our <u><a href="https://www.redbubble.com/people/AncHist101/shop?asc=u" rel="noopener noreferrer" target="_blank">RedBubble shop</a></u>, or you can help support the podcast by buying history books and translations we’ve hand-chosen for you at our online bookshop in the <u><a href="https://bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">USA</a></u> or <u><a href="https://uk.bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">UK.</a></u></p><p>Or you can <u><a href="https://ko-fi.com/ancienthistory101" rel="noopener noreferrer" target="_blank">buy us a ko-fi!</a></u> However you choose to support the show, we appreciate it!</p><p>Sick of being interrupted by adverts? We have an ad-free subscription <u><a href="https://buymeacoffee.com/ancienthistory101/membership" rel="noopener noreferrer" target="_blank">here</a></u>.</p><p>Ancient History 101 is a proud member of the<a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank">Mnemosyne Memory Collective</a> </u></p><hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
+
+---
+
+**Ancient History 101** (Fri, 04 Dec 2026 05:00:00 GMT)
+[https://shows.acast.com/ancient-history-101/episodes/hannibal-barca-and-the-second-punic-war1](https://shows.acast.com/ancient-history-101/episodes/hannibal-barca-and-the-second-punic-war1)
+<p>Edward Hammond steps up to the plate to be our Hannibal expert today, with a two part episode.</p><br /><p>In this first part, we follow Hannibal through his youth, to his crossing the Alps and defeating Rome on the battlefield multiple times in the first years of the Second Punic War...</p><br /><p><a href="https://www.ancienthistory101.org/p/hannibal" rel="noopener noreferrer" target="_blank">Episode extras</a></p><br /><p>Make sure to click ‘subscribe’ so that you never miss an episode; we have a new topic every Wednesday!</p><p>Find Ancient History 101 on<a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank">social media</a></u> and our <u><a href="http://www.ancienthistory101.org" rel="noopener noreferrer" target="_blank">website</a></u>, where you can learn more about our expert guests.</p><p>We have merch available at our <u><a href="https://www.redbubble.com/people/AncHist101/shop?asc=u" rel="noopener noreferrer" target="_blank">RedBubble shop</a></u>, or you can help support the podcast by buying history books and translations we’ve hand-chosen for you at our online bookshop in the <u><a href="https://bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">USA</a></u> or <u><a href="https://uk.bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">UK.</a></u></p><p>Or you can <u><a href="https://ko-fi.com/ancienthistory101" rel="noopener noreferrer" target="_blank">buy us a ko-fi!</a></u> However you choose to support the show, we appreciate it!</p><p>Sick of being interrupted by adverts? We have an ad-free subscription <u><a href="https://buymeacoffee.com/ancienthistory101/membership" rel="noopener noreferrer" target="_blank">here</a></u>.</p><p>Ancient History 101 is a proud member of the<a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank">Mnemosyne Memory Collective</a> </u></p><hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
+
+---
+
+**Biz & IT - Ars Technica** (Thu, 03 Dec 2026 19:28:02 +0000)
+[https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/](https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/)
+Something is definitely afoot, but the NSA's vagueness makes it hard to know what.
+
+---
+
 **Schneier on Security** (2026-12-03T12:25:37Z)
 [https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)
 <p>The NSA just published a <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">press release</a>&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;:</p>
@@ -607,52 +678,3 @@ Beset by management and production changes, it’s a weird time for both Star Wa
 **A Collection of Unmitigated Pedantry** (Fri, 27 Nov 2026 14:30:49 +0000)
 [https://acoup.blog/2026/11/27/michael-taylor-on-combined-arms-operations-a-transhistorical-primer/?utm_source=rss&utm_medium=rss&utm_campaign=michael-taylor-on-combined-arms-operations-a-transhistorical-primer](https://acoup.blog/2026/11/27/michael-taylor-on-combined-arms-operations-a-transhistorical-primer/?utm_source=rss&utm_medium=rss&utm_campaign=michael-taylor-on-combined-arms-operations-a-transhistorical-primer)
 This week Michael Taylor, Associate Professor of History at SUNY Albany returns with a real treat: a transhistorical primer on combined arms warfare &#8211; why it matters, why it is hard and how it is done &#8211; stretching from the very early Iron Age to the present. Combined arms is one of those concepts that &#8230; <a class="more-link" href="https://acoup.blog/2026/11/27/michael-taylor-on-combined-arms-operations-a-transhistorical-primer/">Continue reading <span class="screen-reader-text">Michael Taylor on Combined Arms Operations, a Transhistorical Primer</span> <span class="meta-nav">&#8594;</span></a>
-
----
-
-**Schneier on Security** (2026-11-27T12:02:23Z)
-[https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html](https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html)
-<p><em>This essay originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/nov/20/cyber-attacks-outages-blame-economy">The Guardian</a>. It&#8217;s an expanded version of the one I posted as &#8220;<a href="https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html">We Get the Infrastructure We Pay For</a>.&#8221;</em></p>
-<p>It&#8217;s been a bad week for our computerized infrastructure. We&#8217;ve seen outages at <a href="https://www.the-independent.com/tech/microsoft-outage-why-what-caused-global-outlook-down-b3085576.html">Microsoft</a>, the <a href="https://www.nytimes.com/2026/11/15/us/router-network-faa-airline-ground-stop.html">FAA</a>, a handful of <a href="https://apnews.com/article/bank-outage-chase-wells-fargo-truist-50fee2693c22f597fa6ca51a97ef2cda">banks</a>, <a href="https://www.nbcnews.com/news/us-news/united-airlines-system-outage-rcna609712">United Airlines</a>, an unnamed classified <a href="https://www.reuters.com/technology/highly-classified-us-national-security-communications-network-is-down-cnn-2026-11-17/">NSA network</a>, and <a href="https://www.digitaltrends.com/phones/apple-services-hit-by-widespread-outage-reports-users-flag-problems-with-icloud-app-store-and-apple-pay/">Apple</a>. People should be forgiven for suspecting a coordinated cyberattack, a common cause, or at least a conspiracy. But there is none.</p>
-<p>The incidents are unrelated. They&#8217;re not the result of any cyberattack, coordinated or not. And, even more surprising, they don&#8217;t seem to be the result of AI. (We can&#8217;t say anything about the NSA; we&#8217;ll probably never know the details of that one.) It&#8217;s really just a series of unfortunate coincidences...</p>
-
----
-
-**School of War** (Fri, 27 Nov 2026 10:00:00 -0000)
-[https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS4839939781.mp3](https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS4839939781.mp3)
-By the spring of 1942, Allied victory in World War II was far from assured. Germany was advancing into the Soviet Union, and Japan seemed unstoppable in the Pacific. Jonathan Parshall, military historian and author of 1942: Crux of War, joins School of War to challenge the notion that Allied victory was inevitable. From the strategic failures of the Axis to the advantages of democratic decision-making—“Democracies, once they’re all in, are really good at making war”—Parshall explains how the Allies turned the tide of World War II.
-
-07:00 Was Allied victory inevitable?
-
-13:45 The darkest year in history
-
-18:56 Axis war aims
-
-21:14 The race for resources
-
-25:07 Japan’s strategic miscalculations
-
-28:46 China’s role in WWII
-
-32:30 Are democracies better at war?
-
-36:45 Why North Africa?
-
-37:50 Rethinking Germany First
-
-42:29 America’s two-front war
-
-46:19 How the Allies turned the tide
-
-51:28 The lessons of 1942
-
-The Free Press earns a commission from any purchases made through all book links in this article.
-
-
-Learn more about your ad choices. Visit megaphone.fm/adchoices
-
----
-
-**Odd Lots** (Fri, 27 Nov 2026 09:00:00 +0000)
-[https://omny.fm/shows/odd-lots/isabella-webers-vision-for-an-affordability-agenda](https://omny.fm/shows/odd-lots/isabella-webers-vision-for-an-affordability-agenda)
-<p>The most important word in politics right now is affordability. It was a winning issue in the midterms for Democrats, and one of the reasons why people across Europe are out in the streets protesting: Food, housing, and energy are getting more expensive by the day. During the height of the pandemic, we talked a lot about inflation with Isabella Weber, and her on what governments can do to make life more affordable has evolved into a book called Anti-Fascist Economics: In Defense of Affordability, Dignity, and Democracy. It is part-history, part-manifesto, and it maps out why things got so expensive and what can be done to get prices down. Today, we speak to Weber about why CPI, in her opinion, is a misleading measure, why fridges got cheaper but groceries got pricier, rebuilding state capacity, strategies for price controls, China's strategic pork reserve, and her new book.</p> <p>Read more:<br /><a href="https://www.bloomberg.com/news/articles/2026-11-25/uk-energy-bills-rise-26-with-war-fueling-cost-of-living-squeeze?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">UK Energy Bills Rise 26% as War Fuels Cost-of-Living Squeeze</a><br /><a href="https://www.bloomberg.com/news/articles/2026-11-23/amazon-barges-of-crop-trader-amaggi-swap-diesel-for-biofuels-to-curb-fuel-costs?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Crop Trader&rsquo;s Amazon Barges Swap Diesel for Biofuel to Cut Costs</a></p> <p>Only <a href="http://Bloomberg.com">http://Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p> <p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p><p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>
