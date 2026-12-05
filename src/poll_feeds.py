@@ -1,5 +1,6 @@
 import argparse
 import csv
+import logging
 from datetime import datetime, timedelta
 from time import mktime
 
@@ -9,6 +10,14 @@ from common import ROOT_PATH, markdown_to_html, template
 
 FEEDREADER_PATH = ROOT_PATH / "feedreader"
 NOW = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+
+logger = logging.getLogger(__name__)
+logging.basicConfig(
+    filename="polling.log",
+    format="%(asctime)s %(message)s",
+    encoding="utf-8",
+    level=logging.INFO,
+)
 
 
 class FeedreaderEntry:
@@ -116,7 +125,7 @@ def main(days: int) -> None:
     feedreader_entries: [FeedreaderEntry] = []
     for count, feed in enumerate(feeds, start=1):
         feed_url = feed["Feed URL"]
-        print(f"Polling ({count}/{number_of_feeds}) {feed_url}")
+        logger.info(f"Polling ({count}/{number_of_feeds}) {feed_url}")
         feedreader_entries += poll_feed(feed_url, days=days)
     feedreader_entries.sort(
         key=lambda feedreader_entry: feedreader_entry.published_datetime, reverse=True
