@@ -121,7 +121,7 @@ This site:
 
 [Tools](/tools/cardgen.html "Text manipulation tools"):
 [Cardgen](/tools/cardgen.html)
-[Deduplicate](/tools/deduplicate.html)
+[Dedup](/tools/dedup.html "Deduplicate")
 
 [Feedreader](/feedreader/feedreader.html):
 [Feeds](/feedreader/feeds.html)
