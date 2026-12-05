@@ -9,6 +9,7 @@ import feedparser
 from common import ROOT_PATH, markdown_to_html, template
 
 FEEDREADER_PATH = ROOT_PATH / "feedreader"
+FEED_WINDOW_DAYS = 7
 NOW = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
 logger = logging.getLogger(__name__)
@@ -116,7 +117,7 @@ def write_feeds(feeds: [dict]) -> None:
         outfile.write(html)
 
 
-def main(days: int) -> None:
+def main(days: int = FEED_WINDOW_DAYS) -> None:
     with open(FEEDREADER_PATH / "feeds.csv", mode="r") as csv_file:
         feeds_reader = csv.DictReader(csv_file, delimiter="|")
         feeds = [row for row in feeds_reader]
@@ -145,7 +146,10 @@ def main(days: int) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument(
-        "--days", default=7, type=int, help="Number of days window for feed entries"
+        "--days",
+        default=FEED_WINDOW_DAYS,
+        type=int,
+        help="Number of days window for feed entries",
     )
     args = parser.parse_args()
     main(days=args.days)

@@ -65,7 +65,7 @@ def write_map(title: str, page_name: str, markdown: str) -> None:
         outfile.write(html)
 
 
-def main(all: bool) -> None:
+def main(all: bool = False) -> None:
     sitemap_rows = [
         generate_html(file_path, all=all) for file_path in PAGES_PATH.iterdir()
     ]

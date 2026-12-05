@@ -16,6 +16,7 @@ Tested on Debian 13.
 
 ## Usage
 
-1. `cd src` then
-1. Update Feedreader feeds with `uv run poll_feeds.py`
-1. Edit markdown files then update HTML with `uv run generate_html.py`
+In project root directory (`pswg`):
+
+1. Update Feedreader feeds with `uv run --directory src poll`
+1. Edit markdown files then update HTML with `uv run --directory src generate`
