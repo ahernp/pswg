@@ -24,7 +24,7 @@ Title | Updated
 [Android](/pages/android.html) | 2018-06-26 13:30:56
 [Applications](/pages/applications.html) | 2026-11-28 12:49:13
 [Blog](/pages/blog.html) | 2026-11-28 13:59:03
-[Blog_archive](/pages/blog_archive.html) | 2026-12-05 16:52:32
+[Blog_archive](/pages/blog_archive.html) | 2026-12-06 09:54:43
 [Books](/pages/books.html) | 2026-12-02 21:16:21
 [Cds](/pages/cds.html) | 2026-11-28 12:52:06
 [Clonakilty](/pages/clonakilty.html) | 2018-06-26 13:12:12
@@ -43,7 +43,7 @@ Title | Updated
 [Library](/pages/library.html) | 2026-11-28 13:01:23
 [Libre office](/pages/libre-office.html) | 2018-06-22 12:34:39
 [Linux](/pages/linux.html) | 2018-06-26 20:57:57
-[London](/pages/london.html) | 2026-11-28 13:15:46
+[London](/pages/london.html) | 2026-12-06 09:54:38
 [Markdown](/pages/markdown.html) | 2022-02-11 20:54:38
 [Minecraft](/pages/minecraft.html) | 2018-06-26 13:13:06
 [Mojibake](/pages/mojibake.html) | 2023-11-20 10:19:25
@@ -59,7 +59,7 @@ Title | Updated
 [Regex](/pages/regex.html) | 2018-06-27 09:09:42
 [Rooska](/pages/rooska.html) | 2026-11-28 13:16:59
 [Silmarillion](/pages/silmarillion.html) | 2018-11-14 17:06:11
-[Sitemap](/pages/sitemap.html) | 2026-12-05 16:52:32
+[Sitemap](/pages/sitemap.html) | 2026-12-06 09:54:43
 [Software](/pages/software.html) | 2022-12-18 09:45:31
 [Twinings tea](/pages/twinings-tea.html) | 2018-06-26 13:15:31
 [Uk postcodes](/pages/uk-postcodes.html) | 2020-11-26 18:00:23

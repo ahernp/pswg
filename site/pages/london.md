@@ -28,3 +28,4 @@
 [![The calm between the storms](/media/img/thumb/London-2025-01-25.jpg "The calm between the storms, January 2025")](/media/img/London-2025-01-25.jpg)
 [![Spring 2026](/media/img/thumb/London-2026.jpg "Spring 2026")](/media/img/London-2026.jpg)
 [![Not so sunny](/media/img/thumb/London-2026b.jpg "Not so sunny")](/media/img/London-2026b.jpg)
+[![Defensive emplacement](/media/img/thumb/DefensiveEmplacement.jpg "Defensive emplacement")](/media/img/DefensiveEmplacement.jpg)
