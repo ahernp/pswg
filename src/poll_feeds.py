@@ -1,6 +1,7 @@
 import argparse
 import csv
 import logging
+import signal
 from datetime import datetime, timedelta
 from time import mktime
 
@@ -11,6 +12,7 @@ from common import ROOT_PATH, markdown_to_html, template
 FEEDREADER_PATH = ROOT_PATH / "feedreader"
 FEED_WINDOW_DAYS = 7
 NOW = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+POLLING_TIMEOUT_SECONDS = 5
 
 logger = logging.getLogger(__name__)
 logging.basicConfig(
@@ -41,6 +43,14 @@ class FeedreaderEntry:
         self.published = published
         self.link = link
         self.summary = summary
+
+
+class PollingException(Exception):
+    pass
+
+
+def polling_timeout_handler(signum, frame):
+    raise PollingException()
 
 
 def poll_feed(xml_url: str, days=int) -> [FeedreaderEntry]:
@@ -124,10 +134,18 @@ def main(days: int = FEED_WINDOW_DAYS) -> None:
     markdown = "# Feedreader\n\n"
     number_of_feeds = len(feeds)
     feedreader_entries: [FeedreaderEntry] = []
+    signal.signal(signal.SIGALRM, polling_timeout_handler)
     for count, feed in enumerate(feeds, start=1):
         feed_url = feed["Feed URL"]
         logger.info(f"Polling ({count}/{number_of_feeds}) {feed_url}")
-        feedreader_entries += poll_feed(feed_url, days=days)
+        signal.alarm(POLLING_TIMEOUT_SECONDS)
+        try:
+            feedreader_entries += poll_feed(feed_url, days=days)
+        except PollingException:
+            logger.info(
+                f"Timed out polling after {POLLING_TIMEOUT_SECONDS} seconds for {feed_url}"
+            )
+        signal.alarm(0)
     feedreader_entries.sort(
         key=lambda feedreader_entry: feedreader_entry.published_datetime, reverse=True
     )
