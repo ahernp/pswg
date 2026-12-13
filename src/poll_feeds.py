@@ -17,10 +17,11 @@ POLLING_TIMEOUT_SECONDS = 5
 logger = logging.getLogger(__name__)
 logging.basicConfig(
     filename="polling.log",
-    format="%(asctime)s %(message)s",
+    format="%(asctime)s %(levelname)s %(message)s",
     encoding="utf-8",
     level=logging.INFO,
 )
+logger.addHandler(logging.StreamHandler())
 
 
 class FeedreaderEntry:
@@ -55,6 +56,13 @@ def polling_timeout_handler(signum, frame):
 
 def poll_feed(xml_url: str, days=int) -> [FeedreaderEntry]:
     feed_from_xml = feedparser.parse(xml_url)
+    for attr in ["feed", "entries"]:
+        if not hasattr(feed_from_xml, attr):
+            logger.warning(f"Attribute {attr} missing for {xml_url}")
+            return []
+    if not hasattr(feed_from_xml.feed, "title"):
+        logger.warning(f"Feed title missing for {xml_url}")
+        return []
     feed_title = feed_from_xml.feed.title
     entries = feed_from_xml.entries
     feedreader_entries: [FeedreaderEntry] = []
@@ -142,7 +150,7 @@ def main(days: int = FEED_WINDOW_DAYS) -> None:
         try:
             feedreader_entries += poll_feed(feed_url, days=days)
         except PollingException:
-            logger.info(
+            logger.warning(
                 f"Timed out polling after {POLLING_TIMEOUT_SECONDS} seconds for {feed_url}"
             )
         signal.alarm(0)
