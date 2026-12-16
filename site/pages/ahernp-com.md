@@ -66,7 +66,7 @@ Social:
 [LinkedIn](https://www.linkedin.com/in/ahernp "My Profile on LinkedIn")
 
 This site:
-[Django](https://www.djangoproject.com/ "Web development framework")
+[Feedreader](https://github.com/dcramer/feedreader "Universal feed parser")
 [GitHub](https://github.com/ahernp/pswg "Python Static Website Generator")
 [uv](https://docs.astral.sh/uv "Python package and project manager")
 
