@@ -1,5 +1,24 @@
 # Feedreader
 
+**The Django weblog** (Wed, 16 Dec 2026 08:00:00 -0600)
+[https://www.djangoproject.com/weblog/2026/dec/16/the-home-stretch-django-fundraising/](https://www.djangoproject.com/weblog/2026/dec/16/the-home-stretch-django-fundraising/)
+<p>As 2026 comes to a close, we want to share an update and say thank you. At the start of the year, we raised our fundraising goal from $300,000 to $500,000. Thanks to our sponsors and donors, we just crossed <strong>$400,000 in donations, about <a href="https://www.djangoproject.com/fundraising/">80% of our goal</a></strong>. Our donations always pick up in December, and with two weeks left in the year, we need less than $100,000 more to reach 100%. If you are able, please help us finish the year strong.</p>
+<p>So why the higher goal? In August 2025, we hired a third Django Fellow, and 2026 was our first full year with all three. The Fellows triage tickets, review pull requests, ship releases and handle security reports. Having three means the work keeps moving when one of them takes leave or travels to a Django event. Our goal also supports our DSF Assistant, who keeps the books, sends sponsor invoices and pays our Fellows and grant recipients.</p>
+<p>This month, we welcomed <a href="https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/">Paola Ferrario</a> as the DSF's first Executive Director. She gives the foundation day-to-day leadership that our volunteer board members can't provide on their own.</p>
+<p>This year, your donations paid for grants to over a dozen community events around the world, including DjangoCons, Django Days and PyCons. The same support funded a three-year grant to Djangonaut Space and renewed the Django trademark.</p>
+<p>For companies that get the most out of Django, we launched new <a href="https://www.djangoproject.com/sponsor/">sponsorship plans</a>. They include two new tiers: <a href="https://www.djangoproject.com/sponsor/plans/diamond/">Diamond</a>, which comes with yearly meetings with the DSF Board and the Steering Council, and <a href="https://www.djangoproject.com/sponsor/plans/fellow/">Sponsored Fellow</a>, which directly funds the Django Fellows. If you aren't sure how to bring this up with your boss or company, <a href="https://www.djangoproject.com/contact/foundation/">reach out to us</a>. Even an introduction is a very helpful first step for us.</p>
+<p>Thank you to our sponsors and to everyone who has donated so far. If you or your organization have <strong>end-of-year matching funds or a giving program</strong>, now is a great time to put them to use and help us reach 100%.</p>
+<p>You can find all the details on <a href="https://www.djangoproject.com/fundraising/">our fundraising page</a> and our <a href="https://www.djangoproject.com/sponsor/">sponsorship plans page</a>.</p>
+<p><strong>Other ways to support Django:</strong></p>
+<ul>
+<li><strong><a href="https://www.djangoproject.com/fundraising/#benevity-giving">Benevity Workplace Giving Program</a>:</strong> If your employer participates, you can donate to the DSF through payroll deduction.</li>
+<li><strong><a href="https://github.com/sponsors/django">Sponsor Django via GitHub Sponsors</a>:</strong> Support Django directly through GitHub's sponsorship platform. We are 62% of the way to our monthly GitHub Sponsors goal. If your company already uses GitHub to sponsor other projects, please consider sponsoring Django too.</li>
+<li><strong><a href="https://django.threadless.com/">Official Merch Store</a>:</strong> Buy official t-shirts, accessories and more to support Django.</li>
+</ul>
+<p>Thank you for supporting Django and the people who make it possible. We are grateful for this community and everything you do to keep Django strong.</p>
+
+---
+
 **Schneier on Security** (2026-12-16T12:02:57Z)
 [https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html](https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html)
 <p>In 2021 I first <a href="https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p>

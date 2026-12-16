@@ -54,7 +54,7 @@ def polling_timeout_handler(signum, frame):
     raise PollingException()
 
 
-def poll_feed(xml_url: str, days=int) -> [FeedreaderEntry]:
+def poll_feed(xml_url: str, days: int) -> list[FeedreaderEntry]:
     feed_from_xml = feedparser.parse(xml_url)
     for attr in ["feed", "entries"]:
         if not hasattr(feed_from_xml, attr):
@@ -65,7 +65,7 @@ def poll_feed(xml_url: str, days=int) -> [FeedreaderEntry]:
         return []
     feed_title = feed_from_xml.feed.title
     entries = feed_from_xml.entries
-    feedreader_entries: [FeedreaderEntry] = []
+    feedreader_entries: list[FeedreaderEntry] = []
     feed_window_start = datetime.now() - timedelta(days=days)
 
     for entry in entries:
@@ -111,7 +111,7 @@ def write_entries(markdown: str) -> None:
         outfile.write(html)
 
 
-def write_feeds(feeds: [dict]) -> None:
+def write_feeds(feeds: list[dict]) -> None:
     markdown = "# Feeds\n\n"
     markdown += "Home | Group | Feed\n"
     markdown += "---------|-------|--------\n"
@@ -141,7 +141,7 @@ def main(days: int = FEED_WINDOW_DAYS) -> None:
         feeds = [row for row in feeds_reader]
     markdown = "# Feedreader\n\n"
     number_of_feeds = len(feeds)
-    feedreader_entries: [FeedreaderEntry] = []
+    feedreader_entries: list[FeedreaderEntry] = []
     signal.signal(signal.SIGALRM, polling_timeout_handler)
     for count, feed in enumerate(feeds, start=1):
         feed_url = feed["Feed URL"]

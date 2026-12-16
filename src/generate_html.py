@@ -48,6 +48,7 @@ def generate_html(file_path: Path, all: bool, blog_page: bool = False) -> str:
             return f"[{page_title}]({html_url}) | {page_name[0:10]}"
         else:
             return f"[{page_title}]({html_url}) | {md_file_updated}"
+    return ""
 
 
 def write_map(title: str, page_name: str, markdown: str) -> None:
