@@ -135,7 +135,7 @@ def write_feeds(feeds: list[dict]) -> None:
         outfile.write(html)
 
 
-def main(days: int = FEED_WINDOW_DAYS) -> None:
+def main(days: int = FEED_WINDOW_DAYS, feeds_html: bool = False) -> None:
     with open(FEEDREADER_PATH / "feeds.csv", mode="r") as csv_file:
         feeds_reader = csv.DictReader(csv_file, delimiter="|")
         feeds = [row for row in feeds_reader]
@@ -166,7 +166,8 @@ def main(days: int = FEED_WINDOW_DAYS) -> None:
         ]
     )
     write_entries(markdown)
-    write_feeds(feeds)
+    if feeds_html is True:
+        write_feeds(feeds)
 
 
 if __name__ == "__main__":
@@ -177,5 +178,8 @@ if __name__ == "__main__":
         type=int,
         help="Number of days window for feed entries",
     )
+    parser.add_argument(
+        "--feeds", help="Regenerate feeds HTML file", action="store_true"
+    )
     args = parser.parse_args()
-    main(days=args.days)
+    main(days=args.days, feeds_html=args.feeds)
