@@ -70,13 +70,13 @@ def main(all: bool = False) -> None:
     sitemap_rows = [
         generate_html(file_path, all=all) for file_path in PAGES_PATH.iterdir()
     ]
-    sitemap_rows = [row for row in sitemap_rows if row is not None]
+    sitemap_rows = [row for row in sitemap_rows if row != ""]
     sitemap_rows.sort()
     blog_archive_rows = [
         generate_html(file_path, all=all, blog_page=True)
         for file_path in BLOG_PATH.iterdir()
     ]
-    blog_archive_rows = [row for row in blog_archive_rows if row is not None]
+    blog_archive_rows = [row for row in blog_archive_rows if row != ""]
     blog_archive_rows.sort()
 
     markdown = "# Blog\n\nTitle | Published\n----|-----\n" + "\n".join(
