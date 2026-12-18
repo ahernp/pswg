@@ -19,7 +19,8 @@ class TestPollFeed(unittest.TestCase):
     @patch("poll_feeds.logger")
     @patch("poll_feeds.feedparser.parse")
     def test_feed_missing_attr_feed(self, mock_feedparser_parse, mock_logger):
-        mock_feedparser_parse.return_value = "feed_from_xml"
+        mock_feedparser_parse.return_value = {}
+
         feeds = poll_feed(xml_url=XML_URL, days=FEED_WINDOW_DAYS)
 
         assert feeds == []
@@ -32,10 +33,11 @@ class TestPollFeed(unittest.TestCase):
     @patch("poll_feeds.logger")
     @patch("poll_feeds.feedparser.parse")
     def test_feed_missing_attr_entries(self, mock_feedparser_parse, mock_logger):
-        class MockFeed:
-            feed = None
+        mock_feed = {
+            "feed": {},
+        }
+        mock_feedparser_parse.return_value = mock_feed
 
-        mock_feedparser_parse.return_value = MockFeed
         feeds = poll_feed(xml_url=XML_URL, days=FEED_WINDOW_DAYS)
 
         assert feeds == []
@@ -47,11 +49,9 @@ class TestPollFeed(unittest.TestCase):
     @patch("poll_feeds.logger")
     @patch("poll_feeds.feedparser.parse")
     def test_feed_missing_attr_feed_title(self, mock_feedparser_parse, mock_logger):
-        class MockFeed:
-            feed = None
-            entries = None
+        mock_feed = {"feed": {}, "entries": []}
+        mock_feedparser_parse.return_value = mock_feed
 
-        mock_feedparser_parse.return_value = MockFeed
         feeds = poll_feed(xml_url=XML_URL, days=FEED_WINDOW_DAYS)
 
         assert feeds == []
@@ -61,17 +61,9 @@ class TestPollFeed(unittest.TestCase):
     @patch("poll_feeds.logger")
     @patch("poll_feeds.feedparser.parse")
     def test_feed_no_entries(self, mock_feedparser_parse, mock_logger):
-        class MockTitledFeed:
-            title = "title"
+        mock_feed = {"feed": {"title": FEED_TITLE}, "entries": []}
+        mock_feedparser_parse.return_value = mock_feed
 
-        class MockFeed:
-            feed = MockTitledFeed
-            entries = None
-
-            def __init__(self):
-                self.entries = []
-
-        mock_feedparser_parse.return_value = MockFeed()
         feeds = poll_feed(xml_url=XML_URL, days=FEED_WINDOW_DAYS)
 
         assert feeds == []
@@ -80,25 +72,19 @@ class TestPollFeed(unittest.TestCase):
     @patch("poll_feeds.logger")
     @patch("poll_feeds.feedparser.parse")
     def test_feed_with_entries(self, mock_feedparser_parse, mock_logger):
-        class MockTitledFeed:
-            title = FEED_TITLE
-
-        class MockFeed:
-            feed = MockTitledFeed
-            entries = None
-
-            def __init__(self):
-                self.entries = [
-                    {
-                        "published": FEED_PUBLISHED,
-                        "published_parsed": FEED_PUBLISHED_PARSED,
-                        "link": ENTRY_LINK,
-                        "links": [{"href": ENTRY_LINK}],
-                        "summary": ENTRY_SUMMERY,
-                    }
-                ]
-
-        mock_feedparser_parse.return_value = MockFeed()
+        mock_feed = {
+            "feed": {"title": FEED_TITLE},
+            "entries": [
+                {
+                    "published": FEED_PUBLISHED,
+                    "published_parsed": FEED_PUBLISHED_PARSED,
+                    "link": ENTRY_LINK,
+                    "links": [{"href": ENTRY_LINK}],
+                    "summary": ENTRY_SUMMERY,
+                }
+            ],
+        }
+        mock_feedparser_parse.return_value = mock_feed
 
         feeds = poll_feed(xml_url=XML_URL, days=FEED_WINDOW_DAYS)
 

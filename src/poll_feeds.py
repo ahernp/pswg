@@ -57,35 +57,41 @@ def polling_timeout_handler(signum, frame):
 def poll_feed(xml_url: str, days: int) -> list[FeedreaderEntry]:
     feed_from_xml = feedparser.parse(xml_url)
     for attr in ["feed", "entries"]:
-        if not hasattr(feed_from_xml, attr):
+        if attr not in feed_from_xml:
             logger.warning(f"Attribute {attr} missing for {xml_url}")
             return []
-    if not hasattr(feed_from_xml.feed, "title"):
+    if "title" not in feed_from_xml["feed"]:
         logger.warning(f"Feed title missing for {xml_url}")
         return []
-    feed_title = feed_from_xml.feed.title
-    entries = feed_from_xml.entries
+    feed_title = feed_from_xml["feed"]["title"]
+    entries = feed_from_xml["entries"]
     feedreader_entries: list[FeedreaderEntry] = []
     feed_window_start = datetime.now() - timedelta(days=days)
 
     for entry in entries:
-        published = entry.get("published")
-        published_parsed = entry.get("published_parsed")
         if (
-            published_parsed is None
-            or datetime.fromtimestamp(mktime(published_parsed)) < feed_window_start
+            "published_parsed" not in entry
+            or datetime.fromtimestamp(mktime(entry["published_parsed"]))
+            < feed_window_start
         ):
             continue
-        link = entry.get("link", entry.get("links")[0].get("href"))
-        summary = entry.get("summary")
+
+        if "link" in entry:
+            link = entry["link"]
+        elif "links" in entry and len(entry["links"]) > 0:
+            link = entry["links"][0]["href"]
+        else:
+            continue
 
         feedreader_entries.append(
             FeedreaderEntry(
                 feed_title=feed_title,
-                published_datetime=datetime.fromtimestamp(mktime(published_parsed)),
-                published=published,
+                published_datetime=datetime.fromtimestamp(
+                    mktime(entry["published_parsed"])
+                ),
+                published=entry["published"],
                 link=link,
-                summary=summary,
+                summary=entry["summary"],
             )
         )
 
