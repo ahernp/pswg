@@ -76,8 +76,8 @@ def poll_feed(xml_url: str, days: int) -> list[FeedreaderEntry]:
             or datetime.fromtimestamp(mktime(published_parsed)) < feed_window_start
         ):
             continue
-        link = entry.link if hasattr(entry, "link") else entry.links[0].href
-        summary = entry.summary
+        link = entry.get("link", entry.get("links")[0].get("href"))
+        summary = entry.get("summary")
 
         feedreader_entries.append(
             FeedreaderEntry(
