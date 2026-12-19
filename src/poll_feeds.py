@@ -56,9 +56,9 @@ def polling_timeout_handler(signum, frame):
 
 def poll_feed(xml_url: str, days: int) -> list[FeedreaderEntry]:
     feed_from_xml = feedparser.parse(xml_url)
-    for attr in ["feed", "entries"]:
-        if attr not in feed_from_xml:
-            logger.warning(f"Attribute {attr} missing for {xml_url}")
+    for key in ["feed", "entries"]:
+        if key not in feed_from_xml:
+            logger.warning(f"Key {key} missing for {xml_url}")
             return []
     if "title" not in feed_from_xml["feed"]:
         logger.warning(f"Feed title missing for {xml_url}")

@@ -10,7 +10,7 @@ URL_PREFIX = "/pages/"
 BLOG_URL_PREFIX = URL_PREFIX + "blog/"
 
 
-def get_time_metadata(file_path: Path) -> str:
+def get_mtime_metadata(file_path: Path) -> str:
     return datetime.fromtimestamp(file_path.stat().st_mtime, tz=UTC).strftime(
         "%Y-%m-%d %H:%M:%S"
     )
@@ -29,7 +29,7 @@ def generate_html(file_path: Path, all: bool, blog_page: bool = False) -> str:
             page_title = page_name.replace("-", " ").capitalize()
             html_file_path = PAGES_PATH / html_file_name
             html_url = URL_PREFIX + html_file_name
-        md_file_updated = get_time_metadata(file_path)
+        md_file_updated = get_mtime_metadata(file_path)
 
         if all is True or file_path.stat().st_mtime > html_file_path.stat().st_mtime:
             with open(file_path) as md_pagefile:
@@ -58,7 +58,7 @@ def write_map(title: str, page_name: str, markdown: str) -> None:
     context = {
         "page_title": title,
         "page_content": markdown_to_html(markdown),
-        "page_updated": get_time_metadata(md_file_path),
+        "page_updated": get_mtime_metadata(md_file_path),
     }
     html = template.format(**context)
     html_file_path = PAGES_PATH / f"{page_name}.html"

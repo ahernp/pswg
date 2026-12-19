@@ -1,5 +1,36 @@
 # Feedreader
 
+**More or Less** (Sat, 19 Dec 2026 06:00:00 +0000)
+[http://www.bbc.co.uk/programmes/w3ct999v](http://www.bbc.co.uk/programmes/w3ct999v)
+<p>Pokémon, Gotta catch 'em all! But how long would that actually take? And if Frodo Baggins wanted £5 million in life insurance before heading to Mordor, just how much would he have to pay?</p><p>Mathematician Tom Crawford joins us to answer the mathematical questions you never knew you needed answered, inspired by his book 'How Many Pikachu's Does It Take to Charge a Lightbulb?'</p><p>If you spot any statistical claims you want the team, take a look at, email us at <a href="mailto:moreorless@bbc.co.uk">moreorless@bbc.co.uk</a></p><p>Presenter: Tim Harford
+Producer: Lizzy McNeill
+Series Producer: Tom Colls
+Editor: Richard Vadon
+Sound Mix: Dave O'Neill</p>
+
+---
+
+**A Collection of Unmitigated Pedantry** (Fri, 18 Dec 2026 23:49:44 +0000)
+[https://acoup.blog/2026/12/18/collections-a-typology-of-monarchy-part-i-kings-and-tyrants/?utm_source=rss&utm_medium=rss&utm_campaign=collections-a-typology-of-monarchy-part-i-kings-and-tyrants](https://acoup.blog/2026/12/18/collections-a-typology-of-monarchy-part-i-kings-and-tyrants/?utm_source=rss&utm_medium=rss&utm_campaign=collections-a-typology-of-monarchy-part-i-kings-and-tyrants)
+This week, I want to talk about monarchy and in particular draw out a kind of &#8216;typology&#8217; of pre-modern monarchy, both as an aid to understanding history but also as a tool for the worldbuilders who want to construct monarchies that feel authentic and make sense. Monarchy of some sort, after all, was the most &#8230; <a class="more-link" href="https://acoup.blog/2026/12/18/collections-a-typology-of-monarchy-part-i-kings-and-tyrants/">Continue reading <span class="screen-reader-text">Collections: A Typology of Monarchy, Part I: Kingship</span> <span class="meta-nav">&#8594;</span></a>
+
+---
+
+**Biz & IT - Ars Technica** (Fri, 18 Dec 2026 22:55:08 +0000)
+[https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/](https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/)
+Nine PBS couldn't access the data after its cloud service provider ghosted it.
+
+---
+
+**Schneier on Security** (2026-12-18T22:03:46Z)
+[https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html)
+<p>The Monterey Bay Aquarium has a <a href="https://www.youtube.com/watch?v=J2UyOTS3UCE">two-hour</a> video from their squid tank. Perfect background video for whatever you&#8217;re doing.</p>
+<p>One comment: &#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&#8221;</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+
+---
+
 **Biz & IT - Ars Technica** (Fri, 18 Dec 2026 17:23:52 +0000)
 [https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/](https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/)
 A raft of reports document that more than 100 sites have been infected in recent weeks.
@@ -62,105 +93,6 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices
 **Ancient History 101** (Fri, 18 Dec 2026 05:00:00 GMT)
 [https://shows.acast.com/ancient-history-101/episodes/antinous](https://shows.acast.com/ancient-history-101/episodes/antinous)
 <p>Tobias Fulton is here with a great discussion about Antinous - Hadrian's Beloved. Is he a queer icon? Is he a victim of a toxic relationship? Is he a god? There are no simple answers to any Antinous question...</p><p>For beautiful photos of Antinous statues, busts, and other archaeological material, click here for the <a href="https://www.ancienthistory101.org/p/antinous" rel="noopener noreferrer" target="_blank">episode webpage</a></p><p>Make sure to click ‘subscribe’ so that you never miss an episode; we have a new topic every Wednesday!</p><p>Find Ancient History 101 on<a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank">social media</a></u> and our <u><a href="http://www.ancienthistory101.org" rel="noopener noreferrer" target="_blank">website</a></u>, where you can learn more about our expert guests.</p><p>We have merch available at our <u><a href="https://www.redbubble.com/people/AncHist101/shop?asc=u" rel="noopener noreferrer" target="_blank">RedBubble shop</a></u>, or you can help support the podcast by buying history books and translations we’ve hand-chosen for you at our online bookshop in the <u><a href="https://bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">USA</a></u> or <u><a href="https://uk.bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">UK.</a></u></p><p>Or you can <u><a href="https://ko-fi.com/ancienthistory101" rel="noopener noreferrer" target="_blank">buy us a ko-fi!</a></u> However you choose to support the show, we appreciate it!</p><p>Sick of being interrupted by adverts? We have an ad-free subscription <u><a href="https://buymeacoffee.com/ancienthistory101/membership" rel="noopener noreferrer" target="_blank">here</a></u>.</p><p>Ancient History 101 is a proud member of the<a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank">Mnemosyne Memory Collective</a> </u></p><hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
-
----
-
-**CGP Grey** (2026-12-17T15:30:09+00:00)
-[https://www.youtube.com/watch?v=uujEUQwsMME](https://www.youtube.com/watch?v=uujEUQwsMME)
-- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
-
-## Related Videos:
-
-- Some Countries Only Have One Neighbor (Updated): https://www.youtube.com/watch?v=5pCR68syTjg
-
-- What's Going on with Greenland?: https://www.youtube.com/watch?v=m4O0Z6B08Ow
-## Bonnie Bees:
-
-💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
-
-🎩🐤🎩 And the 100 Top Chickens:
-
-- Rebecca Wortham
-- Bob Kunz
-- Chris
-- Donal Botkin
-- Andrea Di Biagio
-- Tim Stumbaugh
-- Xueqi
-- Brian Tillman
-- Nicolas Dedual
-- Silvainius
-- Skorgu
-- Nicholas Welna
-- Meekay
-- Richard Jenkins
-- Martin
-- سليمان العقل
-- Jason Lewandowski
-- rictic
-- Gnare
-- Eliri SDH
-- Peter-Claire Lomax
-- Maxime Zielony
-- John Rogers
-
-https://www.patreon.com/cgpgrey
-
-## Music
-
-David Rees: http://www.davidreesmusic.com
-
----
-
-**CGP Grey** (2026-12-17T15:15:07+00:00)
-[https://www.youtube.com/watch?v=5pCR68syTjg](https://www.youtube.com/watch?v=5pCR68syTjg)
-- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
-
-## Related Videos:
-
-- The Whisky War: https://youtu.be/uujEUQwsMME
-
-- Vatican City Explained: https://youtu.be/OPHRIjI3hXs
-
-- The Difference between the United Kingdom, Great Britain and England Explained: https://youtu.be/rNu8XDBSn10
-
-## Bonnie Bees:
-
-💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
-
-🎩🐤🎩 And the 100 Top Chickens:
-
-- Rebecca Wortham
-- Bob Kunz
-- Chris
-- Donal Botkin
-- Andrea Di Biagio
-- Tim Stumbaugh
-- Xueqi
-- Brian Tillman
-- Nicolas Dedual
-- Silvainius
-- Skorgu
-- Nicholas Welna
-- Meekay
-- Richard Jenkins
-- Martin
-- سليمان العقل
-- Jason Lewandowski
-- rictic
-- Gnare
-- Eliri SDH
-- Peter-Claire Lomax
-- Maxime Zielony
-- John Rogers
-
-https://www.patreon.com/cgpgrey
-
-## Music
-
-"Amazing Plan - Distressed" Kevin MacLeod (incompetech.com)
-Licensed under Creative Commons: By Attribution 4.0 License
-http://creativecommons.org/licenses/by/4.0/
 
 ---
 
@@ -436,34 +368,3 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices
 **The Week in Westminster** (Sat, 12 Dec 2026 11:02:00 +0000)
 [http://www.bbc.co.uk/programmes/m0035jtk](http://www.bbc.co.uk/programmes/m0035jtk)
 <p>The government is in the final stages of deciding how to fund the BBC. The Sunday Times political editor Ben Riley-Smith debates the options with two former Culture Secretaries, former Labour MP and ex-BBC reporter Sir Ben Bradshaw and Conservative Michelle Donelan.</p><p>Andy Burnham created an extension of Downing Street in Manchester when he became prime minister. Lord Jim O'Neill, chair of the Northern Powerhouse Partnership and the Financial Times' Northern Correspondent Jennifer Williams discuss whether Number 10 North is a success. </p><p>To review Andy Burnham’s rough sleeping pledge "to get everyone in for Christmas", Ben speaks to Labour MP David Smith, vice-chair of the All-Party Parliamentary Group on Homelessness and Conservative peer JoJo Penn, a former Communities and Housing Minister and now a trustee of the charity Crisis.</p><p>This week, MPs and peers backed a government plan to spend up to £3bn on initial works to revamp the Houses of Parliament. Jack Pringle, the chair of the Royal Institute of British Architects and former Deputy Speaker of the House of Commons Eleanor Laing, who is now a Conservative peer, discuss the refurbishment.</p>
-
----
-
-**More or Less** (Sat, 12 Dec 2026 06:00:00 +0000)
-[http://www.bbc.co.uk/programmes/w3ct999t](http://www.bbc.co.uk/programmes/w3ct999t)
-<p>There’s nothing quite like stargazing on a cloudless night, the sight of the milky way overhead, just tiny old you in the vastness of the universe.</p><p>So, we were intrigued when loyal listeners Martin and Toby got in touch to ask us about a number they saw in a headline in the Guardian newspaper.</p><p>This stated that the night sky “is getting 10% brighter every year”.</p><p>Is that true? And how was this figure worked out?</p><p>Professor Christopher Kyba, from the Ruhr University in Bochum, Germany, wrote the paper where the claim originates.</p><p>He explains the strengths and weaknesses of this particular stat.</p><p>Presenter: Lizzy McNeill
-Producer: Kateryna Pavlyuk
-Series producer: Tom Colls
-Production co-ordinator: Brenda BRown
-Sound mix: Sam Dickinson
-Editor: Richard Vadon</p>
-
----
-
-**A Collection of Unmitigated Pedantry** (Fri, 11 Dec 2026 23:21:08 +0000)
-[https://acoup.blog/2026/12/11/fireside-friday-december-11-2026-on-western-civilization/?utm_source=rss&utm_medium=rss&utm_campaign=fireside-friday-december-11-2026-on-western-civilization](https://acoup.blog/2026/12/11/fireside-friday-december-11-2026-on-western-civilization/?utm_source=rss&utm_medium=rss&utm_campaign=fireside-friday-december-11-2026-on-western-civilization)
-Fireside this week! My final grades were due in this week, which left me relatively little time for blog writing, especially after the extra-long post on the potential futures of Classics last week. For this week&#8217;s musing following on from that long post on Classics, I wanted to talk a bit about the concept of &#8230; <a class="more-link" href="https://acoup.blog/2026/12/11/fireside-friday-december-11-2026-on-western-civilization/">Continue reading <span class="screen-reader-text">Fireside Friday, December 11, 2026 (On &#8216;Western Civilization&#8217;)</span> <span class="meta-nav">&#8594;</span></a>
-
----
-
-**Schneier on Security** (2026-12-11T22:06:33Z)
-[https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html)
-<p>Nice <a href="https://www.surfer.com/news/giant-squid-antarctic-photos">photo</a>.</p>
-<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
-<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
-
----
-
-**Biz & IT - Ars Technica** (Fri, 11 Dec 2026 21:21:37 +0000)
-[https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/](https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/)
-This will boost "platform security," Broadcom tells Ars.
