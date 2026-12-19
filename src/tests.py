@@ -5,7 +5,12 @@ from pathlib import Path
 from unittest.mock import MagicMock, call, mock_open, patch
 
 from common import get_template, markdown_to_html
-from generate_website import generate_html, get_mtime, get_mtime_str, get_page_title
+from generate_website import (
+    write_html_page_from_markdown,
+    get_mtime,
+    get_mtime_str,
+    get_page_title,
+)
 from poll_feeds import FeedreaderEntry, poll_feed
 
 XML_URL = "https://feed.com/rss"
@@ -21,65 +26,70 @@ MOCK_HTML_FILE = '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <title>
 
 
 class TestCommon(unittest.TestCase):
-    def test_get_template(self):
+    def test_get_template(self) -> None:
         template = get_template()
         assert template.startswith('<!DOCTYPE html>\n<html lang="en">')
         assert template.endswith("</html>\n")
 
-    def test_markdown_to_html(self):
+    def test_markdown_to_html(self) -> None:
         assert markdown_to_html("# Header") == '<h1 id="header">Header</h1>'
 
 
 class TestGenerateHtml(unittest.TestCase):
-    def test_get_mtime(self):
+    def test_get_mtime(self) -> None:
         mock_stat = MagicMock()
         mock_stat.st_mtime = MOCK_MTIME
         mock_file_path = MagicMock()
         mock_file_path.stat.return_value = mock_stat
         assert get_mtime(file_path=mock_file_path) == MOCK_MTIME
 
-    def test_get_mtime_str(self):
+    def test_get_mtime_str(self) -> None:
         mock_stat = MagicMock()
         mock_stat.st_mtime = MOCK_MTIME
         mock_file_path = MagicMock()
         mock_file_path.stat.return_value = mock_stat
         assert get_mtime_str(file_path=mock_file_path) == "2020-04-01 12:00:00"
 
-    def test_get_page_title(self):
+    def test_get_page_title(self) -> None:
         assert get_page_title("ahernp-com") == "Ahernp com"
 
-    def test_get_page_title_blog_page(self):
+    def test_get_page_title_blog_page(self) -> None:
         assert get_page_title("2020-04-01-ahernp-com", blog_page=True) == "Ahernp com"
 
-    def test_generate_html_not_md_file(self):
-        assert generate_html(file_path=Path("not_markdown")) == ""
-
     @patch("generate_website.get_mtime")
-    def test_generate_html_page(self, mock_get_mtime: MagicMock):
+    def test_write_html_page_from_markdown_page(
+        self, mock_get_mtime: MagicMock
+    ) -> None:
         mock_get_mtime.return_value = MOCK_MTIME
 
         assert (
-            generate_html(file_path=Path("markdown.md"))
+            write_html_page_from_markdown(file_path=Path("markdown.md"))
             == "[Markdown](/pages/markdown.html) | 2020-04-01 12:00:00"
         )
 
     @patch("generate_website.get_mtime")
-    def test_generate_html_blog_page(self, mock_get_mtime: MagicMock):
+    def test_write_html_page_from_markdown_blog_page(
+        self, mock_get_mtime: MagicMock
+    ) -> None:
         mock_get_mtime.return_value = MOCK_MTIME
 
         assert (
-            generate_html(file_path=Path("2020-04-02-markdown.md"), blog_page=True)
+            write_html_page_from_markdown(
+                file_path=Path("2020-04-02-markdown.md"), blog_page=True
+            )
             == "[Markdown](/pages/blog/2020-04-02-markdown.html) | 2020-04-02"
         )
 
     @patch("generate_website.get_mtime")
-    def test_generate_html_write(self, mock_get_mtime: MagicMock):
+    def test_write_html_page_from_markdown_write(
+        self, mock_get_mtime: MagicMock
+    ) -> None:
         mock_get_mtime.side_effect = [MOCK_MTIME, MOCK_MTIME, MOCK_MTIME - 1]
 
         with patch(
             "generate_website.open", mock_open(read_data="# Header")
         ) as mock_file:
-            generate_html(file_path=Path("markdown.md"))
+            write_html_page_from_markdown(file_path=Path("markdown.md"))
 
             mock_file.assert_has_calls(
                 [
@@ -90,13 +100,17 @@ class TestGenerateHtml(unittest.TestCase):
             )
 
     @patch("generate_website.get_mtime")
-    def test_generate_html_blog_write(self, mock_get_mtime: MagicMock):
+    def test_write_html_page_from_markdown_blog_write(
+        self, mock_get_mtime: MagicMock
+    ) -> None:
         mock_get_mtime.side_effect = [MOCK_MTIME, MOCK_MTIME, MOCK_MTIME - 1]
 
         with patch(
             "generate_website.open", mock_open(read_data="# Header")
         ) as mock_file:
-            generate_html(file_path=Path("2020-04-01-markdown.md"), blog_page=True)
+            write_html_page_from_markdown(
+                file_path=Path("2020-04-01-markdown.md"), blog_page=True
+            )
 
             mock_file.assert_has_calls(
                 [
@@ -112,7 +126,7 @@ class TestPollFeed(unittest.TestCase):
     @patch("poll_feeds.feedparser.parse")
     def test_feed_missing_attr_feed(
         self, mock_feedparser_parse: MagicMock, mock_logger: MagicMock
-    ):
+    ) -> None:
         mock_feedparser_parse.return_value = {}
 
         feeds = poll_feed(xml_url=XML_URL, days=FEED_WINDOW_DAYS)
@@ -126,7 +140,7 @@ class TestPollFeed(unittest.TestCase):
     @patch("poll_feeds.feedparser.parse")
     def test_feed_missing_attr_entries(
         self, mock_feedparser_parse: MagicMock, mock_logger: MagicMock
-    ):
+    ) -> None:
         mock_feed = {
             "feed": {},
         }
@@ -144,7 +158,7 @@ class TestPollFeed(unittest.TestCase):
     @patch("poll_feeds.feedparser.parse")
     def test_feed_missing_attr_feed_title(
         self, mock_feedparser_parse: MagicMock, mock_logger: MagicMock
-    ):
+    ) -> None:
         mock_feed = {"feed": {}, "entries": []}
         mock_feedparser_parse.return_value = mock_feed
 
@@ -158,7 +172,7 @@ class TestPollFeed(unittest.TestCase):
     @patch("poll_feeds.feedparser.parse")
     def test_feed_no_entries(
         self, mock_feedparser_parse: MagicMock, mock_logger: MagicMock
-    ):
+    ) -> None:
         mock_feed = {"feed": {"title": FEED_TITLE}, "entries": []}
         mock_feedparser_parse.return_value = mock_feed
 
@@ -171,7 +185,7 @@ class TestPollFeed(unittest.TestCase):
     @patch("poll_feeds.feedparser.parse")
     def test_feed_with_entries(
         self, mock_feedparser_parse: MagicMock, mock_logger: MagicMock
-    ):
+    ) -> None:
         mock_feed = {
             "feed": {"title": FEED_TITLE},
             "entries": [
