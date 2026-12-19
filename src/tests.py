@@ -5,7 +5,7 @@ from pathlib import Path
 from unittest.mock import MagicMock, call, mock_open, patch
 
 from common import get_template, markdown_to_html
-from generate_html import generate_html, get_mtime, get_mtime_str, get_page_title
+from generate_website import generate_html, get_mtime, get_mtime_str, get_page_title
 from poll_feeds import FeedreaderEntry, poll_feed
 
 XML_URL = "https://feed.com/rss"
@@ -54,7 +54,7 @@ class TestGenerateHtml(unittest.TestCase):
     def test_generate_html_not_md_file(self):
         assert generate_html(file_path=Path("not_markdown")) == ""
 
-    @patch("generate_html.get_mtime")
+    @patch("generate_website.get_mtime")
     def test_generate_html_page(self, mock_get_mtime: MagicMock):
         mock_get_mtime.return_value = MOCK_MTIME
 
@@ -63,7 +63,7 @@ class TestGenerateHtml(unittest.TestCase):
             == "[Markdown](/pages/markdown.html) | 2020-04-01 12:00:00"
         )
 
-    @patch("generate_html.get_mtime")
+    @patch("generate_website.get_mtime")
     def test_generate_html_blog_page(self, mock_get_mtime: MagicMock):
         mock_get_mtime.return_value = MOCK_MTIME
 
@@ -72,11 +72,13 @@ class TestGenerateHtml(unittest.TestCase):
             == "[Markdown](/pages/blog/2020-04-02-markdown.html) | 2020-04-02"
         )
 
-    @patch("generate_html.get_mtime")
+    @patch("generate_website.get_mtime")
     def test_generate_html_write(self, mock_get_mtime: MagicMock):
         mock_get_mtime.side_effect = [MOCK_MTIME, MOCK_MTIME, MOCK_MTIME - 1]
 
-        with patch("generate_html.open", mock_open(read_data="# Header")) as mock_file:
+        with patch(
+            "generate_website.open", mock_open(read_data="# Header")
+        ) as mock_file:
             generate_html(file_path=Path("markdown.md"))
 
             mock_file.assert_has_calls(
@@ -87,11 +89,13 @@ class TestGenerateHtml(unittest.TestCase):
                 any_order=True,
             )
 
-    @patch("generate_html.get_mtime")
+    @patch("generate_website.get_mtime")
     def test_generate_html_blog_write(self, mock_get_mtime: MagicMock):
         mock_get_mtime.side_effect = [MOCK_MTIME, MOCK_MTIME, MOCK_MTIME - 1]
 
-        with patch("generate_html.open", mock_open(read_data="# Header")) as mock_file:
+        with patch(
+            "generate_website.open", mock_open(read_data="# Header")
+        ) as mock_file:
             generate_html(file_path=Path("2020-04-01-markdown.md"), blog_page=True)
 
             mock_file.assert_has_calls(

@@ -1,5 +1,11 @@
 # Feedreader
 
+**The Week in Westminster** (Sat, 19 Dec 2026 11:02:00 +0000)
+[http://www.bbc.co.uk/programmes/m0035s8p](http://www.bbc.co.uk/programmes/m0035s8p)
+<p>To discuss the major political stories and developments over the last twelve months Vicki Young is joined by George Parker, Political Editor of the Financial Times, Pippa Crerar, Political Editor of the Guardian and Ben Riley-Smith, Political Editor of the Sunday Times.</p>
+
+---
+
 **More or Less** (Sat, 19 Dec 2026 06:00:00 +0000)
 [http://www.bbc.co.uk/programmes/w3ct999v](http://www.bbc.co.uk/programmes/w3ct999v)
 <p>Pokémon, Gotta catch 'em all! But how long would that actually take? And if Frodo Baggins wanted £5 million in life insurance before heading to Mordor, just how much would he have to pay?</p><p>Mathematician Tom Crawford joins us to answer the mathematical questions you never knew you needed answered, inspired by his book 'How Many Pikachu's Does It Take to Charge a Lightbulb?'</p><p>If you spot any statistical claims you want the team, take a look at, email us at <a href="mailto:moreorless@bbc.co.uk">moreorless@bbc.co.uk</a></p><p>Presenter: Tim Harford
@@ -93,6 +99,105 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices
 **Ancient History 101** (Fri, 18 Dec 2026 05:00:00 GMT)
 [https://shows.acast.com/ancient-history-101/episodes/antinous](https://shows.acast.com/ancient-history-101/episodes/antinous)
 <p>Tobias Fulton is here with a great discussion about Antinous - Hadrian's Beloved. Is he a queer icon? Is he a victim of a toxic relationship? Is he a god? There are no simple answers to any Antinous question...</p><p>For beautiful photos of Antinous statues, busts, and other archaeological material, click here for the <a href="https://www.ancienthistory101.org/p/antinous" rel="noopener noreferrer" target="_blank">episode webpage</a></p><p>Make sure to click ‘subscribe’ so that you never miss an episode; we have a new topic every Wednesday!</p><p>Find Ancient History 101 on<a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank">social media</a></u> and our <u><a href="http://www.ancienthistory101.org" rel="noopener noreferrer" target="_blank">website</a></u>, where you can learn more about our expert guests.</p><p>We have merch available at our <u><a href="https://www.redbubble.com/people/AncHist101/shop?asc=u" rel="noopener noreferrer" target="_blank">RedBubble shop</a></u>, or you can help support the podcast by buying history books and translations we’ve hand-chosen for you at our online bookshop in the <u><a href="https://bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">USA</a></u> or <u><a href="https://uk.bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">UK.</a></u></p><p>Or you can <u><a href="https://ko-fi.com/ancienthistory101" rel="noopener noreferrer" target="_blank">buy us a ko-fi!</a></u> However you choose to support the show, we appreciate it!</p><p>Sick of being interrupted by adverts? We have an ad-free subscription <u><a href="https://buymeacoffee.com/ancienthistory101/membership" rel="noopener noreferrer" target="_blank">here</a></u>.</p><p>Ancient History 101 is a proud member of the<a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank">Mnemosyne Memory Collective</a> </u></p><hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
+
+---
+
+**CGP Grey** (2026-12-17T15:30:09+00:00)
+[https://www.youtube.com/watch?v=uujEUQwsMME](https://www.youtube.com/watch?v=uujEUQwsMME)
+- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
+
+## Related Videos:
+
+- Some Countries Only Have One Neighbor (Updated): https://www.youtube.com/watch?v=5pCR68syTjg
+
+- What's Going on with Greenland?: https://www.youtube.com/watch?v=m4O0Z6B08Ow
+## Bonnie Bees:
+
+💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
+
+🎩🐤🎩 And the 100 Top Chickens:
+
+- Rebecca Wortham
+- Bob Kunz
+- Chris
+- Donal Botkin
+- Andrea Di Biagio
+- Tim Stumbaugh
+- Xueqi
+- Brian Tillman
+- Nicolas Dedual
+- Silvainius
+- Skorgu
+- Nicholas Welna
+- Meekay
+- Richard Jenkins
+- Martin
+- سليمان العقل
+- Jason Lewandowski
+- rictic
+- Gnare
+- Eliri SDH
+- Peter-Claire Lomax
+- Maxime Zielony
+- John Rogers
+
+https://www.patreon.com/cgpgrey
+
+## Music
+
+David Rees: http://www.davidreesmusic.com
+
+---
+
+**CGP Grey** (2026-12-17T15:15:07+00:00)
+[https://www.youtube.com/watch?v=5pCR68syTjg](https://www.youtube.com/watch?v=5pCR68syTjg)
+- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
+
+## Related Videos:
+
+- The Whisky War: https://youtu.be/uujEUQwsMME
+
+- Vatican City Explained: https://youtu.be/OPHRIjI3hXs
+
+- The Difference between the United Kingdom, Great Britain and England Explained: https://youtu.be/rNu8XDBSn10
+
+## Bonnie Bees:
+
+💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
+
+🎩🐤🎩 And the 100 Top Chickens:
+
+- Rebecca Wortham
+- Bob Kunz
+- Chris
+- Donal Botkin
+- Andrea Di Biagio
+- Tim Stumbaugh
+- Xueqi
+- Brian Tillman
+- Nicolas Dedual
+- Silvainius
+- Skorgu
+- Nicholas Welna
+- Meekay
+- Richard Jenkins
+- Martin
+- سليمان العقل
+- Jason Lewandowski
+- rictic
+- Gnare
+- Eliri SDH
+- Peter-Claire Lomax
+- Maxime Zielony
+- John Rogers
+
+https://www.patreon.com/cgpgrey
+
+## Music
+
+"Amazing Plan - Distressed" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
 
 ---
 
@@ -362,9 +467,3 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices
 <p>Murderous kings, vengeful queens and gods who play with human lives - there is no doubting that the Greek tragedies are packed with drama. Written in fifth-century Athens, these plays helped invent a theatrical tradition that would go on to inspire some of the greatest works in world literature, including Shakespeare.</p><br /><p>So today Tristan Hughes is joined by Professor Edith Hall, one of the world's leading experts on classical literature to explore the origins of this revolutionary Greek artform. Why did the ancient Athenians become so captivated by these dark stories? How were the plays written, staged and performed? And what made Greek tragedy so genre-bending that its influence is still felt today?</p><br /><p><strong>MORE</strong></p><p><strong>The Iliad</strong></p><p><a href="https://podcasts.apple.com/gb/podcast/the-ancients/id1520403988?i=1000699639733" rel="noopener noreferrer" target="_blank">Listen on Apple</a></p><p><a href="https://open.spotify.com/episode/0coOZoqYFWf4lvEldmGqBn?si=6yG66A2qSbyKqEio7jnkzw" rel="noopener noreferrer" target="_blank">Listen on Spotify </a></p><br /><p><strong>Atlantis</strong></p><p><a href="https://podcasts.apple.com/gb/podcast/the-ancients/id1520403988?i=1000682412718" rel="noopener noreferrer" target="_blank">Listen on Apple</a></p><p><a href="https://open.spotify.com/episode/4XdAg3rreBhW6Od4WIUne7?si=V2JMlex6SEe_bbAKVmNbYQ" rel="noopener noreferrer" target="_blank">Listen on Spotify </a></p><br /><p><strong>Further Reading:</strong></p><p><em>Medea: A Life </em>- Edith Hall</p><p><em>Greek Tragedy: Suffering Under the Sun - </em>Edith Hall</p><p><em>The Bacchae - </em>Euripedes</p><p><em>The Oresteia: Agamemnon, The Libation Bearers, The Eumenides</em> - Aeschylus</p><p><em>Antigone - </em>Sophocles</p><br /><p><strong>The Ancients is now on YouTube! Watch here: <a href="https://www.youtube.com/@TheAncientsPodcast" rel="noopener noreferrer" target="_blank">@TheAncientsPodcast</a></strong></p><br /><p>Presented by Tristan Hughes. Editor is Aidan Lonergan. Produced by Joseph Knight and Georgie Turner. Studio manager is Hanif Hussain, production manager is Beth Donaldson, channel manager is Tilda Furubrink. The senior producer is Anne-Marie Luff.</p><p>All music courtesy of Epidemic Sounds</p><p><em>The Ancients is a History Hit podcast.</em></p><p>History Hit is part of Little Dot Studios, a Certified B Corp™</p><br /><p><strong>Sign up to History Hit for hundreds of hours of original documentaries, with a new release every week, PLUS early ad-free podcasts and exclusive subscriber-only episodes every fortnight. Sign up at <a href="https://www.historyhit.com/subscribe" rel="noopener noreferrer" target="_blank">https://www.historyhit.com/subscribe</a>.</strong></p>
 
 <hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
-
----
-
-**The Week in Westminster** (Sat, 12 Dec 2026 11:02:00 +0000)
-[http://www.bbc.co.uk/programmes/m0035jtk](http://www.bbc.co.uk/programmes/m0035jtk)
-<p>The government is in the final stages of deciding how to fund the BBC. The Sunday Times political editor Ben Riley-Smith debates the options with two former Culture Secretaries, former Labour MP and ex-BBC reporter Sir Ben Bradshaw and Conservative Michelle Donelan.</p><p>Andy Burnham created an extension of Downing Street in Manchester when he became prime minister. Lord Jim O'Neill, chair of the Northern Powerhouse Partnership and the Financial Times' Northern Correspondent Jennifer Williams discuss whether Number 10 North is a success. </p><p>To review Andy Burnham’s rough sleeping pledge "to get everyone in for Christmas", Ben speaks to Labour MP David Smith, vice-chair of the All-Party Parliamentary Group on Homelessness and Conservative peer JoJo Penn, a former Communities and Housing Minister and now a trustee of the charity Crisis.</p><p>This week, MPs and peers backed a government plan to spend up to £3bn on initial works to revamp the Houses of Parliament. Jack Pringle, the chair of the Royal Institute of British Architects and former Deputy Speaker of the House of Commons Eleanor Laing, who is now a Conservative peer, discuss the refurbishment.</p>
