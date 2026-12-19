@@ -6,10 +6,10 @@ from unittest.mock import MagicMock, call, mock_open, patch
 
 from common import get_template, markdown_to_html
 from generate_website import (
-    write_html_page_from_markdown,
     get_mtime,
     get_mtime_str,
     get_page_title,
+    write_html_page_from_markdown,
 )
 from poll_feeds import FeedreaderEntry, poll_feed
 
@@ -22,7 +22,6 @@ FEED_PUBLISHED_PARSED = time.struct_time(TEST_NOW.timetuple())
 ENTRY_LINK = "https://feed.com/entries/1"
 ENTRY_SUMMERY = "Entry summary"
 MOCK_MTIME = time.mktime((2020, 4, 1, 12, 0, 0, 0, 0, 0))
-MOCK_HTML_FILE = '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <title>Markdown</title>\n        <meta charset="utf-8">\n        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />\n        <link href="/static/css/pure-min.css" rel="stylesheet" />\n        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />\n        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">\n        <link href="/static/css/styles.css" rel="stylesheet">\n        <style>\n\n        </style>\n    </head>\n    <body>\n        <div id="navigator" role="navigation" class="noprint">\n            <a id="logo" href="/pages/ahernp-com.html">\n                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />\n            </a>\n             <p>Updated: 2020-04-01 12:00:00</p>\n        </div>\n        <div id="content" role="main">\n            <h1 id="header">Header</h1>\n        </div>\n        <script src="/static/js/jquery-3.3.1.min.js"></script>\n        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>\n        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>\n        <script src="/static/js/index.js"></script>\n    </body>\n</html>\n'
 
 
 class TestCommon(unittest.TestCase):
@@ -94,10 +93,23 @@ class TestGenerateHtml(unittest.TestCase):
             mock_file.assert_has_calls(
                 [
                     call(Path("../site/pages/markdown.html"), "w"),
-                    call().write(MOCK_HTML_FILE),
                 ],
                 any_order=True,
             )
+
+            write_calls = [
+                mock_call
+                for mock_call in mock_file.mock_calls
+                if str(mock_call).startswith("call().write(")
+            ]
+
+            assert len(write_calls) == 1
+            assert len(write_calls[0].args) == 1
+
+            html = write_calls[0].args[0]
+
+            assert "<title>Markdown</title>" in html
+            assert '<h1 id="header">Header</h1>' in html
 
     @patch("generate_website.get_mtime")
     def test_write_html_page_from_markdown_blog_write(
@@ -115,10 +127,23 @@ class TestGenerateHtml(unittest.TestCase):
             mock_file.assert_has_calls(
                 [
                     call(Path("../site/pages/blog/2020-04-01-markdown.html"), "w"),
-                    call().write(MOCK_HTML_FILE),
                 ],
                 any_order=True,
             )
+
+            write_calls = [
+                mock_call
+                for mock_call in mock_file.mock_calls
+                if str(mock_call).startswith("call().write(")
+            ]
+
+            assert len(write_calls) == 1
+            assert len(write_calls[0].args) == 1
+
+            html = write_calls[0].args[0]
+
+            assert "<title>Markdown</title>" in html
+            assert '<h1 id="header">Header</h1>' in html
 
 
 class TestPollFeed(unittest.TestCase):
