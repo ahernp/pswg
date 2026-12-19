@@ -8,46 +8,62 @@ PAGES_PATH = ROOT_PATH / "pages"
 BLOG_PATH = PAGES_PATH / "blog"
 URL_PREFIX = "/pages/"
 BLOG_URL_PREFIX = URL_PREFIX + "blog/"
+BLOG_NAME_PREFIX_LENGTH = len("yyyy-mm-dd-")
 
 
-def get_mtime_metadata(file_path: Path) -> str:
-    return datetime.fromtimestamp(file_path.stat().st_mtime, tz=UTC).strftime(
+def get_mtime(file_path: Path) -> float:
+    return file_path.stat().st_mtime
+
+
+def get_mtime_str(file_path: Path) -> str:
+    return datetime.fromtimestamp(get_mtime(file_path), tz=UTC).strftime(
         "%Y-%m-%d %H:%M:%S"
     )
 
 
-def generate_html(file_path: Path, all: bool, blog_page: bool = False) -> str:
+def get_page_title(file_name_sans_suffix: str, blog_page: bool = False) -> str:
+    file_name = (
+        file_name_sans_suffix[BLOG_NAME_PREFIX_LENGTH:]
+        if blog_page is True
+        else file_name_sans_suffix
+    )
+    return file_name.replace("-", " ").capitalize()
+
+
+def generate_html(file_path: Path, all: bool = False, blog_page: bool = False) -> str:
     if file_path.suffix == ".md":
-        md_file_name = file_path.name
-        page_name = md_file_name[:-3]
-        html_file_name = f"{page_name}.html"
+        markdown_file_name = file_path.name
+        file_name_sans_suffix = markdown_file_name[:-3]
+        html_file_name = f"{file_name_sans_suffix}.html"
+        page_title = get_page_title(
+            file_name_sans_suffix=file_name_sans_suffix, blog_page=blog_page
+        )
         if blog_page is True:
-            page_title = page_name[11:].replace("-", " ").capitalize()
             html_file_path = BLOG_PATH / html_file_name
             html_url = BLOG_URL_PREFIX + html_file_name
         else:
-            page_title = page_name.replace("-", " ").capitalize()
             html_file_path = PAGES_PATH / html_file_name
             html_url = URL_PREFIX + html_file_name
-        md_file_updated = get_mtime_metadata(file_path)
+        markdown_file_updated = get_mtime_str(file_path)
 
-        if all is True or file_path.stat().st_mtime > html_file_path.stat().st_mtime:
+        if all is True or get_mtime(file_path) > get_mtime(html_file_path):
             with open(file_path) as md_pagefile:
                 page_content = md_pagefile.read()
 
             context = {
                 "page_title": page_title,
                 "page_content": markdown_to_html(page_content),
-                "page_updated": md_file_updated,
+                "page_updated": markdown_file_updated,
             }
             html = template.format(**context)
             with open(html_file_path, "w") as outfile:
                 outfile.write(html)
 
         if blog_page is True:
-            return f"[{page_title}]({html_url}) | {page_name[0:10]}"
+            page_date = markdown_file_name[0 : BLOG_NAME_PREFIX_LENGTH - 1]
+            return f"[{page_title}]({html_url}) | {page_date}"
         else:
-            return f"[{page_title}]({html_url}) | {md_file_updated}"
+            return f"[{page_title}]({html_url}) | {markdown_file_updated}"
     return ""
 
 
@@ -58,7 +74,7 @@ def write_map(title: str, page_name: str, markdown: str) -> None:
     context = {
         "page_title": title,
         "page_content": markdown_to_html(markdown),
-        "page_updated": get_mtime_metadata(md_file_path),
+        "page_updated": get_mtime_str(md_file_path),
     }
     html = template.format(**context)
     html_file_path = PAGES_PATH / f"{page_name}.html"

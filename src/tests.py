@@ -1,10 +1,11 @@
 import time
 import unittest
 from datetime import datetime, timedelta
-from unittest.mock import MagicMock, patch
+from pathlib import Path
+from unittest.mock import MagicMock, call, mock_open, patch
 
 from common import get_template, markdown_to_html
-from generate_html import get_mtime_metadata
+from generate_html import generate_html, get_mtime, get_mtime_str, get_page_title
 from poll_feeds import FeedreaderEntry, poll_feed
 
 XML_URL = "https://feed.com/rss"
@@ -15,6 +16,8 @@ FEED_PUBLISHED = TEST_NOW.strftime("%Y-%m-%d %H:%M:%S")
 FEED_PUBLISHED_PARSED = time.struct_time(TEST_NOW.timetuple())
 ENTRY_LINK = "https://feed.com/entries/1"
 ENTRY_SUMMERY = "Entry summary"
+MOCK_MTIME = time.mktime((2020, 4, 1, 12, 0, 0, 0, 0, 0))
+MOCK_HTML_FILE = '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <title>Markdown</title>\n        <meta charset="utf-8">\n        <link href="/static/favicon.ico" rel="shortcut icon" type="image/ico" />\n        <link href="/static/css/pure-min.css" rel="stylesheet" />\n        <link href="/static/css/jquery.fancybox.min-3.3.5.css" rel="stylesheet" />\n        <link href="/static/css/jquery.dataTables-1.10.18.min.css" rel="stylesheet">\n        <link href="/static/css/styles.css" rel="stylesheet">\n        <style>\n\n        </style>\n    </head>\n    <body>\n        <div id="navigator" role="navigation" class="noprint">\n            <a id="logo" href="/pages/ahernp-com.html">\n                <img alt="ahernp logo, links to Homepage" src="/static/ahernp.svg" title="Homepage" style="opacity: 0.5;" />\n            </a>\n             <p>Updated: 2020-04-01 12:00:00</p>\n        </div>\n        <div id="content" role="main">\n            <h1 id="header">Header</h1>\n        </div>\n        <script src="/static/js/jquery-3.3.1.min.js"></script>\n        <script src="/static/js/jquery.fancybox-3.3.5.min.js"></script>\n        <script src="/static/js/jquery.dataTables-1.10.18.min.js"></script>\n        <script src="/static/js/index.js"></script>\n    </body>\n</html>\n'
 
 
 class TestCommon(unittest.TestCase):
@@ -28,12 +31,76 @@ class TestCommon(unittest.TestCase):
 
 
 class TestGenerateHtml(unittest.TestCase):
-    def test_get_mtime_metadata(self):
+    def test_get_mtime(self):
         mock_stat = MagicMock()
-        mock_stat.st_mtime = time.mktime((2020, 4, 1, 12, 0, 0, 0, 0, 0))
+        mock_stat.st_mtime = MOCK_MTIME
         mock_file_path = MagicMock()
         mock_file_path.stat.return_value = mock_stat
-        assert get_mtime_metadata(file_path=mock_file_path) == "2020-04-01 12:00:00"
+        assert get_mtime(file_path=mock_file_path) == MOCK_MTIME
+
+    def test_get_mtime_str(self):
+        mock_stat = MagicMock()
+        mock_stat.st_mtime = MOCK_MTIME
+        mock_file_path = MagicMock()
+        mock_file_path.stat.return_value = mock_stat
+        assert get_mtime_str(file_path=mock_file_path) == "2020-04-01 12:00:00"
+
+    def test_get_page_title(self):
+        assert get_page_title("ahernp-com") == "Ahernp com"
+
+    def test_get_page_title_blog_page(self):
+        assert get_page_title("2020-04-01-ahernp-com", blog_page=True) == "Ahernp com"
+
+    def test_generate_html_not_md_file(self):
+        assert generate_html(file_path=Path("not_markdown")) == ""
+
+    @patch("generate_html.get_mtime")
+    def test_generate_html_page(self, mock_get_mtime: MagicMock):
+        mock_get_mtime.return_value = MOCK_MTIME
+
+        assert (
+            generate_html(file_path=Path("markdown.md"))
+            == "[Markdown](/pages/markdown.html) | 2020-04-01 12:00:00"
+        )
+
+    @patch("generate_html.get_mtime")
+    def test_generate_html_blog_page(self, mock_get_mtime: MagicMock):
+        mock_get_mtime.return_value = MOCK_MTIME
+
+        assert (
+            generate_html(file_path=Path("2020-04-02-markdown.md"), blog_page=True)
+            == "[Markdown](/pages/blog/2020-04-02-markdown.html) | 2020-04-02"
+        )
+
+    @patch("generate_html.get_mtime")
+    def test_generate_html_write(self, mock_get_mtime: MagicMock):
+        mock_get_mtime.side_effect = [MOCK_MTIME, MOCK_MTIME, MOCK_MTIME - 1]
+
+        with patch("generate_html.open", mock_open(read_data="# Header")) as mock_file:
+            generate_html(file_path=Path("markdown.md"))
+
+            mock_file.assert_has_calls(
+                [
+                    call(Path("../site/pages/markdown.html"), "w"),
+                    call().write(MOCK_HTML_FILE),
+                ],
+                any_order=True,
+            )
+
+    @patch("generate_html.get_mtime")
+    def test_generate_html_blog_write(self, mock_get_mtime: MagicMock):
+        mock_get_mtime.side_effect = [MOCK_MTIME, MOCK_MTIME, MOCK_MTIME - 1]
+
+        with patch("generate_html.open", mock_open(read_data="# Header")) as mock_file:
+            generate_html(file_path=Path("2020-04-01-markdown.md"), blog_page=True)
+
+            mock_file.assert_has_calls(
+                [
+                    call(Path("../site/pages/blog/2020-04-01-markdown.html"), "w"),
+                    call().write(MOCK_HTML_FILE),
+                ],
+                any_order=True,
+            )
 
 
 class TestPollFeed(unittest.TestCase):
