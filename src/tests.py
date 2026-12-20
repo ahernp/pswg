@@ -6,10 +6,13 @@ from unittest.mock import MagicMock, call, mock_open, patch
 
 from common import get_template, markdown_to_html
 from generate_website import (
+    generate_html_from_markdown,
     get_mtime,
     get_mtime_str,
     get_page_title,
+    write_file,
     write_html_page_from_markdown,
+    write_map,
 )
 from poll_feeds import FeedreaderEntry, poll_feed
 
@@ -22,6 +25,8 @@ FEED_PUBLISHED_PARSED = time.struct_time(TEST_NOW.timetuple())
 ENTRY_LINK = "https://feed.com/entries/1"
 ENTRY_SUMMERY = "Entry summary"
 MOCK_MTIME = time.mktime((2020, 4, 1, 12, 0, 0, 0, 0, 0))
+MARKDOWN_FILE_NAME = "markdown.md"
+MARKDOWN_PAGE_TITLE = "Markdown"
 
 
 class TestCommon(unittest.TestCase):
@@ -34,7 +39,7 @@ class TestCommon(unittest.TestCase):
         assert markdown_to_html("# Header") == '<h1 id="header">Header</h1>'
 
 
-class TestGenerateHtml(unittest.TestCase):
+class TestGenerateWebsite(unittest.TestCase):
     def test_get_mtime(self) -> None:
         mock_stat = MagicMock()
         mock_stat.st_mtime = MOCK_MTIME
@@ -55,6 +60,43 @@ class TestGenerateHtml(unittest.TestCase):
     def test_get_page_title_blog_page(self) -> None:
         assert get_page_title("2020-04-01-ahernp-com", blog_page=True) == "Ahernp com"
 
+    def test_generate_html_from_markdown(self) -> None:
+        html = generate_html_from_markdown(
+            title=MARKDOWN_PAGE_TITLE,
+            markdown="# Header",
+            updated="2020-04-01 12:00:00",
+        )
+
+        assert f"<title>{MARKDOWN_PAGE_TITLE}</title>" in html
+        assert '<h1 id="header">Header</h1>' in html
+        assert "<p>Updated: 2020-04-01 12:00:00</p>" in html
+
+    def test_write_file(self) -> None:
+        with patch(
+            "generate_website.open", mock_open(read_data="# Header")
+        ) as mock_file:
+            write_file(file_path=Path("file-path"), content="file-content")
+
+            mock_file.assert_has_calls(
+                [
+                    call(Path("file-path"), "w"),
+                ],
+                any_order=True,
+            )
+
+            write_calls = [
+                mock_call
+                for mock_call in mock_file.mock_calls
+                if str(mock_call).startswith("call().write(")
+            ]
+
+            assert len(write_calls) == 1
+            assert len(write_calls[0].args) == 1
+
+            content = write_calls[0].args[0]
+
+            assert content == "file-content"
+
     @patch("generate_website.get_mtime")
     def test_write_html_page_from_markdown_page(
         self, mock_get_mtime: MagicMock
@@ -62,7 +104,7 @@ class TestGenerateHtml(unittest.TestCase):
         mock_get_mtime.return_value = MOCK_MTIME
 
         assert (
-            write_html_page_from_markdown(file_path=Path("markdown.md"))
+            write_html_page_from_markdown(file_path=Path(MARKDOWN_FILE_NAME))
             == "[Markdown](/pages/markdown.html) | 2020-04-01 12:00:00"
         )
 
@@ -88,7 +130,7 @@ class TestGenerateHtml(unittest.TestCase):
         with patch(
             "generate_website.open", mock_open(read_data="# Header")
         ) as mock_file:
-            write_html_page_from_markdown(file_path=Path("markdown.md"))
+            write_html_page_from_markdown(file_path=Path(MARKDOWN_FILE_NAME))
 
             mock_file.assert_has_calls(
                 [
@@ -108,7 +150,7 @@ class TestGenerateHtml(unittest.TestCase):
 
             html = write_calls[0].args[0]
 
-            assert "<title>Markdown</title>" in html
+            assert f"<title>{MARKDOWN_PAGE_TITLE}</title>" in html
             assert '<h1 id="header">Header</h1>' in html
 
     @patch("generate_website.get_mtime")
@@ -142,11 +184,39 @@ class TestGenerateHtml(unittest.TestCase):
 
             html = write_calls[0].args[0]
 
-            assert "<title>Markdown</title>" in html
+            assert f"<title>{MARKDOWN_PAGE_TITLE}</title>" in html
             assert '<h1 id="header">Header</h1>' in html
 
+    @patch("generate_website.write_file")
+    @patch("generate_website.get_mtime_str")
+    @patch("generate_website.generate_html_from_markdown")
+    def test_write_map(
+        self,
+        mock_generate_html_from_markdown: MagicMock,
+        mock_get_mtime_str: MagicMock,
+        mock_write_file: MagicMock,
+    ) -> None:
+        mock_get_mtime_str.return_value = "updated-time"
+        mock_generate_html_from_markdown.return_value = "<html></html>"
 
-class TestPollFeed(unittest.TestCase):
+        write_map(title="Map", page_name="page-name", markdown="# Header")
+
+        mock_get_mtime_str.assert_called_once_with(Path("../site/pages/page-name.md"))
+        mock_generate_html_from_markdown.assert_called_once_with(
+            title="Map", markdown="# Header", updated="updated-time"
+        )
+        mock_write_file.assert_has_calls(
+            [
+                call(file_path=Path("../site/pages/page-name.md"), content="# Header"),
+                call(
+                    file_path=Path("../site/pages/page-name.html"),
+                    content="<html></html>",
+                ),
+            ]
+        )
+
+
+class TestPollFeeds(unittest.TestCase):
     @patch("poll_feeds.logger")
     @patch("poll_feeds.feedparser.parse")
     def test_feed_missing_attr_feed(

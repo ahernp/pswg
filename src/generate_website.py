@@ -32,6 +32,21 @@ def get_page_title(file_name_sans_suffix: str, blog_page: bool = False) -> str:
     return file_name.replace("-", " ").capitalize()
 
 
+def generate_html_from_markdown(title: str, markdown: str, updated: str) -> str:
+    context = {
+        "page_title": title,
+        "page_content": markdown_to_html(markdown),
+        "page_updated": updated,
+    }
+    html = template.format(**context)
+    return html
+
+
+def write_file(file_path: Path, content: str) -> None:
+    with open(file_path, "w") as outfile:
+        outfile.write(content)
+
+
 def write_html_page_from_markdown(
     file_path: Path, all: bool = False, blog_page: bool = False
 ) -> str:
@@ -58,14 +73,10 @@ def write_html_page_from_markdown(
         with open(file_path) as md_pagefile:
             page_content = md_pagefile.read()
 
-        context = {
-            "page_title": page_title,
-            "page_content": markdown_to_html(page_content),
-            "page_updated": markdown_file_updated,
-        }
-        html = template.format(**context)
-        with open(html_file_path, "w") as outfile:
-            outfile.write(html)
+        html = generate_html_from_markdown(
+            title=page_title, markdown=page_content, updated=markdown_file_updated
+        )
+        write_file(file_path=html_file_path, content=html)
 
     if blog_page is True:
         page_date = markdown_file_name[0 : BLOG_NAME_PREFIX_LENGTH - 1]
@@ -75,40 +86,32 @@ def write_html_page_from_markdown(
 
 
 def write_map(title: str, page_name: str, markdown: str) -> None:
-    md_file_path = PAGES_PATH / f"{page_name}{MARKDOWN_FILENAME_SUFFIX}"
-    with open(md_file_path, "w") as outfile:
-        outfile.write(markdown)
-    context = {
-        "page_title": title,
-        "page_content": markdown_to_html(markdown),
-        "page_updated": get_mtime_str(md_file_path),
-    }
-    html = template.format(**context)
+    markdown_file_path = PAGES_PATH / f"{page_name}{MARKDOWN_FILENAME_SUFFIX}"
+    write_file(file_path=markdown_file_path, content=markdown)
+    html = generate_html_from_markdown(
+        title=title, markdown=markdown, updated=get_mtime_str(markdown_file_path)
+    )
     html_file_path = PAGES_PATH / f"{page_name}{HTML_FILENAME_SUFFIX}"
-    with open(html_file_path, "w") as outfile:
-        outfile.write(html)
+    write_file(file_path=html_file_path, content=html)
 
 
-def main(all: bool = False) -> None:
-    sitemap_rows = [
+def generate_map_rows(root: Path, all: bool) -> list[str]:
+    map_rows = [
         write_html_page_from_markdown(file_path, all=all)
         for file_path in PAGES_PATH.iterdir()
         if file_path.suffix == MARKDOWN_FILENAME_SUFFIX
     ]
-    sitemap_rows = [row for row in sitemap_rows if row != ""]
-    sitemap_rows.sort()
-    blog_archive_rows = [
-        write_html_page_from_markdown(file_path, all=all, blog_page=True)
-        for file_path in BLOG_PATH.iterdir()
-        if file_path.suffix == MARKDOWN_FILENAME_SUFFIX
-    ]
-    blog_archive_rows = [row for row in blog_archive_rows if row != ""]
-    blog_archive_rows.sort()
+    map_rows = [row for row in map_rows if row != ""]
+    map_rows.sort()
+    return map_rows
 
-    markdown = "# Blog\n\nTitle | Published\n----|-----\n" + "\n".join(
-        blog_archive_rows
-    )
+
+def main(all: bool = False) -> None:
+    blog_rows = generate_map_rows(root=BLOG_PATH, all=all)
+    markdown = "# Blog\n\nTitle | Published\n----|-----\n" + "\n".join(blog_rows)
     write_map(title="Blog archive", page_name="blog_archive", markdown=markdown)
+
+    sitemap_rows = generate_map_rows(root=PAGES_PATH, all=all)
     markdown = "# Sitemap\n\nTitle | Updated\n----|-----\n" + "\n".join(sitemap_rows)
     write_map(title="Sitemap", page_name="sitemap", markdown=markdown)
 
