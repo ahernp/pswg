@@ -95,10 +95,10 @@ def write_map(title: str, page_name: str, markdown: str) -> None:
     write_file(file_path=html_file_path, content=html)
 
 
-def generate_map_rows(root: Path, all: bool) -> list[str]:
+def generate_map_rows(root: Path, all: bool, blog: bool = False) -> list[str]:
     map_rows = [
-        write_html_page_from_markdown(file_path, all=all)
-        for file_path in PAGES_PATH.iterdir()
+        write_html_page_from_markdown(file_path, all=all, blog_page=blog)
+        for file_path in root.iterdir()
         if file_path.suffix == MARKDOWN_FILENAME_SUFFIX
     ]
     map_rows = [row for row in map_rows if row != ""]
@@ -107,7 +107,7 @@ def generate_map_rows(root: Path, all: bool) -> list[str]:
 
 
 def main(all: bool = False) -> None:
-    blog_rows = generate_map_rows(root=BLOG_PATH, all=all)
+    blog_rows = generate_map_rows(root=BLOG_PATH, all=all, blog=True)
     markdown = "# Blog\n\nTitle | Published\n----|-----\n" + "\n".join(blog_rows)
     write_map(title="Blog archive", page_name="blog_archive", markdown=markdown)
 
