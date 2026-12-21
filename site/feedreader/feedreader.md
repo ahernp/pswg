@@ -1,5 +1,69 @@
 # Feedreader
 
+**Schneier on Security** (2026-12-21T12:02:10Z)
+[https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html)
+<p>Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;<a href="https://muse.ai/blog/muse-interests-connector">interests</a>&#8220;:</p>
+<blockquote><p>We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta&#8217;s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations.</p></blockquote>
+<p>Basically, they will use your Muse conversations to target ads.</p>
+<p>Their announcement talks a lot about putting users in control, but we know how that goes. The controls will be hard to find, and the defaults will change. Right now this feature is default off for existing users, but default on for new users...</p>
+
+---
+
+**School of War** (Mon, 21 Dec 2026 10:00:00 -0000)
+[https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS2954442266.mp3](https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS2954442266.mp3)
+In one of his final days as U.S. ambassador to the United Nations, before heading to the White House as press secretary, Mike Waltz sits down with Aaron MacLean on the floor of the UN General Assembly in Manhattan. Fresh off a vote to dismantle the UN peacekeeping mission in southern Lebanon, Waltz discusses his efforts to reform the UN and also America’s unfinished business with Iran before turning to Cuba, mere feet from where he had a tense confrontation with the Cuban delegation earlier this year, which threatened to turn physical. With his unusual background for a press secretary, Waltz may well have a voice in significant decisions at the White House in the coming months. Listen and judge what his presence will mean for the future of U.S. foreign policy.
+
+02:11 Was the UN a Mistake?
+
+03:53 Reforming the UN
+
+04:46 The UN Budget
+
+06:44 Forever Peacekeeping
+
+11:46 The Cuban Confrontation
+
+14:50 Trump’s Goals for Cuba
+
+16:05 Military Action Against Cuba?
+
+19:15 Venezuela After Maduro
+
+22:50 The War with Iran
+
+25:48 The Road Ahead in Iran
+
+28:33 Returning to the White House
+
+31:40 Redefining the Press Secretary Role
+Learn more about your ad choices. Visit megaphone.fm/adchoices
+
+---
+
+**Odd Lots** (Mon, 21 Dec 2026 09:00:00 +0000)
+[https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction](https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction)
+<p>We've been wanting to speak with Adam Tooze about The Wages of Destruction &mdash; which celebrated its 20th anniversary earlier this year &mdash; for a long time. Across the world, across disciplines, so many people have made this book a key part of their thinking, even their personalities. In this conversation &mdash; recorded at our NYC live show at City Winery &mdash; Tooze explains to us how he wrote his canonical book on the Nazi economy and how his thinking on it has changed in the two decades since its publication. We also talk about how different technologies &mdash; from search engines to social media to LLMs &mdash; have influenced the way he writes his books, his favorite World War II-era tank, and how AI is changing what it means to be a professor.</p> <p>Read more:<br /><a href="https://www.bloomberg.com/news/articles/2026-11-27/ai-boom-hands-lifeline-to-german-industry-rocked-by-car-slump?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">AI Boom Hands Lifeline to German Industry Rocked by Car Slump</a><br /><a href="https://www.bloomberg.com/news/articles/2026-12-18/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter</a></p> <p>Only <a href="http://Bloomberg.com">http://Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p> <p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p><p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>
+
+---
+
+**The Django weblog** (Mon, 21 Dec 2026 02:05:30 -0600)
+[https://www.djangoproject.com/weblog/2026/dec/21/2026-coc-transparency-report/](https://www.djangoproject.com/weblog/2026/dec/21/2026-coc-transparency-report/)
+<p>The Code of Conduct Working Group received 4 reports and met 11 times in 2026. This transparency report is a brief account of how those reports were handled, along with the changes the group made this year.</p>
+<p>The working group conducts business in several ways. It has online meetings, typically once per month. In August, many members were together in person at DjangoCon US, so we didn't hold a formal meeting that month. The group also discusses issues in a Slack channel, but most cases are handled in the meetings.</p>
+<p>In April, Django adopted Contributor Covenant 3 as its new <a href="https://www.djangoproject.com/conduct/">Code of Conduct</a>. Its Django-specific additions cover points of contact at events, the scope of affiliated programs, and protection against misuse of the reporting process (<a href="https://www.djangoproject.com/weblog/2026/apr/15/contributor-covenant-adoption/">announcement</a>). Last year we said we hoped to work with a consultant to update our Code of Conduct and processes. We dropped that plan, and the working group made the updates itself. Alongside the new Code of Conduct, we created a framework for affiliated programs, which lets other Django projects name the working group as their escalation point. Djangonaut Space joined in May and Django Commons in July. We also moved our <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vS827MHQLiuFqPT9d9Z9ySrz-slO6_28JbdwWn5yyYznx9GoRlOX0AHSD3MJAcnBYV5fyhpXbkoIt6_/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false">published statistics</a> to a more detailed format that records outcomes and counts each report by the date we received it, and we restated the 2023 through 2025 figures in that format.</p>
+<p>DjangoCon Europe asked the working group to help review its event photos before publishing, to find anyone wearing a "no photos" lanyard. We helped with that review, and the photos that passed were then published. DjangoCon Europe's own <a href="https://2026.djangocon.eu/djangocon-europe-2026-code-of-conduct-transparency/">transparency report</a> covers the review in more detail.</p>
+<p>In February, the working group moved to annual terms, with a check-in every January. Members who are inactive for 90 days are removed. We also created a non-voting adviser role for specialized expertise. In July, Natalia Bidart became vice-chair while remaining the liaison to the Online Community Working Group. We want to thank Elena Williams and Thibaud Colas for their years of service to the group.</p>
+<p>Finally, this section provides a brief summary of the kinds of cases that were handled:</p>
+<ul>
+<li>One case was a request to review a specific attribution in a CVE report. The Code of Conduct Working Group, the Security Team, and the Django Fellows all agreed that the requested text should not be included.  </li>
+<li>One case was a message sent to the working group's email address by someone trying to reach one of the group's members. It was not a report of wrongdoing.  </li>
+<li>One case involved inappropriate conduct at DjangoCon US. The event's Code of Conduct team handled it onsite, and the working group logged the incident for future reference.  </li>
+<li>One case was a notification from DjangoCon US that, before the event, they had removed a person's ability to attend.</li>
+</ul>
+<p>Both DjangoCon US cases are also covered in the event's own <a href="https://2026.djangocon.us/news/code-of-conduct-transparency-report/">transparency report</a>.</p>
+
+---
+
 **The Rest Is History** (Mon, 21 Dec 2026 00:05:00 -0000)
 [https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT7965241801.mp3](https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT7965241801.mp3)
 Why was Charles Dickens’ family history so checkered? How did episodes from his troubled early life inspire famous novels like Oliver Twist and Nicholas Nickleby? What were his early literary triumphs? And, who did he marry…?
@@ -158,6 +222,105 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices
 **Ancient History 101** (Fri, 18 Dec 2026 05:00:00 GMT)
 [https://shows.acast.com/ancient-history-101/episodes/antinous](https://shows.acast.com/ancient-history-101/episodes/antinous)
 <p>Tobias Fulton is here with a great discussion about Antinous - Hadrian's Beloved. Is he a queer icon? Is he a victim of a toxic relationship? Is he a god? There are no simple answers to any Antinous question...</p><p>For beautiful photos of Antinous statues, busts, and other archaeological material, click here for the <a href="https://www.ancienthistory101.org/p/antinous" rel="noopener noreferrer" target="_blank">episode webpage</a></p><p>Make sure to click ‘subscribe’ so that you never miss an episode; we have a new topic every Wednesday!</p><p>Find Ancient History 101 on<a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank">social media</a></u> and our <u><a href="http://www.ancienthistory101.org" rel="noopener noreferrer" target="_blank">website</a></u>, where you can learn more about our expert guests.</p><p>We have merch available at our <u><a href="https://www.redbubble.com/people/AncHist101/shop?asc=u" rel="noopener noreferrer" target="_blank">RedBubble shop</a></u>, or you can help support the podcast by buying history books and translations we’ve hand-chosen for you at our online bookshop in the <u><a href="https://bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">USA</a></u> or <u><a href="https://uk.bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">UK.</a></u></p><p>Or you can <u><a href="https://ko-fi.com/ancienthistory101" rel="noopener noreferrer" target="_blank">buy us a ko-fi!</a></u> However you choose to support the show, we appreciate it!</p><p>Sick of being interrupted by adverts? We have an ad-free subscription <u><a href="https://buymeacoffee.com/ancienthistory101/membership" rel="noopener noreferrer" target="_blank">here</a></u>.</p><p>Ancient History 101 is a proud member of the<a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank">Mnemosyne Memory Collective</a> </u></p><hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
+
+---
+
+**CGP Grey** (2026-12-17T15:30:09+00:00)
+[https://www.youtube.com/watch?v=uujEUQwsMME](https://www.youtube.com/watch?v=uujEUQwsMME)
+- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
+
+## Related Videos:
+
+- Some Countries Only Have One Neighbor (Updated): https://www.youtube.com/watch?v=5pCR68syTjg
+
+- What's Going on with Greenland?: https://www.youtube.com/watch?v=m4O0Z6B08Ow
+## Bonnie Bees:
+
+💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
+
+🎩🐤🎩 And the 100 Top Chickens:
+
+- Rebecca Wortham
+- Bob Kunz
+- Chris
+- Donal Botkin
+- Andrea Di Biagio
+- Tim Stumbaugh
+- Xueqi
+- Brian Tillman
+- Nicolas Dedual
+- Silvainius
+- Skorgu
+- Nicholas Welna
+- Meekay
+- Richard Jenkins
+- Martin
+- سليمان العقل
+- Jason Lewandowski
+- rictic
+- Gnare
+- Eliri SDH
+- Peter-Claire Lomax
+- Maxime Zielony
+- John Rogers
+
+https://www.patreon.com/cgpgrey
+
+## Music
+
+David Rees: http://www.davidreesmusic.com
+
+---
+
+**CGP Grey** (2026-12-17T15:15:07+00:00)
+[https://www.youtube.com/watch?v=5pCR68syTjg](https://www.youtube.com/watch?v=5pCR68syTjg)
+- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
+
+## Related Videos:
+
+- The Whisky War: https://youtu.be/uujEUQwsMME
+
+- Vatican City Explained: https://youtu.be/OPHRIjI3hXs
+
+- The Difference between the United Kingdom, Great Britain and England Explained: https://youtu.be/rNu8XDBSn10
+
+## Bonnie Bees:
+
+💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
+
+🎩🐤🎩 And the 100 Top Chickens:
+
+- Rebecca Wortham
+- Bob Kunz
+- Chris
+- Donal Botkin
+- Andrea Di Biagio
+- Tim Stumbaugh
+- Xueqi
+- Brian Tillman
+- Nicolas Dedual
+- Silvainius
+- Skorgu
+- Nicholas Welna
+- Meekay
+- Richard Jenkins
+- Martin
+- سليمان العقل
+- Jason Lewandowski
+- rictic
+- Gnare
+- Eliri SDH
+- Peter-Claire Lomax
+- Maxime Zielony
+- John Rogers
+
+https://www.patreon.com/cgpgrey
+
+## Music
+
+"Amazing Plan - Distressed" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
 
 ---
 
@@ -326,33 +489,3 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices
 **Biz & IT - Ars Technica** (Mon, 14 Dec 2026 21:38:06 +0000)
 [https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/](https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/)
 The NemesIIS fallout is still very much in play.
-
----
-
-**Schneier on Security** (2026-12-14T17:09:37Z)
-[https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html](https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html)
-<p>This is a current list of where and when I am scheduled to speak:</p>
-<ul>
-<li>I’m speaking at <a href="https://capricon.org/">Capricon 47</a> in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th.</li>
-</ul>
-<p>The list is maintained on <a href="https://www.schneier.com/events/">this page</a>.</p>
-
----
-
-**Uncommon Knowledge** (Mon, 14 Dec 2026 08:00:00 -0800)
-[https://uncommonknowledgehoover.podbean.com/e/lost-cause-no-way-steve-hilton-on-lessons-learned-from-his-run-for-california-governor/](https://uncommonknowledgehoover.podbean.com/e/lost-cause-no-way-steve-hilton-on-lessons-learned-from-his-run-for-california-governor/)
-Steve Hilton visited all 58 California counties, lost the governor’s race by two to one, and came away more determined to change the state. On Uncommon Knowledge, Peter Robinson asks him why so many Californians say the state is headed in the wrong direction and still vote for more of the same. Nonetheless, the indefatigable Hilton explains what he learned from his candidacy and why despite his defeat in the polls, he’s still doubling down on California.
-
----
-
-**Schneier on Security** (2026-12-14T12:04:40Z)
-[https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html](https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html)
-<p>Another historical cipher is <a href="https://cyphersolver.com/mauborgne1915.html">solved</a> using AI.</p>
-<blockquote><p>The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method, were to be opened months later; neither is known.</p>
-<p>Where: The original sheet is lost. Louis Kruh found it among Army Signal School papers in the New York Public Library and printed it in 1993; the library could not find it again. No image is known...</p></blockquote>
-
----
-
-**Odd Lots** (Mon, 14 Dec 2026 09:00:00 +0000)
-[https://omny.fm/shows/odd-lots/lina-khan-on-the-right-way-to-regulate-ai](https://omny.fm/shows/odd-lots/lina-khan-on-the-right-way-to-regulate-ai)
-<p>We first spoke with Lina Khan in 2023 when she was still chair of the Federal Trade Commission. A lot has changed since then &mdash; ChatGPT was still a relatively new thing and AI was not yet the dominant force in the American economy. Three years later, she joined us on stage at City Winery in New York to discuss her current work as the chair of New York City's Economic Development Corporation. In today's episode, we talk about her thinking on AI regulation, how her work at the FTC has been vindicated, how she is helping steer the city's economic priorities, and whether or not the AI bubble popping would be a good thing for the broader economy.</p> <p>Read more:<br /><a href="https://www.bloomberg.com/news/articles/2026-12-09/warren-to-blast-big-tech-gods-in-fresh-push-to-regulate-ai?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Warren to Blast Big Tech &lsquo;Gods&rsquo; In Fresh Push to Regulate AI</a><br /><a href="https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Democrats Plan New Committee to Focus on AI Industry Guardrails</a></p> <p>Only <a href="http://Bloomberg.com">http://Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p> <p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p><p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>

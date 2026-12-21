@@ -264,6 +264,7 @@ History | Sumption, Jonathan | London | Hundred Years War Vol 3: Divided Houses
 History | Sumption, Jonathan | London | Hundred Years War Vol 4: Cursed Kings 
 History | Sumption, Jonathan | London | Hundred Years War Vol 5: Triumph and Illusion
 History | Thucydides | Rooska | The Landmark Thucydides 
+History | Tooze, Adam | Ebook | The Wages of Destruction
 History | Tuchman, Barbara | London | The Guns of August
 History | Various | Rooska | The Constitution of the United States 
 History | Various | Rooska | World of Myths - Volume One 
