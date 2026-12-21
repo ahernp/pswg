@@ -1,10 +1,61 @@
 # Feedreader
 
-**The Ancients** (Sun, 20 Dec 2026 03:00:00 GMT)
-[https://shows.acast.com/the-ancients/episodes/the-handaxe](https://shows.acast.com/the-ancients/episodes/the-handaxe)
-<p>How did a simple piece of shaped stone help define human existence for over a million years?</p><br /><p>Tristan Hughes is joined by fan-favourite guest Prof. John McNabb from the Centre for the Archaeology of Human Origins to discuss the handaxe - one of our ancestors’ most important inventions, a versatile tool that travelled across continents and generations, helping early humans survive in a changing world. But what made this humble object so revolutionary? How were handaxes made and used? And what can these remarkable artefacts reveal about the minds of the early humans who crafted them?</p><br /><p><strong>MORE</strong></p><p><strong>Homo Erectus</strong></p><p><a href="https://podcasts.apple.com/gb/podcast/the-ancients/id1520403988?i=1000598762682" rel="noopener noreferrer" target="_blank">Listen on Apple</a></p><p><a href="https://open.spotify.com/episode/3MjgWtiENDpVXc5qv77oTy?si=07db1125dc7b487c" rel="noopener noreferrer" target="_blank">Listen on Spotify </a></p><br /><p><strong>Lion Man: The First Myth</strong></p><p><a href="https://podcasts.apple.com/gb/podcast/the-ancients/id1520403988?i=1000618763919" rel="noopener noreferrer" target="_blank">Listen on Apple</a></p><p><a href="https://open.spotify.com/episode/1jACewiomG0M5hid8SYZt1?si=c43d50bc1a4a4b82" rel="noopener noreferrer" target="_blank">Listen on Spotify </a></p><br /><p><strong>Further Reading:</strong></p><ul><li><em>Crossing the Human Threshold: Dynamic Transformation and Persistent Places During the Middle Pleistocene - </em>ed. Matt Pope, John McNabb and Clive Gamble</li><li><em>Landscapes of Human Evolution - </em>ed. James Cole et al.</li><li><em>Stone Tools in Human Evolution - </em>John J. Shea</li></ul><p><br /></p><p><strong>The Ancients is now on YouTube! Watch here: <a href="https://www.youtube.com/@TheAncientsPodcast" rel="noopener noreferrer" target="_blank">@TheAncientsPodcast</a></strong></p><br /><p>Presented by Tristan Hughes. Edited by Aidan Lonergan. Produced by Joseph Knight, video producer is Georgie Turner. The studio manager is Hanif Hussain, production manager is Beth Donaldson. The senior producer is Anne-Marie Luff.</p><p>All music courtesy of Epidemic Sounds</p><p><em>The Ancients is a History Hit podcast.</em></p><p><strong>History Hit is part of Little Dot Studios, a Certified B Corp™</strong></p><br /><p><strong>Want even MORE history? Sign up to History Hit for hundreds of hours of original documentaries, with a new release every week, PLUS early ad-free podcasts and exclusive subscriber-only episodes every fortnight. Sign up at <a href="https://www.historyhit.com/subscribe" rel="noopener noreferrer" target="_blank">https://www.historyhit.com/subscribe</a>.</strong></p>
+**The Rest Is History** (Mon, 21 Dec 2026 00:05:00 -0000)
+[https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT7965241801.mp3](https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT7965241801.mp3)
+Why was Charles Dickens’ family history so checkered? How did episodes from his troubled early life inspire famous novels like Oliver Twist and Nicholas Nickleby? What were his early literary triumphs? And, who did he marry…?
 
-<hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
+
+
+Join Tom and Dominic as they delve into the early life and influences of one of Britain’s greatest writers: Charles Dickens.&nbsp;
+
+
+
+⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.
+
+
+
+To read our new newsletter, sign up at: ⁠⁠therestishistory.com/newsletters⁠⁠
+
+_______
+
+
+
+Advertise with us: ⁠Partnerships@goalhanger.com⁠_______
+
+Sign up to Revolut at revolut.com/trih and get £20 when you spend. 18+, end date 30/06/2027 and promotion T&amp;C's apply. Savings T&amp;C's apply.
+
+_______
+
+
+
+Check out Ask the Archives at ask-the-archives.com and get started with Claude at Claude.ai/restishistory
+
+
+
+
+
+_______
+
+Twitter:
+
+@TheRestHistory
+
+@holland_tom
+
+@dcsandbrook
+
+
+
+Video Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;
+
+Social Producer: Harry Balden
+
+Producers: Tabby Syrett & Aaliyah Akude&nbsp;
+
+Senior Producer: Callum Hill&nbsp;&nbsp;
+
+Executive Producer: Dom Johnson
+Learn more about your ad choices. Visit podcastchoices.com/adchoices
 
 ---
 
@@ -110,105 +161,6 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices
 
 ---
 
-**CGP Grey** (2026-12-17T15:30:09+00:00)
-[https://www.youtube.com/watch?v=uujEUQwsMME](https://www.youtube.com/watch?v=uujEUQwsMME)
-- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
-
-## Related Videos:
-
-- Some Countries Only Have One Neighbor (Updated): https://www.youtube.com/watch?v=5pCR68syTjg
-
-- What's Going on with Greenland?: https://www.youtube.com/watch?v=m4O0Z6B08Ow
-## Bonnie Bees:
-
-💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
-
-🎩🐤🎩 And the 100 Top Chickens:
-
-- Rebecca Wortham
-- Bob Kunz
-- Chris
-- Donal Botkin
-- Andrea Di Biagio
-- Tim Stumbaugh
-- Xueqi
-- Brian Tillman
-- Nicolas Dedual
-- Silvainius
-- Skorgu
-- Nicholas Welna
-- Meekay
-- Richard Jenkins
-- Martin
-- سليمان العقل
-- Jason Lewandowski
-- rictic
-- Gnare
-- Eliri SDH
-- Peter-Claire Lomax
-- Maxime Zielony
-- John Rogers
-
-https://www.patreon.com/cgpgrey
-
-## Music
-
-David Rees: http://www.davidreesmusic.com
-
----
-
-**CGP Grey** (2026-12-17T15:15:07+00:00)
-[https://www.youtube.com/watch?v=5pCR68syTjg](https://www.youtube.com/watch?v=5pCR68syTjg)
-- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
-
-## Related Videos:
-
-- The Whisky War: https://youtu.be/uujEUQwsMME
-
-- Vatican City Explained: https://youtu.be/OPHRIjI3hXs
-
-- The Difference between the United Kingdom, Great Britain and England Explained: https://youtu.be/rNu8XDBSn10
-
-## Bonnie Bees:
-
-💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
-
-🎩🐤🎩 And the 100 Top Chickens:
-
-- Rebecca Wortham
-- Bob Kunz
-- Chris
-- Donal Botkin
-- Andrea Di Biagio
-- Tim Stumbaugh
-- Xueqi
-- Brian Tillman
-- Nicolas Dedual
-- Silvainius
-- Skorgu
-- Nicholas Welna
-- Meekay
-- Richard Jenkins
-- Martin
-- سليمان العقل
-- Jason Lewandowski
-- rictic
-- Gnare
-- Eliri SDH
-- Peter-Claire Lomax
-- Maxime Zielony
-- John Rogers
-
-https://www.patreon.com/cgpgrey
-
-## Music
-
-"Amazing Plan - Distressed" Kevin MacLeod (incompetech.com)
-Licensed under Creative Commons: By Attribution 4.0 License
-http://creativecommons.org/licenses/by/4.0/
-
----
-
 **Schneier on Security** (2026-12-17T12:06:30Z)
 [https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html](https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html)
 <p>Eike Kiltz, a human cryptographer, just published a <a href="https://hexagonmath.org/pdf/2612.03048v1">new cryptanalytic result</a> against ECC. He improved on <a href="https://hexagonmath.org/pdf/2612.02490v1">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p>
@@ -226,14 +178,6 @@ http://creativecommons.org/licenses/by/4.0/
 **Odd Lots** (Thu, 17 Dec 2026 09:00:00 +0000)
 [https://omny.fm/shows/odd-lots/how-modal-is-building-cloud-infrastructure-for-ai-compute](https://omny.fm/shows/odd-lots/how-modal-is-building-cloud-infrastructure-for-ai-compute)
 <p>Let's say you want to train a model. Or let's say you need some access to GPUs. You know that there are all these clouds out there selling access, but figuring out how to rent capacity from them might be difficult. Modal is a startup that allows anyone to register an account and immediately get access to GPUs. But that means they themselves have to go out and secure access to the compute that they then re-sell. Today, we talk to the Modal's co-founder and CEO Erik Bernhardsson about building out a company that offers cloud infrastructure for AI compute, which involves cutting deals with neoclouds, some of which we've never even heard of. We also talk about the sorts of customers his company serves (from biotech to meteorology services), GPU rental group chats, why the demand for open-source models will eventually increase, why the GPU market is not unlike the freight brokerage market, and if chip prices are actually going down.</p> <p>Read more:<br /><a href="https://www.bloomberg.com/news/articles/2026-12-15/morgan-stanley-goldman-data-center-debt-fees-top-energy-deals?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Morgan Stanley, Goldman Data Center Debt Fees Top Energy</a><br /><a href="https://www.bloomberg.com/news/articles/2026-12-15/ai-data-center-tax-pushed-by-progressive-moderate-democrats?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">AI Data Center Tax Pushed by Progressive, Moderate Democrats</a></p> <p>Only <a href="http://bloomberg.com/">Bloomberg - Business News, Stock Markets, Finance, Breaking &amp; World News</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p> <p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p><p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>
-
----
-
-**The Ancients** (Thu, 17 Dec 2026 03:00:00 GMT)
-[https://shows.acast.com/the-ancients/episodes/the-ancient-slave-trade](https://shows.acast.com/the-ancients/episodes/the-ancient-slave-trade)
-<p>Who fed Greece and Rome’s insatiable appetite for enslaved labour? Beneath the grandeur of the ancient Mediterranean lay a brutal trafficking network that forged entire states along its borders. </p><br /><p>Tristan Hughes is joined by Prof. Elizabeth Fentress and Prof. Adam Rabinowitz to expose antiquity’s ruthless slaving states, from headhunting Gallic tribes and Scythian horse lords to the Sahara-crossing Garamantes, revealing how wine, warfare, and human commodities powered the classical world’s darkest trade.</p><br /><p><strong>MORE</strong></p><p><strong>How Slavery Built the Roman Empire</strong></p><p><a href="https://podcasts.apple.com/us/podcast/how-slavery-built-the-roman-empire/id1520403988?i=1000783298761" rel="noopener noreferrer" target="_blank">Listen on Apple</a></p><p><a href="http://open.spotify.com/episode/3VgQCBSuAIB8PAwGbwx7gt" rel="noopener noreferrer" target="_blank">Listen on Spotify</a></p><br /><p><strong>The Scythians</strong></p><p><a href="https://podcasts.apple.com/gb/podcast/the-scythians/id1520403988?i=1000691165495" rel="noopener noreferrer" target="_blank">Listen on Apple</a></p><p><a href="https://open.spotify.com/episode/1rUslSZFMMIFrqdwJBPrkO?si=17026e344c604fb7" rel="noopener noreferrer" target="_blank">Listen on Spotify</a></p><br /><p>Presented by Tristan Hughes. Edited and produced by Joseph Knight. The senior producer is Anne-Marie Luff.</p><p>All music courtesy of Epidemic Sounds</p><p><em>The Ancients is a History Hit podcast.</em></p><p><strong>History Hit is part of Little Dot Studios, a Certified B Corp™</strong></p><br /><p><strong>Sign up to History Hit for hundreds of hours of original documentaries, with a new release every week, PLUS early ad-free podcasts and exclusive subscriber-only episodes every fortnight. Sign up at <a href="https://www.historyhit.com/subscribe" rel="noopener noreferrer" target="_blank">https://www.historyhit.com/subscribe</a>.</strong></p>
-
-<hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
 
 ---
 
@@ -412,58 +356,3 @@ Steve Hilton visited all 58 California counties, lost the governor’s race by t
 **Odd Lots** (Mon, 14 Dec 2026 09:00:00 +0000)
 [https://omny.fm/shows/odd-lots/lina-khan-on-the-right-way-to-regulate-ai](https://omny.fm/shows/odd-lots/lina-khan-on-the-right-way-to-regulate-ai)
 <p>We first spoke with Lina Khan in 2023 when she was still chair of the Federal Trade Commission. A lot has changed since then &mdash; ChatGPT was still a relatively new thing and AI was not yet the dominant force in the American economy. Three years later, she joined us on stage at City Winery in New York to discuss her current work as the chair of New York City's Economic Development Corporation. In today's episode, we talk about her thinking on AI regulation, how her work at the FTC has been vindicated, how she is helping steer the city's economic priorities, and whether or not the AI bubble popping would be a good thing for the broader economy.</p> <p>Read more:<br /><a href="https://www.bloomberg.com/news/articles/2026-12-09/warren-to-blast-big-tech-gods-in-fresh-push-to-regulate-ai?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Warren to Blast Big Tech &lsquo;Gods&rsquo; In Fresh Push to Regulate AI</a><br /><a href="https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Democrats Plan New Committee to Focus on AI Industry Guardrails</a></p> <p>Only <a href="http://Bloomberg.com">http://Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p> <p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p><p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>
-
----
-
-**The Rest Is History** (Mon, 14 Dec 2026 00:05:00 -0000)
-[https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT3453232614.mp3](https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT3453232614.mp3)
-Why did Vice President Spiro Agnew’s sudden confession of bribery and tax fraud serve as Nixon’s best insurance policy against impeachment? How did White House counsel John Dean turn from Nixon’s fixer into the ultimate backstabber? And, how did Nixon’s desperate televised promise of "no whitewash at the White House" end up describing his sealed fate?
-
-
-
-Join Dominic and Tom as they dive deeper into the secrets and plots of Nixon’s Watergate scandal.
-
-
-
-⁠⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.⁠
-
-
-
-To read our new newsletter, sign up at:&nbsp;⁠⁠therestishistory.com/newsletters⁠⁠_______
-
-
-
-Advertise with us:&nbsp;⁠Partnerships@goalhanger.com⁠_______
-
-
-
-Sign up to Revolut at revolut.com/trih and get £20 when you spend. 18+, end date 30/06/2027 and promotion T&amp;C's apply. Revpoints T&amp;C's apply.
-
-_______
-
-
-
-Check out Ask the Archives at ask-the-archives.com and get started with Claude at Claude.ai/restishistory
-
-_______
-
-Twitter:
-
-@TheRestHistory
-
-@holland_tom
-
-@dcsandbrook
-
-
-
-Video Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;
-
-Social Producer: Harry Balden
-
-Producers: Tabby Syrett & Aaliyah Akude&nbsp;
-
-Senior Producer: Callum Hill&nbsp;&nbsp;
-
-Executive Producer: Dom Johnson
-Learn more about your ad choices. Visit podcastchoices.com/adchoices

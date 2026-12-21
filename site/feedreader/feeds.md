@@ -18,7 +18,6 @@ Home | Group | Feed
 [Release notes from govuk-frontend](https://github.com/alphagov/govuk-frontend/releases) | Tech | [https://github.com/alphagov/govuk-frontend/releases.atom](https://github.com/alphagov/govuk-frontend/releases.atom)
 [Schneier on Security](https://www.schneier.com/) | Tech | [http://www.schneier.com/blog/index.xml](http://www.schneier.com/blog/index.xml)
 [School of War](https://www.thefp.com/s/school-of-war) | Podcasts | [https://feeds.megaphone.fm/school-of-war](https://feeds.megaphone.fm/school-of-war)
-[The Ancients](https://www.ancientalexandra.co.uk/) | History | [https://access.acast.com/rss/f2925f7a-eb08-471a-9958-387cb5ee6353](https://access.acast.com/rss/f2925f7a-eb08-471a-9958-387cb5ee6353)
 [The Django weblog](https://www.djangoproject.com/weblog/) | Tech | [https://www.djangoproject.com/rss/weblog/](https://www.djangoproject.com/rss/weblog/)
 [The Incomparable Mothership](https://www.theincomparable.com/theincomparable/) | Leisure | [http://feeds.theincomparable.com/theincomparable](http://feeds.theincomparable.com/theincomparable)
 [The Rest Is History](http://therestishistory.com) | History | [https://feeds.acast.com/public/shows/031c2dcb-c66c-42b5-819e-2452031fe4f9](https://feeds.acast.com/public/shows/031c2dcb-c66c-42b5-819e-2452031fe4f9)
