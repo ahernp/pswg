@@ -158,7 +158,7 @@ Icewind Dale | RPG | Linux | Steam | 2,440 | 2
 IL-2 Sturmovik: 1946 | Flight | Windows | Steam | 6,310 | 4
 IL-2 Sturmovik: Battle of Stalingrad | Flight | Windows | Steam | 37,440 | 2
 IL-2 Sturmovik: Cliffs of Dover | Flight | Windows | Steam | 7,730 | 3
-Imperator: Rome | Grand Strategy | Windows | Steam | 1,210 | 3
+Imperator: Rome | Grand Strategy | Windows | Steam | 2,700 | 3
 Imperial Glory | Grand Strategy | Windows | Steam | 672 | 3
 Imperium Galactica II: Alliances | Grand Strategy | Linux | GoG | 646 | 0
 Interstellar Space: Genesis | Space 4X | Windows | Steam | 2,300 | 3

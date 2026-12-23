@@ -13,6 +13,55 @@ BLOG_URL_PREFIX = URL_PREFIX + "blog/"
 BLOG_NAME_PREFIX_LENGTH = len("yyyy-mm-dd-")
 
 
+class PageException(Exception):
+    pass
+
+
+class Page:
+    markdown_path: Path
+    html_path: Path
+    html_url: str
+    file_name: str
+    map_row: str
+
+    def __init__(self, markdown_path: Path):
+        markdown_file_name = markdown_path.name
+        if not markdown_file_name.endswith(MARKDOWN_FILENAME_SUFFIX):
+            raise PageException(
+                "Markdown file name does not end '.md': %s", markdown_file_name
+            )
+
+        file_name_sans_suffix = markdown_file_name[: -len(MARKDOWN_FILENAME_SUFFIX)]
+        html_file_name = f"{file_name_sans_suffix}{HTML_FILENAME_SUFFIX}"
+
+        self.markdown_path = markdown_path
+        self.markdown_file_updated = get_mtime_str(markdown_path)
+        if markdown_path.parent == BLOG_PATH:
+            self.html_path = BLOG_PATH / html_file_name
+            self.html_url = BLOG_URL_PREFIX + html_file_name
+            self.file_name = file_name_sans_suffix[BLOG_NAME_PREFIX_LENGTH:]
+            page_date = markdown_file_name[0 : BLOG_NAME_PREFIX_LENGTH - 1]
+            self.map_row = f"[{self.page_title}]({self.html_url}) | {page_date}"
+        else:
+            self.html_path = PAGES_PATH / html_file_name
+            self.html_url = URL_PREFIX + html_file_name
+            self.file_name = file_name_sans_suffix
+            self.map_row = (
+                f"[{self.page_title}]({self.html_url}) | {self.markdown_file_updated}"
+            )
+
+        # if not self.html_path.exists():
+        #     raise pageexception("html file does not exist: %s", self.html_path)
+
+    @property
+    def page_title(self) -> str:
+        return self.file_name.replace("_", " ").replace("-", " ").capitalize()
+
+    @property
+    def markdown_newer_than_html(self) -> bool:
+        return get_mtime(self.markdown_path) > get_mtime(self.html_path)
+
+
 def get_mtime(file_path: Path) -> float:
     return file_path.stat().st_mtime
 
@@ -23,20 +72,13 @@ def get_mtime_str(file_path: Path) -> str:
     )
 
 
-def get_page_title(file_name_sans_suffix: str, blog_page: bool = False) -> str:
-    file_name = (
-        file_name_sans_suffix[BLOG_NAME_PREFIX_LENGTH:]
-        if blog_page is True
-        else file_name_sans_suffix
-    )
-    return file_name.replace("-", " ").capitalize()
-
-
-def generate_html_from_markdown(title: str, markdown: str, updated: str) -> str:
+def generate_html_from_markdown(
+    page_title: str, markdown: str, markdown_file_updated: str
+) -> str:
     context = {
-        "page_title": title,
+        "page_title": page_title,
         "page_content": markdown_to_html(markdown),
-        "page_updated": updated,
+        "page_updated": markdown_file_updated,
     }
     html = template.format(**context)
     return html
@@ -47,73 +89,44 @@ def write_file(file_path: Path, content: str) -> None:
         outfile.write(content)
 
 
-def write_html_page_from_markdown(
-    file_path: Path, all: bool = False, blog_page: bool = False
-) -> str:
-    """
-    If markdown file is newer than HTML file then read markdown content and
-    generate HTML from it. Write HTML file. Return markdown string for use in
-    site map or blog archive.
-    """
-    markdown_file_name = file_path.name
-    file_name_sans_suffix = markdown_file_name[: -len(MARKDOWN_FILENAME_SUFFIX)]
-    html_file_name = f"{file_name_sans_suffix}{HTML_FILENAME_SUFFIX}"
-    page_title = get_page_title(
-        file_name_sans_suffix=file_name_sans_suffix, blog_page=blog_page
-    )
-    if blog_page is True:
-        html_file_path = BLOG_PATH / html_file_name
-        html_url = BLOG_URL_PREFIX + html_file_name
-    else:
-        html_file_path = PAGES_PATH / html_file_name
-        html_url = URL_PREFIX + html_file_name
-    markdown_file_updated = get_mtime_str(file_path)
-
-    if all is True or get_mtime(file_path) > get_mtime(html_file_path):
-        with open(file_path) as md_pagefile:
-            page_content = md_pagefile.read()
+def write_html(page: Page, all: bool = False) -> None:
+    if all is True or page.markdown_newer_than_html is True:
+        with open(page.markdown_path) as markdown_pagefile:
+            page_content = markdown_pagefile.read()
 
         html = generate_html_from_markdown(
-            title=page_title, markdown=page_content, updated=markdown_file_updated
+            page_title=page.page_title,
+            markdown=page_content,
+            markdown_file_updated=page.markdown_file_updated,
         )
-        write_file(file_path=html_file_path, content=html)
-
-    if blog_page is True:
-        page_date = markdown_file_name[0 : BLOG_NAME_PREFIX_LENGTH - 1]
-        return f"[{page_title}]({html_url}) | {page_date}"
-    else:
-        return f"[{page_title}]({html_url}) | {markdown_file_updated}"
+        write_file(file_path=page.html_path, content=html)
 
 
-def write_map(title: str, page_name: str, markdown: str) -> None:
+def write_markdown(page_name: str, markdown: str) -> None:
     markdown_file_path = PAGES_PATH / f"{page_name}{MARKDOWN_FILENAME_SUFFIX}"
     write_file(file_path=markdown_file_path, content=markdown)
-    html = generate_html_from_markdown(
-        title=title, markdown=markdown, updated=get_mtime_str(markdown_file_path)
-    )
-    html_file_path = PAGES_PATH / f"{page_name}{HTML_FILENAME_SUFFIX}"
-    write_file(file_path=html_file_path, content=html)
-
-
-def generate_map_rows(root: Path, all: bool, blog: bool = False) -> list[str]:
-    map_rows = [
-        write_html_page_from_markdown(file_path, all=all, blog_page=blog)
-        for file_path in root.iterdir()
-        if file_path.suffix == MARKDOWN_FILENAME_SUFFIX
-    ]
-    map_rows = [row for row in map_rows if row != ""]
-    map_rows.sort()
-    return map_rows
 
 
 def main(all: bool = False) -> None:
-    blog_rows = generate_map_rows(root=BLOG_PATH, all=all, blog=True)
+    pages = []
+    for path in BLOG_PATH.iterdir():
+        if path.name.endswith(MARKDOWN_FILENAME_SUFFIX):
+            pages.append(Page(markdown_path=path))
+    blog_rows = [page.map_row for page in pages]
+    blog_rows.sort()
     markdown = "# Blog\n\nTitle | Published\n----|-----\n" + "\n".join(blog_rows)
-    write_map(title="Blog archive", page_name="blog_archive", markdown=markdown)
+    write_markdown(page_name="blog_archive", markdown=markdown)
 
-    sitemap_rows = generate_map_rows(root=PAGES_PATH, all=all)
+    for path in PAGES_PATH.iterdir():
+        if path.name.endswith(MARKDOWN_FILENAME_SUFFIX):
+            pages.append(Page(markdown_path=path))
+    sitemap_rows = [page.map_row for page in pages]
+    sitemap_rows.sort()
     markdown = "# Sitemap\n\nTitle | Updated\n----|-----\n" + "\n".join(sitemap_rows)
-    write_map(title="Sitemap", page_name="sitemap", markdown=markdown)
+    write_markdown(page_name="sitemap", markdown=markdown)
+
+    for page in pages:
+        write_html(page=page, all=all)
 
 
 if __name__ == "__main__":
