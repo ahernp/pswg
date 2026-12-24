@@ -42,7 +42,7 @@ class TestCommon(unittest.TestCase):
 
 
 class TestGenerateWebsite(unittest.TestCase):
-    @patch("src.pswg.generate_website.get_updated")
+    @patch("pswg.generate_website.get_updated")
     def test_page(self, mock_get_updated: MagicMock) -> None:
         mock_get_updated.return_value = MOCK_UPDATED
         page = Page(markdown_path=PAGES_PATH / "page.md")
@@ -53,7 +53,7 @@ class TestGenerateWebsite(unittest.TestCase):
         assert page.sitemap_row == "[Page](/pages/page.html) | 2020-04-01 12:00:00"
         assert page.blog_archive_row == ""
 
-    @patch("src.pswg.generate_website.get_updated")
+    @patch("pswg.generate_website.get_updated")
     def test_blog_page(self, mock_get_updated: MagicMock) -> None:
         mock_get_updated.return_value = MOCK_UPDATED
         blog_page = Page(markdown_path=BLOG_PATH / "2020-04-01-page.md")
@@ -77,13 +77,13 @@ class TestGenerateWebsite(unittest.TestCase):
         mock_file_path.stat.return_value = mock_stat
         assert get_updated(file_path=mock_file_path) == MOCK_UPDATED
 
-    @patch("src.pswg.generate_website.get_updated")
+    @patch("pswg.generate_website.get_updated")
     def test_get_page_title(self, mock_get_updated: MagicMock) -> None:
         mock_get_updated.return_value = MOCK_UPDATED
         page = Page(markdown_path=PAGES_PATH / "ahernp-com.md")
         assert page.page_title == "Ahernp com"
 
-    @patch("src.pswg.generate_website.get_updated")
+    @patch("pswg.generate_website.get_updated")
     def test_get_page_title_blog_page(self, mock_get_updated: MagicMock) -> None:
         mock_get_updated.return_value = MOCK_UPDATED
         blog_page = Page(markdown_path=BLOG_PATH / "2020-04-01-ahernp-com.md")
@@ -102,7 +102,7 @@ class TestGenerateWebsite(unittest.TestCase):
 
     def test_write_file(self) -> None:
         with patch(
-            "src.pswg.generate_website.open", mock_open(read_data="# Header")
+            "pswg.generate_website.open", mock_open(read_data="# Header")
         ) as mock_file:
             write_file(file_path=Path("file-path"), content="file-content")
 
@@ -121,13 +121,13 @@ class TestGenerateWebsite(unittest.TestCase):
 
             assert content == "file-content"
 
-    @patch("src.pswg.generate_website.get_updated")
+    @patch("pswg.generate_website.get_updated")
     def test_write_html(self, mock_get_updated: MagicMock) -> None:
         mock_get_updated.return_value = MOCK_UPDATED
         page = Page(markdown_path=Path(MARKDOWN_FILE_NAME))
 
         with patch(
-            "src.pswg.generate_website.open", mock_open(read_data="# Header")
+            "pswg.generate_website.open", mock_open(read_data="# Header")
         ) as mock_file:
             write_html(page=page)
 
@@ -152,13 +152,13 @@ class TestGenerateWebsite(unittest.TestCase):
             assert f"<title>{MARKDOWN_PAGE_TITLE}</title>" in html
             assert '<h1 id="header">Header</h1>' in html
 
-    @patch("src.pswg.generate_website.get_updated")
+    @patch("pswg.generate_website.get_updated")
     def test_write_html_blog_page(self, mock_get_updated: MagicMock) -> None:
         mock_get_updated.side_effect = MOCK_UPDATED
         blog_page = Page(markdown_path=BLOG_PATH / "2020-04-02-markdown.md")
 
         with patch(
-            "src.pswg.generate_website.open", mock_open(read_data="# Header")
+            "pswg.generate_website.open", mock_open(read_data="# Header")
         ) as mock_file:
             write_html(page=blog_page)
 
@@ -183,7 +183,7 @@ class TestGenerateWebsite(unittest.TestCase):
             assert f"<title>{MARKDOWN_PAGE_TITLE}</title>" in html
             assert '<h1 id="header">Header</h1>' in html
 
-    @patch("src.pswg.generate_website.write_file")
+    @patch("pswg.generate_website.write_file")
     def test_write_map(self, mock_write_file: MagicMock) -> None:
 
         write_markdown(page_name="page-name", markdown="# Header")
@@ -194,8 +194,8 @@ class TestGenerateWebsite(unittest.TestCase):
 
 
 class TestPollFeeds(unittest.TestCase):
-    @patch("src.pswg.poll_feeds.logger")
-    @patch("src.pswg.poll_feeds.feedparser.parse")
+    @patch("pswg.poll_feeds.logger")
+    @patch("pswg.poll_feeds.feedparser.parse")
     def test_feed_missing_attr_feed(
         self, mock_feedparser_parse: MagicMock, mock_logger: MagicMock
     ) -> None:
@@ -208,8 +208,8 @@ class TestPollFeeds(unittest.TestCase):
         mock_logger.warning.assert_called_once()
         mock_logger.warning.assert_called_once_with(f"Key feed missing for {XML_URL}")
 
-    @patch("src.pswg.poll_feeds.logger")
-    @patch("src.pswg.poll_feeds.feedparser.parse")
+    @patch("pswg.poll_feeds.logger")
+    @patch("pswg.poll_feeds.feedparser.parse")
     def test_feed_missing_attr_entries(
         self, mock_feedparser_parse: MagicMock, mock_logger: MagicMock
     ) -> None:
@@ -226,8 +226,8 @@ class TestPollFeeds(unittest.TestCase):
             f"Key entries missing for {XML_URL}"
         )
 
-    @patch("src.pswg.poll_feeds.logger")
-    @patch("src.pswg.poll_feeds.feedparser.parse")
+    @patch("pswg.poll_feeds.logger")
+    @patch("pswg.poll_feeds.feedparser.parse")
     def test_feed_missing_attr_feed_title(
         self, mock_feedparser_parse: MagicMock, mock_logger: MagicMock
     ) -> None:
@@ -240,8 +240,8 @@ class TestPollFeeds(unittest.TestCase):
         mock_logger.warning.assert_called_once()
         mock_logger.warning.assert_called_once_with(f"Feed title missing for {XML_URL}")
 
-    @patch("src.pswg.poll_feeds.logger")
-    @patch("src.pswg.poll_feeds.feedparser.parse")
+    @patch("pswg.poll_feeds.logger")
+    @patch("pswg.poll_feeds.feedparser.parse")
     def test_feed_no_entries(
         self, mock_feedparser_parse: MagicMock, mock_logger: MagicMock
     ) -> None:
@@ -253,8 +253,8 @@ class TestPollFeeds(unittest.TestCase):
         assert feeds == []
         mock_logger.warning.assert_not_called()
 
-    @patch("src.pswg.poll_feeds.logger")
-    @patch("src.pswg.poll_feeds.feedparser.parse")
+    @patch("pswg.poll_feeds.logger")
+    @patch("pswg.poll_feeds.feedparser.parse")
     def test_feed_with_entries(
         self, mock_feedparser_parse: MagicMock, mock_logger: MagicMock
     ) -> None:
