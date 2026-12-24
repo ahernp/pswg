@@ -80,14 +80,20 @@ class TestGenerateWebsite(unittest.TestCase):
     @patch("pswg.generate_website.get_updated")
     def test_get_page_title(self, mock_get_updated: MagicMock) -> None:
         mock_get_updated.return_value = MOCK_UPDATED
+        page = Page(markdown_path=PAGES_PATH / "blog-archive.md")
+        assert page.page_title == "Blog archive"
+
+    @patch("pswg.generate_website.get_updated")
+    def test_get_page_title_homepage(self, mock_get_updated: MagicMock) -> None:
+        mock_get_updated.return_value = MOCK_UPDATED
         page = Page(markdown_path=PAGES_PATH / "ahernp-com.md")
-        assert page.page_title == "Ahernp com"
+        assert page.page_title == "ahernp.com"
 
     @patch("pswg.generate_website.get_updated")
     def test_get_page_title_blog_page(self, mock_get_updated: MagicMock) -> None:
         mock_get_updated.return_value = MOCK_UPDATED
-        blog_page = Page(markdown_path=BLOG_PATH / "2020-04-01-ahernp-com.md")
-        assert blog_page.page_title == "Ahernp com"
+        blog_page = Page(markdown_path=BLOG_PATH / "2020-04-01-blog-page.md")
+        assert blog_page.page_title == "Blog page"
 
     def test_generate_html(self) -> None:
         html = generate_html(
