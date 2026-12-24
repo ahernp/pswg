@@ -21,7 +21,8 @@ class Page:
     html_path: Path
     html_url: str
     file_name: str
-    map_row: str
+    sitemap_row: str
+    blog_archive_row: str = ""
 
     def __init__(self, markdown_path: Path):
         markdown_file_name = markdown_path.name
@@ -41,14 +42,16 @@ class Page:
             self.html_url = BLOG_URL_PREFIX + html_file_name
             self.file_name = file_name_sans_suffix[BLOG_NAME_PREFIX_LENGTH:]
             page_date = markdown_file_name[0 : BLOG_NAME_PREFIX_LENGTH - 1]
-            self.map_row = f"[{self.page_title}]({self.html_url}) | {page_date}"
+            self.blog_archive_row = (
+                f"[{self.page_title}]({self.html_url}) | {page_date}"
+            )
         else:
             self.html_path = PAGES_PATH / html_file_name
             self.html_url = URL_PREFIX + html_file_name
             self.file_name = file_name_sans_suffix
-            self.map_row = (
-                f"[{self.page_title}]({self.html_url}) | {self.markdown_file_updated}"
-            )
+        self.sitemap_row = (
+            f"[{self.page_title}]({self.html_url}) | {self.markdown_file_updated}"
+        )
 
     @property
     def page_title(self) -> str:
@@ -98,16 +101,16 @@ def main() -> None:
     for path in BLOG_PATH.iterdir():
         if path.name.endswith(MARKDOWN_FILENAME_SUFFIX):
             pages.append(Page(markdown_path=path))
-    blog_rows = [page.map_row for page in pages]
+    blog_archive_rows = [page.blog_archive_row for page in pages]
     markdown = "# Blog\n\nTitle | Published\n----|-----\n" + "\n".join(
-        sorted(blog_rows)
+        sorted(blog_archive_rows)
     )
     write_markdown(page_name="blog_archive", markdown=markdown)
 
     for path in PAGES_PATH.iterdir():
         if path.name.endswith(MARKDOWN_FILENAME_SUFFIX):
             pages.append(Page(markdown_path=path))
-    sitemap_rows = [page.map_row for page in pages]
+    sitemap_rows = [page.sitemap_row for page in pages]
     markdown = "# Sitemap\n\nTitle | Updated\n----|-----\n" + "\n".join(
         sorted(sitemap_rows)
     )

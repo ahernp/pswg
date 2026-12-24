@@ -50,7 +50,8 @@ class TestGenerateWebsite(unittest.TestCase):
         assert page.html_path == PAGES_PATH / "page.html"
         assert page.html_url == "/pages/page.html"
         assert page.file_name == "page"
-        assert page.map_row == "[Page](/pages/page.html) | 2020-04-01 12:00:00"
+        assert page.sitemap_row == "[Page](/pages/page.html) | 2020-04-01 12:00:00"
+        assert page.blog_archive_row == ""
 
     @patch("generate_website.get_updated")
     def test_blog_page(self, mock_get_updated: MagicMock) -> None:
@@ -61,7 +62,12 @@ class TestGenerateWebsite(unittest.TestCase):
         assert blog_page.html_url == "/pages/blog/2020-04-01-page.html"
         assert blog_page.file_name == "page"
         assert (
-            blog_page.map_row == "[Page](/pages/blog/2020-04-01-page.html) | 2020-04-01"
+            blog_page.sitemap_row
+            == "[Page](/pages/blog/2020-04-01-page.html) | 2020-04-01 12:00:00"
+        )
+        assert (
+            blog_page.blog_archive_row
+            == "[Page](/pages/blog/2020-04-01-page.html) | 2020-04-01"
         )
 
     def test_get_updated(self) -> None:
