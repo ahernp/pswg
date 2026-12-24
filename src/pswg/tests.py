@@ -338,7 +338,7 @@ class TestPollFeeds(unittest.TestCase):
 
             mock_file.assert_has_calls(
                 [
-                    call("src/feeds.csv", mode="r"),
+                    call(Path("src") / "feeds.csv", mode="r"),
                     call(Path("site/feedreader/feedreader.md"), "w"),
                     call(Path("site/feedreader/feedreader.html"), "w"),
                 ],

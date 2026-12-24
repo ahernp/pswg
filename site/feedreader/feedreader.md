@@ -139,6 +139,37 @@ Sound Engineers: James Beard and Neil Churchill</p>
 
 ---
 
+**School of War** (Mon, 21 Dec 2026 10:00:00 -0000)
+[https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS2954442266.mp3](https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS2954442266.mp3)
+In one of his final days as U.S. ambassador to the United Nations, before heading to the White House as press secretary, Mike Waltz sits down with Aaron MacLean on the floor of the UN General Assembly in Manhattan. Fresh off a vote to dismantle the UN peacekeeping mission in southern Lebanon, Waltz discusses his efforts to reform the UN and also America’s unfinished business with Iran before turning to Cuba, mere feet from where he had a tense confrontation with the Cuban delegation earlier this year, which threatened to turn physical. With his unusual background for a press secretary, Waltz may well have a voice in significant decisions at the White House in the coming months. Listen and judge what his presence will mean for the future of U.S. foreign policy.
+
+02:11 Was the UN a Mistake?
+
+03:53 Reforming the UN
+
+04:46 The UN Budget
+
+06:44 Forever Peacekeeping
+
+11:46 The Cuban Confrontation
+
+14:50 Trump’s Goals for Cuba
+
+16:05 Military Action Against Cuba?
+
+19:15 Venezuela After Maduro
+
+22:50 The War with Iran
+
+25:48 The Road Ahead in Iran
+
+28:33 Returning to the White House
+
+31:40 Redefining the Press Secretary Role
+Learn more about your ad choices. Visit megaphone.fm/adchoices
+
+---
+
 **Odd Lots** (Mon, 21 Dec 2026 09:00:00 +0000)
 [https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction](https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction)
 <p>We've been wanting to speak with Adam Tooze about The Wages of Destruction &mdash; which celebrated its 20th anniversary earlier this year &mdash; for a long time. Across the world, across disciplines, so many people have made this book a key part of their thinking, even their personalities. In this conversation &mdash; recorded at our NYC live show at City Winery &mdash; Tooze explains to us how he wrote his canonical book on the Nazi economy and how his thinking on it has changed in the two decades since its publication. We also talk about how different technologies &mdash; from search engines to social media to LLMs &mdash; have influenced the way he writes his books, his favorite World War II-era tank, and how AI is changing what it means to be a professor.</p> <p>Read more:<br /><a href="https://www.bloomberg.com/news/articles/2026-11-27/ai-boom-hands-lifeline-to-german-industry-rocked-by-car-slump?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">AI Boom Hands Lifeline to German Industry Rocked by Car Slump</a><br /><a href="https://www.bloomberg.com/news/articles/2026-12-18/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter</a></p> <p>Only <a href="http://Bloomberg.com">http://Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p> <p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p><p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>
@@ -276,6 +307,39 @@ Our Ape Club reunites to celebrate(?) the 50th anniversary of the remake of “K
 <p>This technology isn&#8217;t new, but now it&#8217;s <a href="https://archive.codenewsletter.ai/2132926162313920640">commonly available</a>:</p>
 <blockquote><p>6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!</p></blockquote>
 <p>The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of separating the pieces. I&#8217;m sure the model can deal with a few thousand photos as input as well...</p>
+
+---
+
+**School of War** (Fri, 18 Dec 2026 10:00:00 -0000)
+[https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS9629889022.mp3](https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS9629889022.mp3)
+In a world dominated by power, how does a state pursue moral ends? This is among the questions that defined the work of German political scientist Hans Morgenthau, a mentor—and later critic—of Henry Kissinger. Today, David M. Sacks, author of The Realist: Hans Morgenthau and the Purpose of American Power, joins School of War to explore how Morgenthau’s experiences fleeing Nazi Germany shaped his belief that the struggle for power is rooted in human nature, why he clashed with his former protégé Kissinger over the Vietnam War, and why his ideas remain relevant to American foreign policy today.
+
+03:43 – Growing up in Nazi Germany
+
+09:06 – Bismarck’s influence
+
+13:22 – Saber dueling
+
+15:45 – Escaping Europe
+
+22:11 – Challenging political science
+
+30:23 – Realism and appeasing Hitler
+
+33:38 – Politics Among Nations
+
+36:59 – Power, morality, and national interest
+
+42:26 – Realism during the Cold War
+
+48:57 – Opposing the Vietnam War
+
+53:39 – Clashing with Henry Kissinger
+
+1:00:17 – Trump, China, and modern realism
+
+Header 6: The Free Press earns a commission from any purchases made through all book links in this article.
+Learn more about your ad choices. Visit megaphone.fm/adchoices
 
 ---
 

@@ -144,7 +144,7 @@ def write_feeds(feeds: list[dict]) -> None:
 
 
 def main(days: int = FEED_WINDOW_DAYS, feeds_html: bool = False) -> None:
-    with open("src/feeds.csv", mode="r") as csv_file:
+    with open(FEEDS_CSV, mode="r") as csv_file:
         feeds_reader = csv.DictReader(csv_file, delimiter="|")
         feeds = [row for row in feeds_reader]
     markdown = "# Feedreader\n\n"
@@ -153,7 +153,8 @@ def main(days: int = FEED_WINDOW_DAYS, feeds_html: bool = False) -> None:
     signal.signal(signal.SIGALRM, polling_timeout_handler)
     for count, feed in enumerate(feeds, start=1):
         feed_url = feed["Feed URL"]
-        logger.info(f"Polling ({count}/{number_of_feeds}) {feed_url}")
+        name = feed["Name"]
+        logger.info(f"Polling ({count}/{number_of_feeds}) {feed_url} ({name})")
         signal.alarm(POLLING_TIMEOUT_SECONDS)
         try:
             feedreader_entries += poll_feed(feed_url, days=days)
