@@ -1,5 +1,11 @@
 # Feedreader
 
+**The Incomparable Mothership** (Thu, 24 Dec 2026 17:00:00 GMT)
+[https://www.theincomparable.com/theincomparable/849/](https://www.theincomparable.com/theincomparable/849/)
+You know the day destroys the night, night divides the day. Try to run, try to hide, but you can’t run from Kilmas, and we’ve broken on through to the other side—to Oliver Stone’s 1991 film “The Doors.” It stands as one of Val Kilmer’s greatest performances on film. It’s also a peculiar biopic that seems to miss what made Jim Morrison so notable as an artist, and instead makes him seem like your worst friend. But you know what? It’s Kilmas! And that’s what matters!...
+
+---
+
 **Schneier on Security** (2026-12-24T12:07:46Z)
 [https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html](https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html)
 <p>Without fanfare or explanation, Anthropic created a <a href="https://github.com/anthropics/crypto-notes/tree/main/notes">Github repository</a> with 222 cryptography research papers. <a href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/">Initial perusals</a> aren&#8217;t very positive:</p>
@@ -130,37 +136,6 @@ Sound Engineers: James Beard and Neil Churchill</p>
 <blockquote><p>We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta&#8217;s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations.</p></blockquote>
 <p>Basically, they will use your Muse conversations to target ads.</p>
 <p>Their announcement talks a lot about putting users in control, but we know how that goes. The controls will be hard to find, and the defaults will change. Right now this feature is default off for existing users, but default on for new users...</p>
-
----
-
-**School of War** (Mon, 21 Dec 2026 10:00:00 -0000)
-[https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS2954442266.mp3](https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS2954442266.mp3)
-In one of his final days as U.S. ambassador to the United Nations, before heading to the White House as press secretary, Mike Waltz sits down with Aaron MacLean on the floor of the UN General Assembly in Manhattan. Fresh off a vote to dismantle the UN peacekeeping mission in southern Lebanon, Waltz discusses his efforts to reform the UN and also America’s unfinished business with Iran before turning to Cuba, mere feet from where he had a tense confrontation with the Cuban delegation earlier this year, which threatened to turn physical. With his unusual background for a press secretary, Waltz may well have a voice in significant decisions at the White House in the coming months. Listen and judge what his presence will mean for the future of U.S. foreign policy.
-
-02:11 Was the UN a Mistake?
-
-03:53 Reforming the UN
-
-04:46 The UN Budget
-
-06:44 Forever Peacekeeping
-
-11:46 The Cuban Confrontation
-
-14:50 Trump’s Goals for Cuba
-
-16:05 Military Action Against Cuba?
-
-19:15 Venezuela After Maduro
-
-22:50 The War with Iran
-
-25:48 The Road Ahead in Iran
-
-28:33 Returning to the White House
-
-31:40 Redefining the Press Secretary Role
-Learn more about your ad choices. Visit megaphone.fm/adchoices
 
 ---
 
@@ -304,39 +279,6 @@ Our Ape Club reunites to celebrate(?) the 50th anniversary of the remake of “K
 
 ---
 
-**School of War** (Fri, 18 Dec 2026 10:00:00 -0000)
-[https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS9629889022.mp3](https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS9629889022.mp3)
-In a world dominated by power, how does a state pursue moral ends? This is among the questions that defined the work of German political scientist Hans Morgenthau, a mentor—and later critic—of Henry Kissinger. Today, David M. Sacks, author of The Realist: Hans Morgenthau and the Purpose of American Power, joins School of War to explore how Morgenthau’s experiences fleeing Nazi Germany shaped his belief that the struggle for power is rooted in human nature, why he clashed with his former protégé Kissinger over the Vietnam War, and why his ideas remain relevant to American foreign policy today.
-
-03:43 – Growing up in Nazi Germany
-
-09:06 – Bismarck’s influence
-
-13:22 – Saber dueling
-
-15:45 – Escaping Europe
-
-22:11 – Challenging political science
-
-30:23 – Realism and appeasing Hitler
-
-33:38 – Politics Among Nations
-
-36:59 – Power, morality, and national interest
-
-42:26 – Realism during the Cold War
-
-48:57 – Opposing the Vietnam War
-
-53:39 – Clashing with Henry Kissinger
-
-1:00:17 – Trump, China, and modern realism
-
-Header 6: The Free Press earns a commission from any purchases made through all book links in this article.
-Learn more about your ad choices. Visit megaphone.fm/adchoices
-
----
-
 **Odd Lots** (Fri, 18 Dec 2026 09:00:00 +0000)
 [https://omny.fm/shows/odd-lots/goldmans-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027](https://omny.fm/shows/odd-lots/goldmans-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027)
 <p>We said 2025 was remarkable. If you don't remember why, it's because the market was exceptionally robust and defied recession worries. And in some sense, the market defied odds again in 2026. But it's hard not to feel like the vibe shifted and the word that might best describe 2026 is "volatile." That leaves us wondering: What does 2027 hold? Today is our annual episode with two of the top minds at Goldman Sachs &mdash; Jan Hatzius, chief economist and head of research, and Ben Snider, chief US equity strategist &mdash; and we get their take on the year we've had and what they're expecting for 2027. We review the ups and downs of the AI trade in 2026, GTA VI and productivity gains, and why in 2027, they think inflation will be a lot lower.</p> <p>Read more:<br /><a href="https://www.bloomberg.com/news/articles/2026-12-14/goldman-sachs-cuts-2027-us-growth-forecast-after-market-wobbles?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Goldman Sachs Cuts 2027 US Growth Forecast After Market Wobbles</a><br /><a href="https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">JPMorgan Slashes 2027 S&amp;P 500 Target to 7,700 on AI Risks</a></p> <p>Only <a href="http://bloomberg.com/">Bloomberg - Business News, Stock Markets, Finance, Breaking &amp; World News</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p> <p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p><p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>
@@ -346,102 +288,3 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices
 **Ancient History 101** (Fri, 18 Dec 2026 05:00:00 GMT)
 [https://shows.acast.com/ancient-history-101/episodes/antinous](https://shows.acast.com/ancient-history-101/episodes/antinous)
 <p>Tobias Fulton is here with a great discussion about Antinous - Hadrian's Beloved. Is he a queer icon? Is he a victim of a toxic relationship? Is he a god? There are no simple answers to any Antinous question...</p><p>For beautiful photos of Antinous statues, busts, and other archaeological material, click here for the <a href="https://www.ancienthistory101.org/p/antinous" rel="noopener noreferrer" target="_blank">episode webpage</a></p><p>Make sure to click ‘subscribe’ so that you never miss an episode; we have a new topic every Wednesday!</p><p>Find Ancient History 101 on<a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank">social media</a></u> and our <u><a href="http://www.ancienthistory101.org" rel="noopener noreferrer" target="_blank">website</a></u>, where you can learn more about our expert guests.</p><p>We have merch available at our <u><a href="https://www.redbubble.com/people/AncHist101/shop?asc=u" rel="noopener noreferrer" target="_blank">RedBubble shop</a></u>, or you can help support the podcast by buying history books and translations we’ve hand-chosen for you at our online bookshop in the <u><a href="https://bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">USA</a></u> or <u><a href="https://uk.bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">UK.</a></u></p><p>Or you can <u><a href="https://ko-fi.com/ancienthistory101" rel="noopener noreferrer" target="_blank">buy us a ko-fi!</a></u> However you choose to support the show, we appreciate it!</p><p>Sick of being interrupted by adverts? We have an ad-free subscription <u><a href="https://buymeacoffee.com/ancienthistory101/membership" rel="noopener noreferrer" target="_blank">here</a></u>.</p><p>Ancient History 101 is a proud member of the<a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank">Mnemosyne Memory Collective</a> </u></p><hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
-
----
-
-**CGP Grey** (2026-12-17T15:30:09+00:00)
-[https://www.youtube.com/watch?v=uujEUQwsMME](https://www.youtube.com/watch?v=uujEUQwsMME)
-- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
-
-## Related Videos:
-
-- Some Countries Only Have One Neighbor (Updated): https://www.youtube.com/watch?v=5pCR68syTjg
-
-- What's Going on with Greenland?: https://www.youtube.com/watch?v=m4O0Z6B08Ow
-## Bonnie Bees:
-
-💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
-
-🎩🐤🎩 And the 100 Top Chickens:
-
-- Rebecca Wortham
-- Bob Kunz
-- Chris
-- Donal Botkin
-- Andrea Di Biagio
-- Tim Stumbaugh
-- Xueqi
-- Brian Tillman
-- Nicolas Dedual
-- Silvainius
-- Skorgu
-- Nicholas Welna
-- Meekay
-- Richard Jenkins
-- Martin
-- سليمان العقل
-- Jason Lewandowski
-- rictic
-- Gnare
-- Eliri SDH
-- Peter-Claire Lomax
-- Maxime Zielony
-- John Rogers
-
-https://www.patreon.com/cgpgrey
-
-## Music
-
-David Rees: http://www.davidreesmusic.com
-
----
-
-**CGP Grey** (2026-12-17T15:15:07+00:00)
-[https://www.youtube.com/watch?v=5pCR68syTjg](https://www.youtube.com/watch?v=5pCR68syTjg)
-- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
-
-## Related Videos:
-
-- The Whisky War: https://youtu.be/uujEUQwsMME
-
-- Vatican City Explained: https://youtu.be/OPHRIjI3hXs
-
-- The Difference between the United Kingdom, Great Britain and England Explained: https://youtu.be/rNu8XDBSn10
-
-## Bonnie Bees:
-
-💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
-
-🎩🐤🎩 And the 100 Top Chickens:
-
-- Rebecca Wortham
-- Bob Kunz
-- Chris
-- Donal Botkin
-- Andrea Di Biagio
-- Tim Stumbaugh
-- Xueqi
-- Brian Tillman
-- Nicolas Dedual
-- Silvainius
-- Skorgu
-- Nicholas Welna
-- Meekay
-- Richard Jenkins
-- Martin
-- سليمان العقل
-- Jason Lewandowski
-- rictic
-- Gnare
-- Eliri SDH
-- Peter-Claire Lomax
-- Maxime Zielony
-- John Rogers
-
-https://www.patreon.com/cgpgrey
-
-## Music
-
-"Amazing Plan - Distressed" Kevin MacLeod (incompetech.com)
-Licensed under Creative Commons: By Attribution 4.0 License
-http://creativecommons.org/licenses/by/4.0/

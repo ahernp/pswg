@@ -1,3 +1,4 @@
+import re
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -58,7 +59,7 @@ class Page:
     def page_title(self) -> str:
         if self.file_name == "ahernp-com":
             return "ahernp.com"
-        return self.file_name.replace("-", " ").capitalize()
+        return " ".join(re.split("[^a-zA-Z0-9]", self.file_name)).title()
 
 
 def get_updated(file_path: Path) -> str:
@@ -67,11 +68,11 @@ def get_updated(file_path: Path) -> str:
     )
 
 
-def generate_html(page_title: str, markdown: str, markdown_file_updated: str) -> str:
+def generate_html(page_title: str, markdown: str, page_updated: str) -> str:
     context = {
         "page_title": page_title,
         "page_content": markdown_to_html(markdown),
-        "page_updated": markdown_file_updated,
+        "page_updated": page_updated,
     }
     html = template.format(**context)
     return html
@@ -89,7 +90,7 @@ def write_html(page: Page) -> None:
     html = generate_html(
         page_title=page.page_title,
         markdown=page_content,
-        markdown_file_updated=page.markdown_file_updated,
+        page_updated=page.markdown_file_updated,
     )
     write_file(file_path=page.html_path, content=html)
 

@@ -15,7 +15,7 @@ from .generate_website import (
     write_html,
     write_markdown,
 )
-from .poll_feeds import FeedreaderEntry, poll_feed
+from .poll_feeds import FeedreaderEntry, main, poll_feed, write_entries, write_feeds
 
 XML_URL = "https://feed.com/rss"
 FEED_WINDOW_DAYS = 7
@@ -81,7 +81,7 @@ class TestGenerateWebsite(unittest.TestCase):
     def test_get_page_title(self, mock_get_updated: MagicMock) -> None:
         mock_get_updated.return_value = MOCK_UPDATED
         page = Page(markdown_path=PAGES_PATH / "blog-archive.md")
-        assert page.page_title == "Blog archive"
+        assert page.page_title == "Blog Archive"
 
     @patch("pswg.generate_website.get_updated")
     def test_get_page_title_homepage(self, mock_get_updated: MagicMock) -> None:
@@ -93,13 +93,13 @@ class TestGenerateWebsite(unittest.TestCase):
     def test_get_page_title_blog_page(self, mock_get_updated: MagicMock) -> None:
         mock_get_updated.return_value = MOCK_UPDATED
         blog_page = Page(markdown_path=BLOG_PATH / "2020-04-01-blog-page.md")
-        assert blog_page.page_title == "Blog page"
+        assert blog_page.page_title == "Blog Page"
 
     def test_generate_html(self) -> None:
         html = generate_html(
             page_title=MARKDOWN_PAGE_TITLE,
             markdown="# Header",
-            markdown_file_updated=MOCK_UPDATED,
+            page_updated=MOCK_UPDATED,
         )
 
         assert f"<title>{MARKDOWN_PAGE_TITLE}</title>" in html
@@ -140,37 +140,6 @@ class TestGenerateWebsite(unittest.TestCase):
             mock_file.assert_has_calls(
                 [
                     call(Path("site/pages/markdown.html"), "w"),
-                ],
-                any_order=True,
-            )
-
-            write_calls = [
-                mock_call
-                for mock_call in mock_file.mock_calls
-                if str(mock_call).startswith("call().write(")
-            ]
-
-            assert len(write_calls) == 1
-            assert len(write_calls[0].args) == 1
-
-            html = write_calls[0].args[0]
-
-            assert f"<title>{MARKDOWN_PAGE_TITLE}</title>" in html
-            assert '<h1 id="header">Header</h1>' in html
-
-    @patch("pswg.generate_website.get_updated")
-    def test_write_html_blog_page(self, mock_get_updated: MagicMock) -> None:
-        mock_get_updated.side_effect = MOCK_UPDATED
-        blog_page = Page(markdown_path=BLOG_PATH / "2020-04-02-markdown.md")
-
-        with patch(
-            "pswg.generate_website.open", mock_open(read_data="# Header")
-        ) as mock_file:
-            write_html(page=blog_page)
-
-            mock_file.assert_has_calls(
-                [
-                    call(Path("site/pages/blog/2020-04-02-markdown.html"), "w"),
                 ],
                 any_order=True,
             )
@@ -278,22 +247,122 @@ class TestPollFeeds(unittest.TestCase):
         }
         mock_feedparser_parse.return_value = mock_feed
 
-        feeds = poll_feed(xml_url=XML_URL, days=FEED_WINDOW_DAYS)
+        entries = poll_feed(xml_url=XML_URL, days=FEED_WINDOW_DAYS)
 
-        assert len(feeds) == 1
+        assert len(entries) == 1
 
-        feed = feeds[0]
+        entry = entries[0]
 
-        assert isinstance(feed, FeedreaderEntry)
-        assert feed.feed_title == FEED_TITLE
-        assert feed.published == FEED_PUBLISHED
-        assert feed.published_datetime == datetime.fromtimestamp(
+        assert isinstance(entry, FeedreaderEntry)
+        assert entry.feed_title == FEED_TITLE
+        assert entry.published == FEED_PUBLISHED
+        assert entry.published_datetime == datetime.fromtimestamp(
             time.mktime(FEED_PUBLISHED_PARSED)
         )
-        assert feed.link == ENTRY_LINK
-        assert feed.summary == ENTRY_SUMMERY
+        assert entry.link == ENTRY_LINK
+        assert entry.summary == ENTRY_SUMMERY
 
         mock_logger.warning.assert_not_called()
+
+    def test_write_entries(self) -> None:
+        with patch("pswg.poll_feeds.open", mock_open()) as mock_file:
+            write_entries(markdown="# Header")
+
+            mock_file.assert_has_calls(
+                [
+                    call(Path("site/feedreader/feedreader.html"), "w"),
+                ],
+                any_order=True,
+            )
+
+            write_calls = [
+                mock_call
+                for mock_call in mock_file.mock_calls
+                if str(mock_call).startswith("call().write(")
+            ]
+
+            assert len(write_calls) == 2
+            assert len(write_calls[0].args) == 1
+            assert write_calls[0].args == ("# Header",)
+            assert len(write_calls[1].args) == 1
+
+            html = write_calls[1].args[0]
+
+            assert "<title>Feedreader</title>" in html
+            assert '<h1 id="header">Header</h1>' in html
+
+    def test_write_feeds(self) -> None:
+        with patch("pswg.poll_feeds.open", mock_open()) as mock_file:
+            write_feeds(
+                feeds=[
+                    {
+                        "Name": "Feed name",
+                        "Home URL": "home-url",
+                        "Type": "type",
+                        "Feed URL": "feed-url",
+                    }
+                ]
+            )
+
+            mock_file.assert_has_calls(
+                [
+                    call(Path("site/feedreader/feeds.md"), "w"),
+                ],
+                any_order=True,
+            )
+
+            write_calls = [
+                mock_call
+                for mock_call in mock_file.mock_calls
+                if str(mock_call).startswith("call().write(")
+            ]
+
+            assert len(write_calls) == 2
+            assert len(write_calls[0].args) == 1
+
+            markdown = write_calls[0].args[0]
+
+            assert "[Feed name](home-url) | type | [feed-url](feed-url)" in markdown
+            assert len(write_calls[1].args) == 1
+
+            html = write_calls[1].args[0]
+
+            assert "<title>Feedreader feeds</title>" in html
+            assert '<a href="home-url">Feed name</a>' in html
+
+    @patch("pswg.poll_feeds.poll_feed")
+    def test_main(self, mock_poll_feed: MagicMock) -> None:
+        mock_poll_feed.return_value = ["feed-entry"]
+        with patch("pswg.poll_feeds.open", mock_open(read_data="a|b|c")) as mock_file:
+            main(days=FEED_WINDOW_DAYS, feeds_html=False)
+
+            mock_file.assert_has_calls(
+                [
+                    call("src/feeds.csv", mode="r"),
+                    call(Path("site/feedreader/feedreader.md"), "w"),
+                    call(Path("site/feedreader/feedreader.html"), "w"),
+                ],
+                any_order=True,
+            )
+
+            write_calls = [
+                mock_call
+                for mock_call in mock_file.mock_calls
+                if str(mock_call).startswith("call().write(")
+            ]
+
+            assert len(write_calls) == 2
+            assert len(write_calls[0].args) == 1
+
+            markdown = write_calls[0].args[0]
+
+            assert markdown == "# Feedreader\n\n"
+            assert len(write_calls[1].args) == 1
+
+            html = write_calls[1].args[0]
+
+            assert "<title>Feedreader</title>" in html
+            assert '<h1 id="feedreader">Feedreader</h1>' in html
 
 
 if __name__ == "__main__":
