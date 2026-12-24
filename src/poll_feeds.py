@@ -142,7 +142,7 @@ def write_feeds(feeds: list[dict]) -> None:
 
 
 def main(days: int = FEED_WINDOW_DAYS, feeds_html: bool = False) -> None:
-    with open(FEEDREADER_PATH / "feeds.csv", mode="r") as csv_file:
+    with open("feeds.csv", mode="r") as csv_file:
         feeds_reader = csv.DictReader(csv_file, delimiter="|")
         feeds = [row for row in feeds_reader]
     markdown = "# Feedreader\n\n"

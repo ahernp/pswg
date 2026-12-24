@@ -1,5 +1,58 @@
 # Feedreader
 
+**The Rest Is History** (Thu, 24 Dec 2026 00:05:00 -0000)
+[https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT5324485815.mp3](https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT5324485815.mp3)
+How did the ghosts of Charles Dickens’ own past inspire his masterpiece, A Christmas Carol? Did it revolutionise the Victorian Christmas? And, why was the novel so politically groundbreaking for the English speaking world?&nbsp;&nbsp;
+
+
+
+Join Tom and Dominic as they tell the story behind the creation of Dickens’ beloved A Christmas Carol, and its impact upon Victorian society, and Christmas traditions more broadly.&nbsp;&nbsp;
+
+
+
+⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more.⁠
+
+
+
+To read our new newsletter, sign up at: ⁠⁠therestishistory.com/newsletters⁠⁠
+
+_______
+
+
+
+Advertise with us: ⁠Partnerships@goalhanger.com⁠
+
+_______
+
+Sign up to Revolut at revolut.com/trih and get £20 when you spend. 18+, end date 30/06/2027 and promotion T&amp;C's apply. Savings T&amp;C's apply.
+
+
+
+_______
+
+Twitter:
+
+@TheRestHistory
+
+@holland_tom
+
+@dcsandbrook
+
+
+
+Video Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;
+
+Social Producer: Harry Balden
+
+Producers: Tabby Syrett & Aaliyah Akude&nbsp;
+
+Senior Producer: Callum Hill&nbsp;&nbsp;
+
+Executive Producer: Dom Johnson
+Learn more about your ad choices. Visit podcastchoices.com/adchoices
+
+---
+
 **Schneier on Security** (2026-12-23T12:01:00Z)
 [https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html](https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html)
 <p><em>This essay was written with Barath Raghavan, and originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai">The Guardian</a>.</em></p>
@@ -263,105 +316,6 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices
 
 ---
 
-**CGP Grey** (2026-12-17T15:30:09+00:00)
-[https://www.youtube.com/watch?v=uujEUQwsMME](https://www.youtube.com/watch?v=uujEUQwsMME)
-- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
-
-## Related Videos:
-
-- Some Countries Only Have One Neighbor (Updated): https://www.youtube.com/watch?v=5pCR68syTjg
-
-- What's Going on with Greenland?: https://www.youtube.com/watch?v=m4O0Z6B08Ow
-## Bonnie Bees:
-
-💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
-
-🎩🐤🎩 And the 100 Top Chickens:
-
-- Rebecca Wortham
-- Bob Kunz
-- Chris
-- Donal Botkin
-- Andrea Di Biagio
-- Tim Stumbaugh
-- Xueqi
-- Brian Tillman
-- Nicolas Dedual
-- Silvainius
-- Skorgu
-- Nicholas Welna
-- Meekay
-- Richard Jenkins
-- Martin
-- سليمان العقل
-- Jason Lewandowski
-- rictic
-- Gnare
-- Eliri SDH
-- Peter-Claire Lomax
-- Maxime Zielony
-- John Rogers
-
-https://www.patreon.com/cgpgrey
-
-## Music
-
-David Rees: http://www.davidreesmusic.com
-
----
-
-**CGP Grey** (2026-12-17T15:15:07+00:00)
-[https://www.youtube.com/watch?v=5pCR68syTjg](https://www.youtube.com/watch?v=5pCR68syTjg)
-- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
-
-## Related Videos:
-
-- The Whisky War: https://youtu.be/uujEUQwsMME
-
-- Vatican City Explained: https://youtu.be/OPHRIjI3hXs
-
-- The Difference between the United Kingdom, Great Britain and England Explained: https://youtu.be/rNu8XDBSn10
-
-## Bonnie Bees:
-
-💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
-
-🎩🐤🎩 And the 100 Top Chickens:
-
-- Rebecca Wortham
-- Bob Kunz
-- Chris
-- Donal Botkin
-- Andrea Di Biagio
-- Tim Stumbaugh
-- Xueqi
-- Brian Tillman
-- Nicolas Dedual
-- Silvainius
-- Skorgu
-- Nicholas Welna
-- Meekay
-- Richard Jenkins
-- Martin
-- سليمان العقل
-- Jason Lewandowski
-- rictic
-- Gnare
-- Eliri SDH
-- Peter-Claire Lomax
-- Maxime Zielony
-- John Rogers
-
-https://www.patreon.com/cgpgrey
-
-## Music
-
-"Amazing Plan - Distressed" Kevin MacLeod (incompetech.com)
-Licensed under Creative Commons: By Attribution 4.0 License
-http://creativecommons.org/licenses/by/4.0/
-
----
-
 **Schneier on Security** (2026-12-17T12:06:30Z)
 [https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html](https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html)
 <p>Eike Kiltz, a human cryptographer, just published a <a href="https://hexagonmath.org/pdf/2612.03048v1">new cryptanalytic result</a> against ECC. He improved on <a href="https://hexagonmath.org/pdf/2612.02490v1">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p>
@@ -379,56 +333,3 @@ http://creativecommons.org/licenses/by/4.0/
 **Odd Lots** (Thu, 17 Dec 2026 09:00:00 +0000)
 [https://omny.fm/shows/odd-lots/how-modal-is-building-cloud-infrastructure-for-ai-compute](https://omny.fm/shows/odd-lots/how-modal-is-building-cloud-infrastructure-for-ai-compute)
 <p>Let's say you want to train a model. Or let's say you need some access to GPUs. You know that there are all these clouds out there selling access, but figuring out how to rent capacity from them might be difficult. Modal is a startup that allows anyone to register an account and immediately get access to GPUs. But that means they themselves have to go out and secure access to the compute that they then re-sell. Today, we talk to the Modal's co-founder and CEO Erik Bernhardsson about building out a company that offers cloud infrastructure for AI compute, which involves cutting deals with neoclouds, some of which we've never even heard of. We also talk about the sorts of customers his company serves (from biotech to meteorology services), GPU rental group chats, why the demand for open-source models will eventually increase, why the GPU market is not unlike the freight brokerage market, and if chip prices are actually going down.</p> <p>Read more:<br /><a href="https://www.bloomberg.com/news/articles/2026-12-15/morgan-stanley-goldman-data-center-debt-fees-top-energy-deals?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">Morgan Stanley, Goldman Data Center Debt Fees Top Energy</a><br /><a href="https://www.bloomberg.com/news/articles/2026-12-15/ai-data-center-tax-pushed-by-progressive-moderate-democrats?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article">AI Data Center Tax Pushed by Progressive, Moderate Democrats</a></p> <p>Only <a href="http://bloomberg.com/">Bloomberg - Business News, Stock Markets, Finance, Breaking &amp; World News</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href="https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast">bloomberg.com/subscriptions/oddlots</a></p> <p><a href="http://bloomberg.com/subscriptions/oddlots">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href="https://discord.gg/oddlots">discord.gg/oddlots</a></p><p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>
-
----
-
-**The Rest Is History** (Thu, 17 Dec 2026 00:05:00 -0000)
-[https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT4488124212.mp3](https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT4488124212.mp3)
-Why was President Richard Nixon’s resignation on the 8th of August 1974 such a landmark moment in the history of America? What finally left Nixon with no choice but to resign after holding on for so long? And, what did he do about the White House recordings in which he alluded to his crimes….?
-
-
-
-Join Dominic and Tom as they conclude the agonising, unbelievable saga of Richard Nixon’s greatest disgrace, as they unfold the aftermath and consequences of the Watergate scandal.
-
-
-
-⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.
-
-
-
-To read our new newsletter, sign up at: ⁠⁠therestishistory.com/newsletters⁠⁠
-
-
-
-_______
-
-Advertise with us: ⁠Partnerships@goalhanger.com⁠
-
-_______
-
-Sign up to Revolut at revolut.com/trih and get £20 when you spend. 18+, end date 30/06/2027 and promotion T&amp;C's apply. Savings T&amp;C's apply.
-
-
-
-_______
-
-Twitter:
-
-@TheRestHistory
-
-@holland_tom
-
-@dcsandbrook
-
-
-
-Video Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;
-
-Social Producer: Harry Balden
-
-Producers: Tabby Syrett & Aaliyah Akude&nbsp;
-
-Senior Producer: Callum Hill&nbsp;&nbsp;
-
-Executive Producer: Dom Johnson
-Learn more about your ad choices. Visit podcastchoices.com/adchoices
