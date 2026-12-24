@@ -86,7 +86,7 @@ Web:
 [Helix](/pages/helix.html "Text editor")
 
 [Blog](/pages/blog.html):
-[Archive](/pages/blog_archive.html)
+[Archive](/pages/blog-archive.html)
 
 [Gallery](/pages/gallery.html):
 [London](/pages/london.html)

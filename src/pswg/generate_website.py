@@ -56,7 +56,9 @@ class Page:
 
     @property
     def page_title(self) -> str:
-        return self.file_name.replace("_", " ").replace("-", " ").capitalize()
+        if self.file_name == "ahernp-com":
+            return "ahernp.com"
+        return self.file_name.replace("-", " ").capitalize()
 
 
 def get_updated(file_path: Path) -> str:
@@ -105,7 +107,7 @@ def main() -> None:
     markdown = "# Blog\n\nTitle | Published\n----|-----\n" + "\n".join(
         sorted(blog_archive_rows)
     )
-    write_markdown(page_name="blog_archive", markdown=markdown)
+    write_markdown(page_name="blog-archive", markdown=markdown)
 
     for path in PAGES_PATH.glob(MARKDOWN_GLOB_PATTERN):
         pages.append(Page(markdown_path=path))
