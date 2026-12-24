@@ -3,20 +3,22 @@ import csv
 import logging
 import signal
 from datetime import datetime, timedelta
+from pathlib import Path
 from time import mktime
 
 import feedparser
 
-from common import ROOT_PATH, markdown_to_html, template
+from .common import markdown_to_html, template
 
-FEEDREADER_PATH = ROOT_PATH / "feedreader"
+FEEDREADER_PATH = Path("site") / "feedreader"
+FEEDS_CSV = Path("src") / "feeds.csv"
 FEED_WINDOW_DAYS = 7
 NOW = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 POLLING_TIMEOUT_SECONDS = 5
 
 logger = logging.getLogger(__name__)
 logging.basicConfig(
-    filename="polling.log",
+    filename=Path("src") / "polling.log",
     format="%(asctime)s %(levelname)s %(message)s",
     encoding="utf-8",
     level=logging.INFO,
@@ -142,7 +144,7 @@ def write_feeds(feeds: list[dict]) -> None:
 
 
 def main(days: int = FEED_WINDOW_DAYS, feeds_html: bool = False) -> None:
-    with open("feeds.csv", mode="r") as csv_file:
+    with open("src/feeds.csv", mode="r") as csv_file:
         feeds_reader = csv.DictReader(csv_file, delimiter="|")
         feeds = [row for row in feeds_reader]
     markdown = "# Feedreader\n\n"

@@ -1,5 +1,11 @@
 # Feedreader
 
+**Ancient History 101** (Thu, 24 Dec 2026 05:00:00 GMT)
+[https://shows.acast.com/ancient-history-101/episodes/antiquitys-greatest-traitors-101-live](https://shows.acast.com/ancient-history-101/episodes/antiquitys-greatest-traitors-101-live)
+<p>For our festive special, Ancient History 101 presents our first ever episode recorded live in front of the wonderful audience at the Volcano Theatre, Swansea.</p><p>I invited three ancient historians from Swansea University to present their candidate for the title ULTIMATE ANCIENT TRAITOR.</p><p>Maria Pretzler chose ALCIBIADES</p><p>Stephen Harrison chose PHILOTAS</p><p>Ersin Hussein chose CLODIUS.</p><br /><p>Who convinced you? Will you choose Alcibiades? Philotas? Craterus and Hephaistion? or Clodius?</p><p>Now is your chance to vote - <a href="https://strawpoll.com/r/WEAqNQ4C" rel="noopener noreferrer" target="_blank">CLICK HERE TO CHOOSE YOUR ULTIMATE TRAITOR</a></p><p>Will you choose the same as the theatre audience did? Find out in the New Year!</p><br /><p>Check back on the episode webpage to see <a href="https://feeds.acast.com/public/shows/www.ancienthistory101.org/p/traitors" rel="noopener noreferrer" target="_blank">who we crown champion</a>.</p><br /><p>Massive thanks to Swansea University, the Being Human Festival, and the peerless Volcano Theatre.</p><p>Make sure to click ‘subscribe’ so that you never miss an episode; we have a new topic every Wednesday!</p><p>Find Ancient History 101 on<a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank">social media</a></u> and our <u><a href="http://www.ancienthistory101.org" rel="noopener noreferrer" target="_blank">website</a></u>, where you can learn more about our expert guests.</p><p>We have merch available at our <u><a href="https://www.redbubble.com/people/AncHist101/shop?asc=u" rel="noopener noreferrer" target="_blank">RedBubble shop</a></u>, or you can help support the podcast by buying history books and translations we’ve hand-chosen for you at our online bookshop in the <u><a href="https://bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">USA</a></u> or <u><a href="https://uk.bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">UK.</a></u></p><p>Or you can <u><a href="https://ko-fi.com/ancienthistory101" rel="noopener noreferrer" target="_blank">buy us a ko-fi!</a></u> However you choose to support the show, we appreciate it!</p><p>Sick of being interrupted by adverts? We have an ad-free subscription <u><a href="https://buymeacoffee.com/ancienthistory101/membership" rel="noopener noreferrer" target="_blank">here</a></u>.</p><p>Ancient History 101 is a proud member of the<a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank">Mnemosyne Memory Collective</a> </u></p><hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
+
+---
+
 **The Rest Is History** (Thu, 24 Dec 2026 00:05:00 -0000)
 [https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT5324485815.mp3](https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT5324485815.mp3)
 How did the ghosts of Charles Dickens’ own past inspire his masterpiece, A Christmas Carol? Did it revolutionise the Victorian Christmas? And, why was the novel so politically groundbreaking for the English speaking world?&nbsp;&nbsp;
@@ -50,6 +56,18 @@ Senior Producer: Callum Hill&nbsp;&nbsp;
 
 Executive Producer: Dom Johnson
 Learn more about your ad choices. Visit podcastchoices.com/adchoices
+
+---
+
+**Emperors of Rome** (Thu, 24 Dec 2026 00:10:34 +1100)
+[https://www.mattsmithpodcast.com/emperors/261223-mithras.mp3](https://www.mattsmithpodcast.com/emperors/261223-mithras.mp3)
+<p>Mithras was a mystery cult - one of many in the Roman Empire - that at times gets conflated with Christianity. But did it have anything to do with the Roman Christmas, or is it all just a load of bull?</p>
+
+<p>Support Emperors of Rome on Patreon: <a href="http://www.patreon.com/romepodcast">patreon.com/romepodcast</a></p>
+
+<p>Episode CCLXIV (264)</p>
+
+<p>Guest: Dr Rhiannon Evans</p>
 
 ---
 
@@ -313,6 +331,105 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices
 **Ancient History 101** (Fri, 18 Dec 2026 05:00:00 GMT)
 [https://shows.acast.com/ancient-history-101/episodes/antinous](https://shows.acast.com/ancient-history-101/episodes/antinous)
 <p>Tobias Fulton is here with a great discussion about Antinous - Hadrian's Beloved. Is he a queer icon? Is he a victim of a toxic relationship? Is he a god? There are no simple answers to any Antinous question...</p><p>For beautiful photos of Antinous statues, busts, and other archaeological material, click here for the <a href="https://www.ancienthistory101.org/p/antinous" rel="noopener noreferrer" target="_blank">episode webpage</a></p><p>Make sure to click ‘subscribe’ so that you never miss an episode; we have a new topic every Wednesday!</p><p>Find Ancient History 101 on<a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://linktr.ee/ancienthistory101podcast" rel="noopener noreferrer" target="_blank">social media</a></u> and our <u><a href="http://www.ancienthistory101.org" rel="noopener noreferrer" target="_blank">website</a></u>, where you can learn more about our expert guests.</p><p>We have merch available at our <u><a href="https://www.redbubble.com/people/AncHist101/shop?asc=u" rel="noopener noreferrer" target="_blank">RedBubble shop</a></u>, or you can help support the podcast by buying history books and translations we’ve hand-chosen for you at our online bookshop in the <u><a href="https://bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">USA</a></u> or <u><a href="https://uk.bookshop.org/shop/AncientHistory101Podcast" rel="noopener noreferrer" target="_blank">UK.</a></u></p><p>Or you can <u><a href="https://ko-fi.com/ancienthistory101" rel="noopener noreferrer" target="_blank">buy us a ko-fi!</a></u> However you choose to support the show, we appreciate it!</p><p>Sick of being interrupted by adverts? We have an ad-free subscription <u><a href="https://buymeacoffee.com/ancienthistory101/membership" rel="noopener noreferrer" target="_blank">here</a></u>.</p><p>Ancient History 101 is a proud member of the<a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank"> </a><u><a href="https://www.mythsbaby.com/mnemosyne/podcast-network" rel="noopener noreferrer" target="_blank">Mnemosyne Memory Collective</a> </u></p><hr /><p style="color: grey; font-size: 0.75em;"> Hosted on Acast. See <a href="https://acast.com/privacy" rel="noopener noreferrer" style="color: grey;" target="_blank">acast.com/privacy</a> for more information.</p>
+
+---
+
+**CGP Grey** (2026-12-17T15:30:09+00:00)
+[https://www.youtube.com/watch?v=uujEUQwsMME](https://www.youtube.com/watch?v=uujEUQwsMME)
+- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
+
+## Related Videos:
+
+- Some Countries Only Have One Neighbor (Updated): https://www.youtube.com/watch?v=5pCR68syTjg
+
+- What's Going on with Greenland?: https://www.youtube.com/watch?v=m4O0Z6B08Ow
+## Bonnie Bees:
+
+💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
+
+🎩🐤🎩 And the 100 Top Chickens:
+
+- Rebecca Wortham
+- Bob Kunz
+- Chris
+- Donal Botkin
+- Andrea Di Biagio
+- Tim Stumbaugh
+- Xueqi
+- Brian Tillman
+- Nicolas Dedual
+- Silvainius
+- Skorgu
+- Nicholas Welna
+- Meekay
+- Richard Jenkins
+- Martin
+- سليمان العقل
+- Jason Lewandowski
+- rictic
+- Gnare
+- Eliri SDH
+- Peter-Claire Lomax
+- Maxime Zielony
+- John Rogers
+
+https://www.patreon.com/cgpgrey
+
+## Music
+
+David Rees: http://www.davidreesmusic.com
+
+---
+
+**CGP Grey** (2026-12-17T15:15:07+00:00)
+[https://www.youtube.com/watch?v=5pCR68syTjg](https://www.youtube.com/watch?v=5pCR68syTjg)
+- Thank you, Bonnie Bees, for making this video possible: https://www.cgpgrey.com/bonnie
+
+## Related Videos:
+
+- The Whisky War: https://youtu.be/uujEUQwsMME
+
+- Vatican City Explained: https://youtu.be/OPHRIjI3hXs
+
+- The Difference between the United Kingdom, Great Britain and England Explained: https://youtu.be/rNu8XDBSn10
+
+## Bonnie Bees:
+
+💚 The Wall of 1,000 Thanks: https://www.cgpgrey.com/wall-of-thanks
+
+🎩🐤🎩 And the 100 Top Chickens:
+
+- Rebecca Wortham
+- Bob Kunz
+- Chris
+- Donal Botkin
+- Andrea Di Biagio
+- Tim Stumbaugh
+- Xueqi
+- Brian Tillman
+- Nicolas Dedual
+- Silvainius
+- Skorgu
+- Nicholas Welna
+- Meekay
+- Richard Jenkins
+- Martin
+- سليمان العقل
+- Jason Lewandowski
+- rictic
+- Gnare
+- Eliri SDH
+- Peter-Claire Lomax
+- Maxime Zielony
+- John Rogers
+
+https://www.patreon.com/cgpgrey
+
+## Music
+
+"Amazing Plan - Distressed" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
 
 ---
 

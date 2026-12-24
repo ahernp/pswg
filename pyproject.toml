@@ -13,8 +13,8 @@ dependencies = [
 ]
 
 [project.scripts]
-poll = "poll_feeds:main"
-generate = "generate_website:main"
+generate = "pswg.generate_website:main"
+poll = "pswg.poll_feeds:main"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]

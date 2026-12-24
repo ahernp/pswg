@@ -1,11 +1,11 @@
 from datetime import UTC, datetime
 from pathlib import Path
 
-from common import ROOT_PATH, markdown_to_html, template
+from .common import markdown_to_html, template
 
 MARKDOWN_FILENAME_SUFFIX = ".md"
 HTML_FILENAME_SUFFIX = ".html"
-PAGES_PATH = ROOT_PATH / "pages"
+PAGES_PATH = Path("site") / "pages"
 BLOG_PATH = PAGES_PATH / "blog"
 URL_PREFIX = "/pages/"
 BLOG_URL_PREFIX = URL_PREFIX + "blog/"
