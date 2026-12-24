@@ -133,7 +133,7 @@ class TestGenerateWebsite(unittest.TestCase):
 
             mock_file.assert_has_calls(
                 [
-                    call(Path("../../site/pages/markdown.html"), "w"),
+                    call(Path("site/pages/markdown.html"), "w"),
                 ],
                 any_order=True,
             )
@@ -164,7 +164,7 @@ class TestGenerateWebsite(unittest.TestCase):
 
             mock_file.assert_has_calls(
                 [
-                    call(Path("../../site/pages/blog/2020-04-02-markdown.html"), "w"),
+                    call(Path("site/pages/blog/2020-04-02-markdown.html"), "w"),
                 ],
                 any_order=True,
             )
@@ -189,7 +189,7 @@ class TestGenerateWebsite(unittest.TestCase):
         write_markdown(page_name="page-name", markdown="# Header")
 
         mock_write_file.assert_called_once_with(
-            file_path=Path("../../site/pages/page-name.md"), content="# Header"
+            file_path=Path("site/pages/page-name.md"), content="# Header"
         )
 
 

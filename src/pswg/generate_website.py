@@ -4,6 +4,7 @@ from pathlib import Path
 from .common import markdown_to_html, template
 
 MARKDOWN_FILENAME_SUFFIX = ".md"
+MARKDOWN_GLOB_PATTERN = "*.md"
 HTML_FILENAME_SUFFIX = ".html"
 PAGES_PATH = Path("site") / "pages"
 BLOG_PATH = PAGES_PATH / "blog"
@@ -98,18 +99,16 @@ def write_markdown(page_name: str, markdown: str) -> None:
 
 def main() -> None:
     pages = []
-    for path in BLOG_PATH.iterdir():
-        if path.name.endswith(MARKDOWN_FILENAME_SUFFIX):
-            pages.append(Page(markdown_path=path))
+    for path in BLOG_PATH.glob(MARKDOWN_GLOB_PATTERN):
+        pages.append(Page(markdown_path=path))
     blog_archive_rows = [page.blog_archive_row for page in pages]
     markdown = "# Blog\n\nTitle | Published\n----|-----\n" + "\n".join(
         sorted(blog_archive_rows)
     )
     write_markdown(page_name="blog_archive", markdown=markdown)
 
-    for path in PAGES_PATH.iterdir():
-        if path.name.endswith(MARKDOWN_FILENAME_SUFFIX):
-            pages.append(Page(markdown_path=path))
+    for path in PAGES_PATH.glob(MARKDOWN_GLOB_PATTERN):
+        pages.append(Page(markdown_path=path))
     sitemap_rows = [page.sitemap_row for page in pages]
     markdown = "# Sitemap\n\nTitle | Updated\n----|-----\n" + "\n".join(
         sorted(sitemap_rows)

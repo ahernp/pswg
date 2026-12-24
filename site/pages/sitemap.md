@@ -28,7 +28,7 @@ Title | Updated
 [Bankers](/pages/blog/2010-07-23-bankers.html) | 2026-11-28 13:57:30
 [Barn menaced by giant sheep](/pages/blog/2011-03-12-barn-menaced-by-giant-sheep.html) | 2026-11-28 13:57:30
 [Bigger twees](/pages/blog/2019-04-12-bigger-twees.html) | 2026-11-28 13:57:30
-[Blog archive](/pages/blog_archive.html) | 2026-12-24 08:55:29
+[Blog archive](/pages/blog_archive.html) | 2026-12-24 12:42:34
 [Blog](/pages/blog.html) | 2026-11-28 13:59:03
 [Books](/pages/books.html) | 2026-12-21 16:13:46
 [Bridged and resigned](/pages/blog/2010-02-27-bridged-and-resigned.html) | 2026-11-28 13:57:30
@@ -109,7 +109,7 @@ Title | Updated
 [Rooska](/pages/rooska.html) | 2026-11-28 13:16:59
 [Silmarillion](/pages/silmarillion.html) | 2018-11-14 17:06:11
 [Site redesign](/pages/blog/2012-03-26-site-redesign.html) | 2026-11-28 13:57:30
-[Sitemap](/pages/sitemap.html) | 2026-12-24 08:49:25
+[Sitemap](/pages/sitemap.html) | 2026-12-24 08:55:29
 [Software](/pages/software.html) | 2022-12-18 09:45:31
 [Spring 2015](/pages/blog/2015-04-18-spring-2015.html) | 2026-11-28 13:57:30
 [Sprouting](/pages/blog/2010-05-04-sprouting.html) | 2026-11-28 13:57:30
