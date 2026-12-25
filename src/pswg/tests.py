@@ -29,6 +29,15 @@ MOCK_MTIME = time.mktime((2020, 4, 1, 12, 0, 0, 0, 0, 0))
 MOCK_UPDATED = "2020-04-01 12:00:00"
 MARKDOWN_FILE_NAME = "markdown.md"
 MARKDOWN_PAGE_TITLE = "Markdown"
+MOCK_FEEDS_CSV = """Name|Type|Home URL|Feed URL
+Feed name|History|https://feed.com|https://feed.com/rss/"""
+MOCK_FEED_ENTRY = FeedreaderEntry(
+    feed_title="Feed title",
+    published_datetime=TEST_NOW,
+    published=MOCK_UPDATED,
+    link="https://feed.com/entry/1",
+    summary="Mock feed entry",
+)
 
 
 class TestCommon(unittest.TestCase):
@@ -331,11 +340,18 @@ class TestPollFeeds(unittest.TestCase):
             assert '<a href="home-url">Feed name</a>' in html
 
     @patch("pswg.poll_feeds.poll_feed")
-    def test_main(self, mock_poll_feed: MagicMock) -> None:
-        mock_poll_feed.return_value = ["feed-entry"]
-        with patch("pswg.poll_feeds.open", mock_open(read_data="a|b|c")) as mock_file:
+    @patch("pswg.poll_feeds.logger")
+    def test_main(self, mock_logger: MagicMock, mock_poll_feed: MagicMock) -> None:
+        mock_poll_feed.return_value = [MOCK_FEED_ENTRY]
+        with patch(
+            "pswg.poll_feeds.open", mock_open(read_data=MOCK_FEEDS_CSV)
+        ) as mock_file:
             main(days=FEED_WINDOW_DAYS, feeds_html=False)
 
+            mock_logger.info.assert_called_once()
+            mock_logger.info.assert_called_once_with(
+                "Polling (1/1) https://feed.com/rss/ (Feed name)"
+            )
             mock_file.assert_has_calls(
                 [
                     call(Path("src") / "feeds.csv", mode="r"),
@@ -356,7 +372,10 @@ class TestPollFeeds(unittest.TestCase):
 
             markdown = write_calls[0].args[0]
 
-            assert markdown == "# Feedreader\n\n"
+            assert (
+                markdown
+                == "# Feedreader\n\n**Feed title** (2020-04-01 12:00:00)\n[https://feed.com/entry/1](https://feed.com/entry/1)\nMock feed entry"
+            )
             assert len(write_calls[1].args) == 1
 
             html = write_calls[1].args[0]
